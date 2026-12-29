@@ -1,0 +1,682 @@
+{
+  "title": "Sightings Aggregator — Dec 2026",
+  "generated": "2026-12-29",
+  "window": {
+    "start": "2026-11-28",
+    "end": "2026-12-29"
+  },
+  "notes": "Dates are the reported event date (with report_date recorded when newly published/reported on a later date). Where only a month or year is known, the date is YYYY-MM or YYYY. Coordinates are map-ready points for the reported city or area; see coordinate_note.",
+  "counts": {
+    "total": 27,
+    "by_category": {
+      "UFO/UAP": 15,
+      "Paranormal": 7,
+      "Cryptid": 5
+    },
+    "by_status": {
+      "Unverified - Plausible": 17,
+      "Likely Misidentified": 7,
+      "Likely Hoax / CGI": 2,
+      "Credible - Multi-Source": 1
+    }
+  },
+  "sightings": [
+    {
+      "id": "S-001",
+      "title": "Silent triangular object over Winchester and Arlington",
+      "category": "UFO/UAP",
+      "date": "2026-12-12",
+      "location": "Winchester and Arlington, MA, USA",
+      "lat": 42.4523,
+      "lng": -71.137,
+      "coordinate_note": "Winchester town center; reports span Winchester and neighboring Arlington.",
+      "description": "Between about 5:50pm and 7:00pm ET, five NUFORC reports involving 12 observers described a large, silent triangular object. Several called it dark or partly transparent, with lights near the corners and a brighter central light, and some said it vanished abruptly. Smartphone photos reportedly failed to capture it.",
+      "sources": [
+        {
+          "label": "The Paranormal Observer: Five accounts describe black triangular object over Winchester and Arlington",
+          "url": "https://thedarkives.org/news/story/five-accounts-describe-black-triangular-object-over-winchester-and-arlington"
+        },
+        {
+          "label": "Avi Loeb: Galileo Project Observatory does not confirm UFOs above Arlington & Winchester",
+          "url": "https://avi-loeb.medium.com/the-galileo-project-observatory-does-not-confirm-ufos-above-arlington-winchester-massachusetts-3aa00472584b"
+        }
+      ],
+      "media": [],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Multiple independent witness reports (5 NUFORC submissions, 12 observers) agree on a silent triangle, but no imagery has been independently vetted. Avi Loeb reports the Galileo Project observatory about 10 km away recorded 56 tracks between 5:45 and 7:00pm EST, all matched to aircraft, satellites, clouds, a likely Geminid meteor, a star or an unrelated flash, with no anomalous object on the Winchester-Arlington sightline. Loeb notes the area lies under a Logan departure corridor and near Hanscom Field, and that a lit aircraft or drone formation against a cloud deck can look like a dark triangle. Not rated credible because a prosaic explanation is plausible and instruments found nothing anomalous; not rated misidentified because no specific aircraft was matched."
+    },
+    {
+      "id": "S-002",
+      "title": "Huge trapezoidal object pacing a car on Milwaukee's I-43",
+      "category": "UFO/UAP",
+      "date": "2026-12-07",
+      "location": "Interstate 43, Milwaukee, WI, USA",
+      "lat": 43.0389,
+      "lng": -87.9065,
+      "coordinate_note": "Milwaukee city center; sighting was on I-43 approaching the I-94/I-41 South corridor.",
+      "description": "A driver and passenger heading toward Camp Lake said a huge, silent, trapezoidal object with bright upward-pointing lights moved above their car and seemed to keep pace for about four minutes, around 12:25-12:30am. They estimated it was four to five buses wide and came within roughly 45-50 feet before moving off to the south-east.",
+      "sources": [
+        {
+          "label": "The Paranormal Observer: Two witnesses report huge UFO passing low over car on Milwaukee's I-43",
+          "url": "https://thedarkives.org/news/story/two-witnesses-report-huge-ufo-passing-low-over-car-on-milwaukees-i-43"
+        }
+      ],
+      "media": [],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Two witnesses in the same vehicle, so not independent corroboration. The driver checked a flight-tracking app afterward and said it showed no nearby aircraft other than a commercial airliner near Milwaukee; that check is the witness's own and was not independently reproduced here. Size, distance and silence are estimates made at night from a moving car. The accompanying picture is an AI-generated illustration, not a photograph. No second source or recording found."
+    },
+    {
+      "id": "S-003",
+      "title": "Southwest 247 pilots pass a 'rather large' object on approach to Midway",
+      "category": "UFO/UAP",
+      "date": "2026-12-16",
+      "location": "Chicago Midway International Airport, Chicago, IL, USA",
+      "lat": 41.7868,
+      "lng": -87.7522,
+      "coordinate_note": "Chicago Midway airport.",
+      "description": "Shortly before 7pm, the crew of Southwest flight 247 from Atlanta told air traffic control they had passed something 'rather large' glimpsed in the landing lights at about 3,200 feet. The Boeing 737 MAX 8 landed safely with no injuries or damage.",
+      "sources": [
+        {
+          "label": "The Paranormal Observer: Southwest pilots report 'rather large' object on approach to Chicago Midway",
+          "url": "https://thedarkives.org/news/story/southwest-pilots-report-rather-large-object-on-approach-to-chicago-midway"
+        }
+      ],
+      "media": [],
+      "verification_status": "Likely Misidentified",
+      "verification_notes": "FAA officials said controllers did not see the object and radar showed nothing unusual, and an FAA representative suggested a low cloud ceiling combined with airport lighting could make 'funny things' appear in the clouds. That is a proposed explanation, not a confirmed finding. Bird, balloon and drone remain unconfirmed alternatives. Rated likely misidentified because the official check found no radar or tower corroboration and offered an atmospheric explanation for a glimpse lasting a moment."
+    },
+    {
+      "id": "S-004",
+      "title": "'Triangular UFO' over northern Chile",
+      "category": "UFO/UAP",
+      "date": "2026-12-20",
+      "location": "Calama and northern Chile",
+      "lat": -22.4544,
+      "lng": -68.9294,
+      "coordinate_note": "Calama city center; sightings also reported from Iquique, Coquimbo and other northern Chilean towns.",
+      "description": "Residents of Calama, Iquique, Coquimbo and other northern Chilean towns filmed a large, bright, triangular object crossing the night sky around 22:35-22:40 local time on 20-21 December and shared it as a UFO.",
+      "sources": [
+        {
+          "label": "The UAP Atlas, Signal & Noise: 'Triangular UFO' over northern Chile was a Long March 8A rocket",
+          "url": "https://theuapatlas.com/signal-noise"
+        }
+      ],
+      "media": [],
+      "verification_status": "Likely Misidentified",
+      "verification_notes": "The UAP Atlas rates this debunked. Red Geocientifica de Chile linked the glow to the Chinese Long March 8A rocket, whose exhaust plume spreads in the thin upper atmosphere and is lit by sunlight (the 'rocket jellyfish' effect). China Daily confirms a Long March 8A launched from Wenchang at 08:46 Beijing time on 21 December, 21:46 in Chile on 20 December; the sightings came about 50 minutes later. The exact stage and burn were not published, but the match is strong."
+    },
+    {
+      "id": "S-005",
+      "title": "Daegu 'UFO in real time' flying-wing clip",
+      "category": "UFO/UAP",
+      "date": "2026-12-17",
+      "location": "Daegu, South Korea",
+      "lat": 35.8714,
+      "lng": 128.6014,
+      "coordinate_note": "Daegu city center.",
+      "description": "A 17-second smartphone clip of a dark, tailless flying-wing aircraft over Daegu was posted to the Korean forum DogDrip.Net with the caption 'UFO in real time', then picked up by Korea JoongAng Daily and DroneXL.",
+      "sources": [
+        {
+          "label": "The UAP Atlas, Signal & Noise: Daegu 'UFO in real time' clip",
+          "url": "https://theuapatlas.com/signal-noise"
+        }
+      ],
+      "media": [],
+      "verification_status": "Likely Misidentified",
+      "verification_notes": "The object is plainly a flying-wing aircraft. Which aircraft remains open: Korea JoongAng Daily argued the wing shape fits an RQ-170 stealth drone better than a B-2, while military authorities told JoongAng Ilbo that no US Air Force aircraft stationed in Korea flew over Daegu that day, and US Forces Korea said it could not confirm individual operations. Unidentified aircraft, not an anomalous craft."
+    },
+    {
+      "id": "S-006",
+      "title": "Purple flash and boom over Osaka linked online to UFOs",
+      "category": "UFO/UAP",
+      "date": "2026-12-06",
+      "location": "Osaka, Japan",
+      "lat": 34.6937,
+      "lng": 135.5023,
+      "coordinate_note": "Osaka city center.",
+      "description": "A livestream camera caught the sky over Osaka glowing purple-magenta at about 7:01am, followed by a boom that rattled windows. Online posts linked the flash to UFOs and 'non-human' activity.",
+      "sources": [
+        {
+          "label": "The UAP Atlas, Signal & Noise: Purple flash and boom over Osaka",
+          "url": "https://theuapatlas.com/signal-noise"
+        }
+      ],
+      "media": [],
+      "verification_status": "Likely Misidentified",
+      "verification_notes": "The UAP Atlas rates this debunked. The Japan Meteorological Agency had thunderstorm and lightning warnings in force, and lightning-detection systems logged strikes in Osaka and neighboring Yao at about the same moment. Meteorologists said an intense strike seen through fog and low cloud can look purple. Some details remain unsettled, including whether people on the ground saw the purple tint, but lightning fits the evidence."
+    },
+    {
+      "id": "S-007",
+      "title": "Security camera 'portal' outside Historic Hotel Libby",
+      "category": "Paranormal",
+      "date": "2026-12-19",
+      "location": "Historic Hotel Libby, Libby, MT, USA",
+      "lat": 48.3883,
+      "lng": -115.556,
+      "coordinate_note": "Libby town center.",
+      "description": "Security footage reportedly recorded outside Historic Hotel Libby on Saturday evening, 19 December, after the owner got a motion alert, appears to show several small, bright shapes moving toward a larger patch of light and disappearing. Pocatello Paranormal Research shared it, and the scene was described as figures vanishing into a 'portal'.",
+      "sources": [
+        {
+          "label": "The Paranormal Observer: Montana hotel security video prompts claim of figures vanishing into a 'portal'",
+          "url": "https://thedarkives.org/news/story/montana-hotel-security-video-prompts-claim-of-figures-vanishing-into-a-portal"
+        },
+        {
+          "label": "KEZJ: South Idaho Research Team Shares Unsettling Hotel Footage",
+          "url": "https://kezj.com/pocatello-paranormal-research-ghost-videos/"
+        },
+        {
+          "label": "Coast to Coast AM: Watch: Portal Filmed Near Haunted Montana Hotel?",
+          "url": "https://news.iheart.com/featured/coast-to-coast-am/content/2026-12-23-watch-portal-filmed-near-haunted-montana-hotel/"
+        },
+        {
+          "label": "X @PoliticPrepper: Spooky new footage from the Historic Hotel Libby",
+          "url": "https://x.com/PoliticPrepper/status/2135221067375358133"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "X post by @PoliticPrepper sharing the hotel security clip",
+          "url": "https://x.com/PoliticPrepper/status/2135221067375358133"
+        },
+        {
+          "type": "photo",
+          "label": "X post by @Truth_SeekersTV with a still from the clip",
+          "url": "https://x.com/Truth_SeekersTV/status/2137197653565800923"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Covered by several outlets, but all relay the same single camera clip shared by one research group, so this is not independent corroboration. The group said the camera was dry despite an effect that looked like moisture on the lens. KEZJ notes weather, a camera malfunction or a paranormal event are all possible, and viewers suggested a reflection or something close to the lens. The clip does not establish the size or distance of the shapes, or that they are figures. A second camera angle would help."
+    },
+    {
+      "id": "S-008",
+      "title": "Wutong Mountain 'female ghost' scare",
+      "category": "Paranormal",
+      "date": "2026-12-15",
+      "location": "Wutong Mountain, Shenzhen, China",
+      "lat": 22.5822,
+      "lng": 114.2114,
+      "coordinate_note": "Wutong Mountain scenic area, Shenzhen.",
+      "description": "A night hiker on Wutong Mountain encountered a red-clad figure with long hair and a pale face among the trees, described online as a female ghost. Footage circulating by 15 December shows police confronting the figure and ordering it to crouch.",
+      "sources": [
+        {
+          "label": "The Paranormal Observer: Wutong Mountain 'ghost' scare leads police to figure allegedly dressed as a woman",
+          "url": "https://thedarkives.org/news/story/wutong-mountain-ghost-scare-leads-police-to-figure-allegedly-dressed-as-a-woman"
+        }
+      ],
+      "media": [],
+      "verification_status": "Likely Hoax / CGI",
+      "verification_notes": "Online accounts allege the supposed apparition was a man in disguise, and the circulating footage shows officers confronting the figure. That identification is an allegation, not a confirmed police finding, and an order to crouch is not itself evidence of an arrest. Rated likely hoax because the reported explanation is a person in costume rather than anything unexplained; the disguise claim itself is not independently confirmed."
+    },
+    {
+      "id": "S-009",
+      "title": "BamaStuff staff describe the ghost 'William'",
+      "category": "Paranormal",
+      "date": "2026-12",
+      "location": "BamaStuff, University Boulevard, Tuscaloosa, AL, USA",
+      "lat": 33.2098,
+      "lng": -87.5692,
+      "coordinate_note": "Tuscaloosa city center; shop is on the University Boulevard Strip.",
+      "description": "In December 2026 the owner, David Jones, and employees Mary Bailey and Lauren Collins described footsteps on an empty staircase, merchandise moved overnight, doors opening and lights switching on, which they attribute to a ghost called William. Jones dates the start of the experiences to roughly 10-15 years ago.",
+      "sources": [
+        {
+          "label": "The Paranormal Observer: Tuscaloosa shop staff describe 'William', the ghost they blame for moving stock",
+          "url": "https://thedarkives.org/news/story/tuscaloosa-shop-staff-describe-william-the-ghost-they-blame-for-moving-stock"
+        }
+      ],
+      "media": [],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Three staff members at one shop describe recurring disturbances, but the accounts were published in December without a specific incident date, and the phenomena began years earlier. No recording or independent investigation is cited. Moved stock, doors and lights have ordinary explanations (staff, vibration, drafts) that were not tested. Witness claims only."
+    },
+    {
+      "id": "S-010",
+      "title": "Moving pink ball and voices at Ebensburg's Old Stone Jail",
+      "category": "Paranormal",
+      "date": "2026-12-21",
+      "location": "Old Stone Jail, 201 North Center Street, Ebensburg, PA, USA",
+      "lat": 40.4851,
+      "lng": -78.7247,
+      "coordinate_note": "Old Stone Jail, Ebensburg.",
+      "description": "During a tour on 21 December, owner Dave Davis described a pink ball in the basement annex that turns up in different positions when nobody is believed to have entered, including once during a tour. Other claims include unexplained noises, shadowy figures and alleged communication with a former prisoner.",
+      "sources": [
+        {
+          "label": "The Paranormal Observer: Ebensburg's Old Stone Jail draws ghost hunters with claims of voices and a moving ball",
+          "url": "https://thedarkives.org/news/story/ebensburgs-old-stone-jail-draws-ghost-hunters-with-claims-of-voices-and-a-moving"
+        }
+      ],
+      "media": [],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "The 21 December date is the tour on which the owner recounted the claims, not the date of a specific incident. A single source, the building's owner, describes the ball. An uneven floor, vibration or physical contact could move a ball, and none of those was ruled out with continuous observation or a record of who entered the basement."
+    },
+    {
+      "id": "S-011",
+      "title": "Cannock Chase 'black-eyed ghost child' footage recirculates",
+      "category": "Paranormal",
+      "date": "2026-12",
+      "location": "Cannock Chase, Staffordshire, England, UK",
+      "lat": 52.7667,
+      "lng": -2.0167,
+      "coordinate_note": "Cannock Chase area.",
+      "description": "Drone footage showing a white-clad figure moving through the Cannock Chase woods drew renewed attention in December 2026, with claims it shows the forest's alleged black-eyed ghost child, a figure reported by witnesses since the 1980s.",
+      "sources": [
+        {
+          "label": "The Paranormal Observer: Cannock Chase 'ghost child' footage puts black-eyed girl legend back in focus",
+          "url": "https://thedarkives.org/news/story/cannock-chase-ghost-child-footage-puts-black-eyed-girl-legend-back-in-focus"
+        },
+        {
+          "label": "Coventry Live: 'Black-eyed ghost child' reportedly caught on camera at Midlands beauty spot",
+          "url": "https://www.coventrytelegraph.net/news/coventry-news/black-eyed-ghost-child-reportedly-35085503"
+        }
+      ],
+      "media": [],
+      "verification_status": "Likely Hoax / CGI",
+      "verification_notes": "Recycled footage: the drone video was released in 2023, not recorded in December 2026. The camera shows a figure among trees, but identifying it as the legendary apparition rests on decades of witness stories rather than anything in the recording. A person in the woods is the ordinary reading. Flagged as recycled under the hoax/recycled category."
+    },
+    {
+      "id": "S-012",
+      "title": "Hikers see dark upright figure and hear knocks in Pachaug State Forest",
+      "category": "Cryptid",
+      "date": "2026-12-07",
+      "location": "Pachaug State Forest, near Voluntown, CT, USA",
+      "lat": 41.540556,
+      "lng": -71.857583,
+      "coordinate_note": "Witness's parking pin from BFRO report 84879; the encounter was roughly a mile from the parked car.",
+      "description": "Three friends about a mile into a hike between 1 and 2pm heard a stick break on the hillside above them and saw a dark upright figure moving through the trees along the ridge. They then heard two loud tree knocks and something like an object being thrown, followed by footsteps and a deep cough, and found a tree about 5 inches thick bent and twisted about 12 feet up. BFRO lists it as report 84879, Class B.",
+      "sources": [
+        {
+          "label": "BFRO Report 84879",
+          "url": "https://www.bfro.net/GDB/show_report.asp?id=84879"
+        },
+        {
+          "label": "ParaRational: Hikers Saw a Dark Figure on the Ridge. Then Something Knocked Behind Them.",
+          "url": "https://www.pararational.com/pachaug-state-forest-bigfoot-hikers/"
+        }
+      ],
+      "media": [],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "BFRO investigator Mike Young interviewed the reporting hiker, a nurse, and judged her accurate, but the report is Class B: no clear look. The accounts differ on whether one or two of the three saw the figure, and the knocks came from behind them, possibly 100 yards away. A dark upright shape at midday could be another hiker; woodpeckers, falling limbs and wind can make sharp knocks; twisted trees are common after ice and wind. No photo of the figure; the witness photographed the twisted tree. About 3.5 miles from a July 2026 Class A sighting near Voluntown."
+    },
+    {
+      "id": "S-013",
+      "title": "Loud whoops heard near the Chetek dam",
+      "category": "Cryptid",
+      "date": "2026-12-15",
+      "location": "Chetek, Barron County, WI, USA",
+      "lat": 45.3098791,
+      "lng": -91.6483207,
+      "coordinate_note": "Witness's best-guess coordinates from BFRO report 84903.",
+      "description": "Around 8pm CST, a resident outside watching for meteors heard two very loud, distinct whoops in quick succession, apparently from about half a mile to the south-east near the dam. A second or two later, geese on the lake got very loud. The witness said the sounds were definitely not made by a person.",
+      "sources": [
+        {
+          "label": "BFRO Report 84903",
+          "url": "https://www.bfro.net/GDB/show_report.asp?id=84903"
+        }
+      ],
+      "media": [],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Single witness, audio only, no recording, and no follow-up investigation notes published on the report. Class B. Whoops can be imitated or confused with other animals; nothing rules that in or out. Weak evidence, kept as a documented report in the window."
+    },
+    {
+      "id": "S-014",
+      "title": "Rock thrown at lone hiker in Peachtree Rock Heritage Preserve",
+      "category": "Cryptid",
+      "date": "2026-11-29",
+      "location": "Peachtree Rock Heritage Preserve, Lexington County, SC, USA",
+      "lat": 33.828,
+      "lng": -81.202,
+      "coordinate_note": "GPS given in BFRO report 84843, middle of the preserve on the Blue Trail.",
+      "description": "A lone hiker on the Blue Trail said a rock landed 3-5 feet behind and to the right of them in an unusually quiet area. About 50 feet further on, they believed they saw something dark move behind a tree. A photo of the terrain showed a freshly snapped tree.",
+      "sources": [
+        {
+          "label": "BFRO Report 84843",
+          "url": "https://www.bfro.net/GDB/show_report.asp?id=84843"
+        }
+      ],
+      "media": [],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Single witness, Class B. The witness never saw the rock land or who threw it, and the dark movement was out of the corner of the eye. Other hikers with dogs were in the preserve that day, and falling limbs can snap small trees. No corroborating witness."
+    },
+    {
+      "id": "S-015",
+      "title": "Combat veteran reports tan figure leaning from a tree on a Colorado road",
+      "category": "Cryptid",
+      "date": "2026-12",
+      "location": "Roadside outside Denver, CO, USA (exact road not stated)",
+      "lat": 39.7392,
+      "lng": -104.9903,
+      "coordinate_note": "Approximate: Denver city center. The reports say only that the witness works for a defense contractor outside Denver; the road and county are not given.",
+      "description": "A former combat soldier driving alone to work around 6:10am on a Monday, in darkness with high beams on, saw a large tan, deer-colored figure leaning out from behind a tree and holding the trunk with one arm. It looked at him, then pulled back behind the tree. He drove off shaking and called his wife, and later filed a written account with the BFRO.",
+      "sources": [
+        {
+          "label": "American Almanac: Combat Veteran Reports Bigfoot Sighting on Colorado Road",
+          "url": "https://americanalmanac.com/colorado-defense-contractor-and-combat-veteran-reports-roadside-bigfoot-encounter/"
+        },
+        {
+          "label": "IntelliNews (syndicated Fox News report): Former combat soldier working for Colorado defense contractor left shaken by Bigfoot sighting",
+          "url": "https://intelli.news/2026/12/24/former-combat-soldier-working-for-colorado-defense-contractor-left-shaken-by-bigfoot-sighting/"
+        },
+        {
+          "label": "X @OwenGregorian sharing the Fox News report",
+          "url": "https://x.com/OwenGregorian/status/2136462977452638607"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "X post by @OwenGregorian with video accompanying the Fox News report",
+          "url": "https://x.com/OwenGregorian/status/2136462977452638607"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "One witness, no photo or video of the figure. Reported as a Class A sighting (clear visual contact). The Monday date is not given; coverage published 24 December says 'earlier this week', which suggests Monday 21 December but is not confirmed. An investigator reportedly put the figure at only around six feet tall and described it as a juvenile. Pre-dawn light and a brief look leave room for a misidentified animal or person, though the witness says he knows the local wildlife."
+    },
+    {
+      "id": "S-016",
+      "title": "Dancing lights over Lake Charlevoix photographed by amateur astrophotographer",
+      "category": "UFO/UAP",
+      "date": "2026-12-27",
+      "report_date": "2026-12-28",
+      "location": "Young State Park, Lake Charlevoix, Boyne City, MI, USA",
+      "lat": 45.2422,
+      "lng": -85.0528,
+      "coordinate_note": "Young State Park shoreline on Lake Charlevoix, looking across toward Whiting Park.",
+      "description": "Starting around 8:15pm ET on a clear, calm night, amateur astrophotographer Greg Vadnais and two additional witnesses (Christie and Eli) watched bright lights over Lake Charlevoix for over an hour. The lights moved independently in shifting formations, floated, changed color, and dived abruptly, bright enough to cast reflections across the calm water. The witness captured four photos and four videos; an anonymous commenter on Dec 28 reported seeing three similarly behaving lights around 8:15pm west near Big Rapids or Ludington.",
+      "correlation_notes": "Strong Lake Michigan temporal/geographic cluster: occurred the exact same evening and overlapping hour as S-020 (Elkhart Lake, WI, across Lake Michigan). Also in the same Northern Michigan region as a widely reported December 2026 trucker Bigfoot sighting.",
+      "sources": [
+        {
+          "label": "Greg Vadnais (Substack): Confronted by the Anomalous",
+          "url": "https://domesticatednomad.substack.com/p/confronted-by-the-anomalous"
+        },
+        {
+          "label": "UFO Sightings Daily: Bright UFO Lights Dance Over Lake Charlevoix",
+          "url": "https://www.ufosightingsdaily.com/2026/12/bright-ufo-lights-dance-over-lake.html"
+        }
+      ],
+      "media": [
+        "https://substackcdn.com/image/fetch/$s_!JobX!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9ae03761-ed48-4078-802b-223e659b4c81_945x766.png"
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Three on-site witnesses plus an independent commenter near Big Rapids/Ludington and four photos/videos with water reflections. The witness checked Flightradar24 with no matching traffic, a pilot friend checked charts for NOTAMs or military activity and found none, and the witness ruled out Starlink, Chinese lanterns, and consumer drones based on prior experience. Remains Unverified - Plausible pending independent radar or third-party sensor corroboration."
+    },
+    {
+      "id": "S-017",
+      "title": "Glowing sunrise 'mystery fireball' over Chiang Mai",
+      "category": "UFO/UAP",
+      "date": "2026-12-29",
+      "report_date": "2026-12-29",
+      "location": "Chiang Mai, Thailand",
+      "lat": 18.7883,
+      "lng": 98.9853,
+      "coordinate_note": "Chiang Mai city center; observed across the Chiang Mai basin.",
+      "description": "Around 6:50am local time on Dec 29, residents across Chiang Mai spotted a bright, reddish-orange glowing fireball-like object streaking from west to south and southeast, remaining visible for roughly five minutes before dissipating.",
+      "correlation_notes": "Fireball-type UFO report; no correlated local paranormal or cryptid reports identified in Chiang Mai during this window.",
+      "sources": [
+        {
+          "label": "Khaosod English: Mystery fireball over Chiang Mai revealed to be aircraft contrail",
+          "url": "https://www.khaosodenglish.com/news/2026/12/29/mystery-fireball-over-chiang-mai-revealed-to-be-aircraft-contrail/"
+        },
+        {
+          "label": "X (@KhaosodEnglish): Chiang Mai mystery fireball update",
+          "url": "https://x.com/KhaosodEnglish/status/2137807958344094049"
+        }
+      ],
+      "media": [
+        "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Mystery-fireball-over-Chiang-Mai-revealed-to-be-aircraft-contrail.jpg"
+      ],
+      "verification_status": "Likely Misidentified",
+      "verification_notes": "The National Astronomical Research Institute of Thailand (NARIT) at Princess Sirindhorn AstroPark confirmed the sighting was a high-altitude aircraft condensation trail (above ~8,000 m / 26,000 ft) illuminated reddish-orange by low-angle sunrise light, producing a five-minute 'burning fireball' illusion."
+    },
+    {
+      "id": "S-018",
+      "title": "Bright dusk fireball meteor streaks across Western Washington",
+      "category": "UFO/UAP",
+      "date": "2026-12-27",
+      "report_date": "2026-12-28",
+      "location": "Seattle, Kirkland, Bellevue, and Burien, WA, USA",
+      "lat": 47.6205,
+      "lng": -122.3212,
+      "coordinate_note": "Capitol Hill, Seattle (doorbell camera location); widely seen across King County.",
+      "description": "Around 6:20pm PT on Sunday Dec 27, residents in Seattle, Kirkland, Bellevue, and Burien spotted a bright fireball streaking across the dusk sky before fading. A Capitol Hill resident captured the event on a doorbell camera and shared the clip with KIRO 7 News.",
+      "correlation_notes": "Fireball-type UFO/sky event during active late-December meteor showers; no correlated local paranormal reports identified in the Seattle metro area in this window.",
+      "sources": [
+        {
+          "label": "Hoodline / KIRO 7 News: Bright Meteor Streaks Over Seattle, Kirkland and Bellevue",
+          "url": "https://hoodline.com/2026/12/bright-meteor-streaks-over-seattle-kirkland-and-bellevue-as-sky-show-heats-up/"
+        }
+      ],
+      "media": [
+        "https://img.hoodline.com/2026/12/bright-meteor-streaks-over-seattle-kirkland-and-bellevue-as-sky-show-heats-up.webp"
+      ],
+      "verification_status": "Likely Misidentified",
+      "verification_notes": "Multi-city visual sightings and doorbell-camera footage shared with KIRO 7 News match a natural bright meteor/fireball during the active Comae Berenicids and early Quadrantids meteor window."
+    },
+    {
+      "id": "S-019",
+      "title": "Circling white cloud lights and low-altitude strobe orb over Foley",
+      "category": "UFO/UAP",
+      "date": "2026-12-27",
+      "report_date": "2026-12-27",
+      "location": "Hidden Lakes, Foley, AL, USA",
+      "lat": 30.4066,
+      "lng": -87.6836,
+      "coordinate_note": "Foley / Hidden Lakes coordinates reported on UFOIndex (#2490).",
+      "description": "At 8:00pm CT, two siblings reported 4–9 silent white lights waving and circling inside a large cloud over Hidden Lakes. One large, very bright strobe-like orb then flew straight toward them and hovered low overhead for 2–3+ minutes before they drove away.",
+      "correlation_notes": "Same state (Alabama) as archived Paranormal report S-009 (BamaStuff ghost 'William' in Tuscaloosa, AL, Dec 2026).",
+      "sources": [
+        {
+          "label": "UFOIndex Report #2490: Orb / Sphere UFO Sighting in Foley, Alabama",
+          "url": "https://www.ufoindex.com/report?report=2490"
+        }
+      ],
+      "media": [],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Two-witness account from one household with no photo or video evidence. Foley sits near Naval Air Station Pensacola and busy Gulf Coast training airspace, so aircraft landing lights, searchlights on cloud bases, or drones remain plausible alternatives."
+    },
+    {
+      "id": "S-020",
+      "title": "Up to seven fast-moving orange orbs watched for an hour over Elkhart Lake",
+      "category": "UFO/UAP",
+      "date": "2026-12-27",
+      "report_date": "2026-12-27",
+      "location": "Elkhart Lake, WI, USA",
+      "lat": 43.8,
+      "lng": -88,
+      "coordinate_note": "Approximate public location for Elkhart Lake, Sheboygan County, WI (UFOIndex #2489).",
+      "description": "Starting around 8:00pm CT on a clear night, three self-described skeptical witnesses watched up to seven bright amber-orange lights appearing, disappearing, and darting in sharp lines 20–30° above the western treeline for an hour. Driving 15 miles toward the lights brought them no closer, suggesting high altitude.",
+      "correlation_notes": "Major Lake Michigan / Wisconsin cluster: occurred the exact same evening and overlapping hour as S-016 (Lake Charlevoix, MI across the lake), ~55 miles north of archived S-002 (Milwaukee I-43 trapezoidal UFO, Dec 7), and in the same state as archived Cryptid S-013 (Chetek, WI, Dec 15).",
+      "sources": [
+        {
+          "label": "UFOIndex Report #2489: Orb / Sphere UFO Sighting in Elkhart Lake, Wisconsin",
+          "url": "https://www.ufoindex.com/report?report=2489"
+        }
+      ],
+      "media": [],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Three witnesses observed the lights for an hour and tested parallax by driving 15 miles, but no photo or video was captured. High-altitude Starlink flaring near the western horizon, distant commercial traffic, or military flares/drones cannot be ruled out."
+    },
+    {
+      "id": "S-021",
+      "title": "Metallic green cigar-shaped objects weaving through trees in Winchester",
+      "category": "UFO/UAP",
+      "date": "2026-12-22",
+      "report_date": "2026-12-27",
+      "location": "Winchester, MA, USA",
+      "lat": 42.4,
+      "lng": -71.2,
+      "coordinate_note": "Approximate public coordinates for Winchester, MA (UFOIndex #2486).",
+      "description": "At 9:24pm ET, a witness (noting 2–5 other witnesses) reported 2–3 silent, metallic blue-green cigar-shaped ('Tic-Tac') objects flying erratically at treetop level through trees for under 30 seconds, stating intent to file a complaint with the FAA and the town of Winchester.",
+      "correlation_notes": "Exact same town as archived S-001 (Winchester & Arlington, MA silent triangular object reported by 12 observers on Dec 12 — just 10 days earlier).",
+      "sources": [
+        {
+          "label": "UFOIndex Report #2486: Tic-Tac UFO Sighting in Winchester, Massachusetts",
+          "url": "https://www.ufoindex.com/report?report=2486"
+        }
+      ],
+      "media": [
+        "https://www.ufoindex.com/uploads/ufo_7abbd3af310bf1c2f806feb00d1a249ab966.jpg"
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Short (<30 s), low-altitude erratic flight in suburban Greater Boston near Logan/Hanscom corridors; consumer drones with green LEDs are a strong prosaic explanation, though no specific operator has been identified."
+    },
+    {
+      "id": "S-022",
+      "title": "US Army INSCOM FOIA file: helicopter passes 15 feet from cold black cylinder",
+      "category": "UFO/UAP",
+      "date": "2025-09-13",
+      "report_date": "2026-12-28",
+      "location": "Sandia Mountains, near Albuquerque, NM, USA",
+      "lat": 35.21,
+      "lng": -106.45,
+      "coordinate_note": "Sandia Mountains east of Albuquerque, NM; exact flight coordinates redacted in FOIA release.",
+      "description": "Newly released US Army Intelligence and Security Command (INSCOM) FOIA documents (232 pages covering ~50 UAP/drone incidents from 2015–2025) detail a military helicopter passing within roughly 15 feet of a stationary, black, non-reflective vertical cylinder with rounded ends (~3 ft tall, 1 ft wide) that showed no visible propulsion and registered colder than the surrounding air.",
+      "correlation_notes": "Older incident (Sep 13, 2025) newly publicized and covered in the Dec 2026 window; no overlapping paranormal or cryptid reports in New Mexico in the current archive.",
+      "sources": [
+        {
+          "label": "Liberation Times: Exclusive — U.S. Military Helicopter Nearly Collided With Stationary Black Cylinder UAP",
+          "url": "https://www.liberationtimes.com/home/exclusive-us-military-helicopter-nearly-collided-with-stationary-black-cylinder-uap-army-files-reveal"
+        },
+        {
+          "label": "Believe Daily Brief (Dec 28, 2026): Army helicopter passed 15 feet from dark cylinder",
+          "url": "https://believepod.com/ufo-paranormal-news-28-december-2026/"
+        },
+        {
+          "label": "Curiosmos: Army UAP Report — Helicopter Passed a Black Cylinder",
+          "url": "https://curiosmos.com/army-uap-report-black-cylinder-helicopter/"
+        }
+      ],
+      "media": [],
+      "verification_status": "Credible - Multi-Source",
+      "verification_notes": "Documented in an official US Army INSCOM FOIA release independently reported across Liberation Times, Curiosmos, New Space Economy, and Believe Daily Brief. Heavy redactions leave the case unresolved; a cold balloon at altitude is a possible prosaic hypothesis, though remaining stationary 15 feet from helicopter rotor wash is unusual."
+    },
+    {
+      "id": "S-023",
+      "title": "Triangular three-light craft video shared from Charleston",
+      "category": "UFO/UAP",
+      "date": "2026-12-11",
+      "report_date": "2026-12-29",
+      "location": "Charleston, SC, USA",
+      "lat": 32.7765,
+      "lng": -79.9311,
+      "coordinate_note": "Charleston metro area; exact filming street not stated in X post.",
+      "description": "Video posted to X on Dec 29 shows a triangular formation of three white lights moving across the night sky, captioned as filmed over Charleston, South Carolina on Dec 11, 2026.",
+      "correlation_notes": "Same state (South Carolina) as archived Cryptid report S-014 (Peachtree Rock Heritage Preserve, Lexington County, SC, Nov 29, 2026).",
+      "sources": [
+        {
+          "label": "X (@Truth_SeekersTV): Triangle swoops over South Carolina",
+          "url": "https://x.com/Truth_SeekersTV/status/2137852272520425813"
+        }
+      ],
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2137686683030323201/img/PhmtdDSEv7dgeJSd.jpg"
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Reposted by a UAP aggregator account without original witness identity, exact timestamp, or flight-radar verification. Charleston sits beneath Joint Base Charleston (C-17s) and Charleston International Airport approaches, where aircraft landing lights or drone formations can mimic a three-point triangle."
+    },
+    {
+      "id": "S-024",
+      "title": "Bright green Christmas Eve 'OVNI' fireball across Costa Rica",
+      "category": "UFO/UAP",
+      "date": "2026-12-24",
+      "report_date": "2026-12-29",
+      "location": "San José and Central Valley, Costa Rica",
+      "lat": 9.9281,
+      "lng": -84.0907,
+      "coordinate_note": "San José / Central Valley; visible across multiple provinces of Costa Rica.",
+      "description": "In the pre-dawn hours of Dec 24, thousands of Costa Rica residents saw and filmed a bright green luminous fireball crossing the sky. On Dec 29, Spanish-language UFO outlets and X posts recirculated the footage questioning whether it was a camouflaged craft ('OVNI verde').",
+      "correlation_notes": "Fireball-type UFO report newly recirculated on Dec 29; no correlated local paranormal or cryptid sightings archived in Costa Rica.",
+      "sources": [
+        {
+          "label": "Mundo Misterioso (Dec 29): OVNI verde sobre Costa Rica",
+          "url": "https://mundomisterioso.net/2026/12/ovni-verde-costa-rica-meteorito-falso.html"
+        },
+        {
+          "label": "X (@misteriosomundo): OVNI verde sobre Costa Rica",
+          "url": "https://x.com/misteriosomundo/status/2137881544115040515"
+        },
+        {
+          "label": "Teletica: ¿Qué fue la bola de fuego que iluminó Costa Rica?",
+          "url": "https://www.teletica.com/noticias/que-fue-la-bola-de-fuego-que-ilumino-costa-rica-la-madrugada-de-este-24-de-diciembre_423713"
+        },
+        {
+          "label": "CR Hoy: Astrofísico explica la bola de fuego",
+          "url": "https://crhoy.com/nacionales/por-que-se-observo-una-bola-de-fuego-en-el-cielo-astrofisico-explica/"
+        }
+      ],
+      "media": [],
+      "verification_status": "Likely Misidentified",
+      "verification_notes": "Multiple Costa Rican news outlets (Teletica, CR Hoy, Repretel) consulted local astrophysicists who identified the green flash as a natural bolide/meteor burning up in the atmosphere (magnesium/nickel emission produces green light)."
+    },
+    {
+      "id": "S-025",
+      "title": "Missouri turkey hunter's Bigfoot encounter (with window-hand & 1,000-lb scale claims)",
+      "category": "Cryptid",
+      "date": "2026",
+      "report_date": "2026-12-28",
+      "location": "Missouri, USA",
+      "lat": 38.5767,
+      "lng": -92.1735,
+      "coordinate_note": "Missouri state centroid; exact county not disclosed in the podcast report.",
+      "description": "In the Dec 27 episode 'Bigfoot At The Window' of Sasquatch Odyssey (covered Dec 28 by The Paranormal Observer), a Missouri turkey hunter described receiving an unexpected non-human woodland response while turkey calling, presented alongside accounts of an enormous hand reaching through a bedroom window and an unseen weight exceeding 1,000 lb registering on a truck scale at night.",
+      "correlation_notes": "Same state (Missouri) as a December 8, 2026 dual-witness NUFORC UFO sighting near Lake Winnebago (Greenwood & Raymore, MO).",
+      "sources": [
+        {
+          "label": "The Paranormal Observer: Missouri hunter's encounter joins window and truck-scale Bigfoot claims",
+          "url": "https://thedarkives.org/news/story/missouri-hunters-encounter-joins-window-and-truck-scale-bigfoot-claims"
+        }
+      ],
+      "media": [
+        "https://assets.thedarkives.org/page-images/news/observer/missouri-hunters-encounter-joins-window-and-truck-scale-bigfoot-claims-cover.jpg"
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Single-source podcast testimony without audio recordings, physical tracks, or independent witnesses. Owls, coyotes, bobcats, or other hunters commonly answer turkey calls in Missouri woodlands."
+    },
+    {
+      "id": "S-026",
+      "title": "Toxteth ambulance staff report phantom footsteps and vanishing night visitor",
+      "category": "Paranormal",
+      "date": "1984",
+      "report_date": "2026-12-27",
+      "location": "Toxteth Ambulance Station, Grafton Street, Liverpool, England, UK",
+      "lat": 53.3924,
+      "lng": -2.9718,
+      "coordinate_note": "Grafton Street, Toxteth, Liverpool (former Royal Southern Hospital site).",
+      "description": "Newly published on Dec 27, 2026 from Liverpool researcher John Reppion's '800 Years of Haunted Liverpool': staff at the Grafton Street ambulance station (built on part of the demolished Royal Southern Hospital) reported hearing phantom footsteps behind locked doors and hospital-like equipment rattling. One former employee recalled hearing what sounded like a manager arriving at night and preparing paperwork, only to find the office dark and locked.",
+      "correlation_notes": "Older incident newly published in the Dec 2026 window. Part of a UK Midlands/Northwest paranormal cluster ~60 miles northwest of archived S-011 (Cannock Chase, Staffordshire, England).",
+      "sources": [
+        {
+          "label": "The Paranormal Observer: Toxteth ambulance staff described footsteps and a visitor who could not be found",
+          "url": "https://thedarkives.org/news/story/toxteth-ambulance-staff-described-footsteps-and-a-visitor-who-could-not-be-found"
+        }
+      ],
+      "media": [
+        "https://assets.thedarkives.org/page-images/news/observer/toxteth-ambulance-staff-described-footsteps-and-a-visitor-who-could-not-be-found-cover.jpg"
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Retrospective workplace accounts compiled by a local paranormal author; no recordings or contemporary logs. Night-shift fatigue and acoustic carryover in an ambulance station near a historic hospital site are plausible prosaic factors."
+    },
+    {
+      "id": "S-027",
+      "title": "Family memory revives Eglinton Castle croquet-lawn apparition account",
+      "category": "Paranormal",
+      "date": "2016",
+      "report_date": "2026-12-28",
+      "location": "Eglinton Castle, Kilwinning, North Ayrshire, Scotland, UK",
+      "lat": 55.6435,
+      "lng": -4.6788,
+      "coordinate_note": "Eglinton Castle ruins in Eglinton Country Park, near Kilwinning, Scotland.",
+      "description": "Published Dec 28, 2026: former ghost-tour operator Stephanie Dourgarian recounted her family connection to Eglinton Castle (last visited ~10 years ago) and the recurring local apparition report of a woman searching the former croquet lawn, tied in local lore to a concealed skeleton.",
+      "correlation_notes": "Older/folklore-linked account newly published in the Dec 2026 window. Joins UK paranormal cluster with S-011 (Cannock Chase, England) and S-026 (Toxteth, Liverpool).",
+      "sources": [
+        {
+          "label": "The Paranormal Observer: Eglinton Castle — a family memory revives the legend of a ghost on the croquet lawn",
+          "url": "https://thedarkives.org/news/story/eglinton-castle-a-family-memory-revives-the-legend-of-a-ghost-on-the-croquet"
+        }
+      ],
+      "media": [
+        "https://assets.thedarkives.org/page-images/news/observer/eglinton-castle-a-family-memory-revives-the-legend-of-a-ghost-on-the-croquet-cover.jpg"
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Secondhand family memory and local haunting lore rather than a newly witnessed sighting; no physical or photographic evidence."
+    }
+  ]
+}
