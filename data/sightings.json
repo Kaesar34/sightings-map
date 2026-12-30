@@ -43,7 +43,10 @@
       ],
       "media": [],
       "verification_status": "Unverified - Plausible",
-      "verification_notes": "Multiple independent witness reports (5 NUFORC submissions, 12 observers) agree on a silent triangle, but no imagery has been independently vetted. Avi Loeb reports the Galileo Project observatory about 10 km away recorded 56 tracks between 5:45 and 7:00pm EST, all matched to aircraft, satellites, clouds, a likely Geminid meteor, a star or an unrelated flash, with no anomalous object on the Winchester-Arlington sightline. Loeb notes the area lies under a Logan departure corridor and near Hanscom Field, and that a lit aircraft or drone formation against a cloud deck can look like a dark triangle. Not rated credible because a prosaic explanation is plausible and instruments found nothing anomalous; not rated misidentified because no specific aircraft was matched."
+      "verification_notes": "Multiple independent witness reports (5 NUFORC submissions, 12 observers) agree on a silent triangle, but no imagery has been independently vetted. Avi Loeb reports the Galileo Project observatory about 10 km away recorded 56 tracks between 5:45 and 7:00pm EST, all matched to aircraft, satellites, clouds, a likely Geminid meteor, a star or an unrelated flash, with no anomalous object on the Winchester-Arlington sightline. Loeb notes the area lies under a Logan departure corridor and near Hanscom Field, and that a lit aircraft or drone formation against a cloud deck can look like a dark triangle. Not rated credible because a prosaic explanation is plausible and instruments found nothing anomalous; not rated misidentified because no specific aircraft was matched.",
+      "tags": [
+        "Triangle"
+      ]
     },
     {
       "id": "S-002",
@@ -63,7 +66,10 @@
       ],
       "media": [],
       "verification_status": "Unverified - Plausible",
-      "verification_notes": "Two witnesses in the same vehicle, so not independent corroboration. The driver checked a flight-tracking app afterward and said it showed no nearby aircraft other than a commercial airliner near Milwaukee; that check is the witness's own and was not independently reproduced here. Size, distance and silence are estimates made at night from a moving car. The accompanying picture is an AI-generated illustration, not a photograph. No second source or recording found."
+      "verification_notes": "Two witnesses in the same vehicle, so not independent corroboration. The driver checked a flight-tracking app afterward and said it showed no nearby aircraft other than a commercial airliner near Milwaukee; that check is the witness's own and was not independently reproduced here. Size, distance and silence are estimates made at night from a moving car. The accompanying picture is an AI-generated illustration, not a photograph. No second source or recording found.",
+      "tags": [
+        "Trapezoid"
+      ]
     },
     {
       "id": "S-003",
@@ -83,7 +89,10 @@
       ],
       "media": [],
       "verification_status": "Likely Misidentified",
-      "verification_notes": "FAA officials said controllers did not see the object and radar showed nothing unusual, and an FAA representative suggested a low cloud ceiling combined with airport lighting could make 'funny things' appear in the clouds. That is a proposed explanation, not a confirmed finding. Bird, balloon and drone remain unconfirmed alternatives. Rated likely misidentified because the official check found no radar or tower corroboration and offered an atmospheric explanation for a glimpse lasting a moment."
+      "verification_notes": "FAA officials said controllers did not see the object and radar showed nothing unusual, and an FAA representative suggested a low cloud ceiling combined with airport lighting could make 'funny things' appear in the clouds. That is a proposed explanation, not a confirmed finding. Bird, balloon and drone remain unconfirmed alternatives. Rated likely misidentified because the official check found no radar or tower corroboration and offered an atmospheric explanation for a glimpse lasting a moment.",
+      "tags": [
+        "Unidentified Object"
+      ]
     },
     {
       "id": "S-004",
@@ -103,7 +112,10 @@
       ],
       "media": [],
       "verification_status": "Likely Misidentified",
-      "verification_notes": "The UAP Atlas rates this debunked. Red Geocientifica de Chile linked the glow to the Chinese Long March 8A rocket, whose exhaust plume spreads in the thin upper atmosphere and is lit by sunlight (the 'rocket jellyfish' effect). China Daily confirms a Long March 8A launched from Wenchang at 08:46 Beijing time on 21 December, 21:46 in Chile on 20 December; the sightings came about 50 minutes later. The exact stage and burn were not published, but the match is strong."
+      "verification_notes": "The UAP Atlas rates this debunked. Red Geocientifica de Chile linked the glow to the Chinese Long March 8A rocket, whose exhaust plume spreads in the thin upper atmosphere and is lit by sunlight (the 'rocket jellyfish' effect). China Daily confirms a Long March 8A launched from Wenchang at 08:46 Beijing time on 21 December, 21:46 in Chile on 20 December; the sightings came about 50 minutes later. The exact stage and burn were not published, but the match is strong.",
+      "tags": [
+        "Triangle"
+      ]
     },
     {
       "id": "S-005",
@@ -123,7 +135,10 @@
       ],
       "media": [],
       "verification_status": "Likely Misidentified",
-      "verification_notes": "The object is plainly a flying-wing aircraft. Which aircraft remains open: Korea JoongAng Daily argued the wing shape fits an RQ-170 stealth drone better than a B-2, while military authorities told JoongAng Ilbo that no US Air Force aircraft stationed in Korea flew over Daegu that day, and US Forces Korea said it could not confirm individual operations. Unidentified aircraft, not an anomalous craft."
+      "verification_notes": "The object is plainly a flying-wing aircraft. Which aircraft remains open: Korea JoongAng Daily argued the wing shape fits an RQ-170 stealth drone better than a B-2, while military authorities told JoongAng Ilbo that no US Air Force aircraft stationed in Korea flew over Daegu that day, and US Forces Korea said it could not confirm individual operations. Unidentified aircraft, not an anomalous craft.",
+      "tags": [
+        "Flying Wing"
+      ]
     },
     {
       "id": "S-006",
@@ -143,7 +158,10 @@
       ],
       "media": [],
       "verification_status": "Likely Misidentified",
-      "verification_notes": "The UAP Atlas rates this debunked. The Japan Meteorological Agency had thunderstorm and lightning warnings in force, and lightning-detection systems logged strikes in Osaka and neighboring Yao at about the same moment. Meteorologists said an intense strike seen through fog and low cloud can look purple. Some details remain unsettled, including whether people on the ground saw the purple tint, but lightning fits the evidence."
+      "verification_notes": "The UAP Atlas rates this debunked. The Japan Meteorological Agency had thunderstorm and lightning warnings in force, and lightning-detection systems logged strikes in Osaka and neighboring Yao at about the same moment. Meteorologists said an intense strike seen through fog and low cloud can look purple. Some details remain unsettled, including whether people on the ground saw the purple tint, but lightning fits the evidence.",
+      "tags": [
+        "Flash and Boom"
+      ]
     },
     {
       "id": "S-007",
@@ -186,7 +204,10 @@
         }
       ],
       "verification_status": "Unverified - Plausible",
-      "verification_notes": "Covered by several outlets, but all relay the same single camera clip shared by one research group, so this is not independent corroboration. The group said the camera was dry despite an effect that looked like moisture on the lens. KEZJ notes weather, a camera malfunction or a paranormal event are all possible, and viewers suggested a reflection or something close to the lens. The clip does not establish the size or distance of the shapes, or that they are figures. A second camera angle would help."
+      "verification_notes": "Covered by several outlets, but all relay the same single camera clip shared by one research group, so this is not independent corroboration. The group said the camera was dry despite an effect that looked like moisture on the lens. KEZJ notes weather, a camera malfunction or a paranormal event are all possible, and viewers suggested a reflection or something close to the lens. The clip does not establish the size or distance of the shapes, or that they are figures. A second camera angle would help.",
+      "tags": [
+        "Portal"
+      ]
     },
     {
       "id": "S-008",
@@ -206,7 +227,10 @@
       ],
       "media": [],
       "verification_status": "Likely Hoax / CGI",
-      "verification_notes": "Online accounts allege the supposed apparition was a man in disguise, and the circulating footage shows officers confronting the figure. That identification is an allegation, not a confirmed police finding, and an order to crouch is not itself evidence of an arrest. Rated likely hoax because the reported explanation is a person in costume rather than anything unexplained; the disguise claim itself is not independently confirmed."
+      "verification_notes": "Online accounts allege the supposed apparition was a man in disguise, and the circulating footage shows officers confronting the figure. That identification is an allegation, not a confirmed police finding, and an order to crouch is not itself evidence of an arrest. Rated likely hoax because the reported explanation is a person in costume rather than anything unexplained; the disguise claim itself is not independently confirmed.",
+      "tags": [
+        "Ghost / Apparition"
+      ]
     },
     {
       "id": "S-009",
@@ -226,7 +250,11 @@
       ],
       "media": [],
       "verification_status": "Unverified - Plausible",
-      "verification_notes": "Three staff members at one shop describe recurring disturbances, but the accounts were published in December without a specific incident date, and the phenomena began years earlier. No recording or independent investigation is cited. Moved stock, doors and lights have ordinary explanations (staff, vibration, drafts) that were not tested. Witness claims only."
+      "verification_notes": "Three staff members at one shop describe recurring disturbances, but the accounts were published in December without a specific incident date, and the phenomena began years earlier. No recording or independent investigation is cited. Moved stock, doors and lights have ordinary explanations (staff, vibration, drafts) that were not tested. Witness claims only.",
+      "tags": [
+        "Ghost / Apparition",
+        "Poltergeist"
+      ]
     },
     {
       "id": "S-010",
@@ -246,7 +274,12 @@
       ],
       "media": [],
       "verification_status": "Unverified - Plausible",
-      "verification_notes": "The 21 December date is the tour on which the owner recounted the claims, not the date of a specific incident. A single source, the building's owner, describes the ball. An uneven floor, vibration or physical contact could move a ball, and none of those was ruled out with continuous observation or a record of who entered the basement."
+      "verification_notes": "The 21 December date is the tour on which the owner recounted the claims, not the date of a specific incident. A single source, the building's owner, describes the ball. An uneven floor, vibration or physical contact could move a ball, and none of those was ruled out with continuous observation or a record of who entered the basement.",
+      "tags": [
+        "Poltergeist",
+        "Shadow Figure",
+        "Unexplained Sounds"
+      ]
     },
     {
       "id": "S-011",
@@ -270,7 +303,11 @@
       ],
       "media": [],
       "verification_status": "Likely Hoax / CGI",
-      "verification_notes": "Recycled footage: the drone video was released in 2023, not recorded in December 2026. The camera shows a figure among trees, but identifying it as the legendary apparition rests on decades of witness stories rather than anything in the recording. A person in the woods is the ordinary reading. Flagged as recycled under the hoax/recycled category."
+      "verification_notes": "Recycled footage: the drone video was released in 2023, not recorded in December 2026. The camera shows a figure among trees, but identifying it as the legendary apparition rests on decades of witness stories rather than anything in the recording. A person in the woods is the ordinary reading. Flagged as recycled under the hoax/recycled category.",
+      "tags": [
+        "Black-Eyed Child",
+        "Ghost / Apparition"
+      ]
     },
     {
       "id": "S-012",
@@ -294,7 +331,11 @@
       ],
       "media": [],
       "verification_status": "Unverified - Plausible",
-      "verification_notes": "BFRO investigator Mike Young interviewed the reporting hiker, a nurse, and judged her accurate, but the report is Class B: no clear look. The accounts differ on whether one or two of the three saw the figure, and the knocks came from behind them, possibly 100 yards away. A dark upright shape at midday could be another hiker; woodpeckers, falling limbs and wind can make sharp knocks; twisted trees are common after ice and wind. No photo of the figure; the witness photographed the twisted tree. About 3.5 miles from a July 2026 Class A sighting near Voluntown."
+      "verification_notes": "BFRO investigator Mike Young interviewed the reporting hiker, a nurse, and judged her accurate, but the report is Class B: no clear look. The accounts differ on whether one or two of the three saw the figure, and the knocks came from behind them, possibly 100 yards away. A dark upright shape at midday could be another hiker; woodpeckers, falling limbs and wind can make sharp knocks; twisted trees are common after ice and wind. No photo of the figure; the witness photographed the twisted tree. About 3.5 miles from a July 2026 Class A sighting near Voluntown.",
+      "tags": [
+        "Bigfoot",
+        "Unexplained Sounds"
+      ]
     },
     {
       "id": "S-013",
@@ -314,7 +355,10 @@
       ],
       "media": [],
       "verification_status": "Unverified - Plausible",
-      "verification_notes": "Single witness, audio only, no recording, and no follow-up investigation notes published on the report. Class B. Whoops can be imitated or confused with other animals; nothing rules that in or out. Weak evidence, kept as a documented report in the window."
+      "verification_notes": "Single witness, audio only, no recording, and no follow-up investigation notes published on the report. Class B. Whoops can be imitated or confused with other animals; nothing rules that in or out. Weak evidence, kept as a documented report in the window.",
+      "tags": [
+        "Unexplained Sounds"
+      ]
     },
     {
       "id": "S-014",
@@ -334,7 +378,10 @@
       ],
       "media": [],
       "verification_status": "Unverified - Plausible",
-      "verification_notes": "Single witness, Class B. The witness never saw the rock land or who threw it, and the dark movement was out of the corner of the eye. Other hikers with dogs were in the preserve that day, and falling limbs can snap small trees. No corroborating witness."
+      "verification_notes": "Single witness, Class B. The witness never saw the rock land or who threw it, and the dark movement was out of the corner of the eye. Other hikers with dogs were in the preserve that day, and falling limbs can snap small trees. No corroborating witness.",
+      "tags": [
+        "Rock Throwing"
+      ]
     },
     {
       "id": "S-015",
@@ -368,7 +415,10 @@
         }
       ],
       "verification_status": "Unverified - Plausible",
-      "verification_notes": "One witness, no photo or video of the figure. Reported as a Class A sighting (clear visual contact). The Monday date is not given; coverage published 24 December says 'earlier this week', which suggests Monday 21 December but is not confirmed. An investigator reportedly put the figure at only around six feet tall and described it as a juvenile. Pre-dawn light and a brief look leave room for a misidentified animal or person, though the witness says he knows the local wildlife."
+      "verification_notes": "One witness, no photo or video of the figure. Reported as a Class A sighting (clear visual contact). The Monday date is not given; coverage published 24 December says 'earlier this week', which suggests Monday 21 December but is not confirmed. An investigator reportedly put the figure at only around six feet tall and described it as a juvenile. Pre-dawn light and a brief look leave room for a misidentified animal or person, though the witness says he knows the local wildlife.",
+      "tags": [
+        "Bigfoot"
+      ]
     },
     {
       "id": "S-016",
@@ -396,7 +446,10 @@
         "https://substackcdn.com/image/fetch/$s_!JobX!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9ae03761-ed48-4078-802b-223e659b4c81_945x766.png"
       ],
       "verification_status": "Unverified - Plausible",
-      "verification_notes": "Three on-site witnesses plus an independent commenter near Big Rapids/Ludington and four photos/videos with water reflections. The witness checked Flightradar24 with no matching traffic, a pilot friend checked charts for NOTAMs or military activity and found none, and the witness ruled out Starlink, Chinese lanterns, and consumer drones based on prior experience. Remains Unverified - Plausible pending independent radar or third-party sensor corroboration."
+      "verification_notes": "Three on-site witnesses plus an independent commenter near Big Rapids/Ludington and four photos/videos with water reflections. The witness checked Flightradar24 with no matching traffic, a pilot friend checked charts for NOTAMs or military activity and found none, and the witness ruled out Starlink, Chinese lanterns, and consumer drones based on prior experience. Remains Unverified - Plausible pending independent radar or third-party sensor corroboration.",
+      "tags": [
+        "Lights Formation"
+      ]
     },
     {
       "id": "S-017",
@@ -424,7 +477,10 @@
         "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Mystery-fireball-over-Chiang-Mai-revealed-to-be-aircraft-contrail.jpg"
       ],
       "verification_status": "Likely Misidentified",
-      "verification_notes": "The National Astronomical Research Institute of Thailand (NARIT) at Princess Sirindhorn AstroPark confirmed the sighting was a high-altitude aircraft condensation trail (above ~8,000 m / 26,000 ft) illuminated reddish-orange by low-angle sunrise light, producing a five-minute 'burning fireball' illusion."
+      "verification_notes": "The National Astronomical Research Institute of Thailand (NARIT) at Princess Sirindhorn AstroPark confirmed the sighting was a high-altitude aircraft condensation trail (above ~8,000 m / 26,000 ft) illuminated reddish-orange by low-angle sunrise light, producing a five-minute 'burning fireball' illusion.",
+      "tags": [
+        "Fireball"
+      ]
     },
     {
       "id": "S-018",
@@ -448,7 +504,10 @@
         "https://img.hoodline.com/2026/12/bright-meteor-streaks-over-seattle-kirkland-and-bellevue-as-sky-show-heats-up.webp"
       ],
       "verification_status": "Likely Misidentified",
-      "verification_notes": "Multi-city visual sightings and doorbell-camera footage shared with KIRO 7 News match a natural bright meteor/fireball during the active Comae Berenicids and early Quadrantids meteor window."
+      "verification_notes": "Multi-city visual sightings and doorbell-camera footage shared with KIRO 7 News match a natural bright meteor/fireball during the active Comae Berenicids and early Quadrantids meteor window.",
+      "tags": [
+        "Fireball"
+      ]
     },
     {
       "id": "S-019",
@@ -470,7 +529,11 @@
       ],
       "media": [],
       "verification_status": "Unverified - Plausible",
-      "verification_notes": "Two-witness account from one household with no photo or video evidence. Foley sits near Naval Air Station Pensacola and busy Gulf Coast training airspace, so aircraft landing lights, searchlights on cloud bases, or drones remain plausible alternatives."
+      "verification_notes": "Two-witness account from one household with no photo or video evidence. Foley sits near Naval Air Station Pensacola and busy Gulf Coast training airspace, so aircraft landing lights, searchlights on cloud bases, or drones remain plausible alternatives.",
+      "tags": [
+        "Orb",
+        "Lights"
+      ]
     },
     {
       "id": "S-020",
@@ -492,7 +555,10 @@
       ],
       "media": [],
       "verification_status": "Unverified - Plausible",
-      "verification_notes": "Three witnesses observed the lights for an hour and tested parallax by driving 15 miles, but no photo or video was captured. High-altitude Starlink flaring near the western horizon, distant commercial traffic, or military flares/drones cannot be ruled out."
+      "verification_notes": "Three witnesses observed the lights for an hour and tested parallax by driving 15 miles, but no photo or video was captured. High-altitude Starlink flaring near the western horizon, distant commercial traffic, or military flares/drones cannot be ruled out.",
+      "tags": [
+        "Orb"
+      ]
     },
     {
       "id": "S-021",
@@ -516,7 +582,10 @@
         "https://www.ufoindex.com/uploads/ufo_7abbd3af310bf1c2f806feb00d1a249ab966.jpg"
       ],
       "verification_status": "Unverified - Plausible",
-      "verification_notes": "Short (<30 s), low-altitude erratic flight in suburban Greater Boston near Logan/Hanscom corridors; consumer drones with green LEDs are a strong prosaic explanation, though no specific operator has been identified."
+      "verification_notes": "Short (<30 s), low-altitude erratic flight in suburban Greater Boston near Logan/Hanscom corridors; consumer drones with green LEDs are a strong prosaic explanation, though no specific operator has been identified.",
+      "tags": [
+        "Cigar"
+      ]
     },
     {
       "id": "S-022",
@@ -546,7 +615,10 @@
       ],
       "media": [],
       "verification_status": "Credible - Multi-Source",
-      "verification_notes": "Documented in an official US Army INSCOM FOIA release independently reported across Liberation Times, Curiosmos, New Space Economy, and Believe Daily Brief. Heavy redactions leave the case unresolved; a cold balloon at altitude is a possible prosaic hypothesis, though remaining stationary 15 feet from helicopter rotor wash is unusual."
+      "verification_notes": "Documented in an official US Army INSCOM FOIA release independently reported across Liberation Times, Curiosmos, New Space Economy, and Believe Daily Brief. Heavy redactions leave the case unresolved; a cold balloon at altitude is a possible prosaic hypothesis, though remaining stationary 15 feet from helicopter rotor wash is unusual.",
+      "tags": [
+        "Cylinder"
+      ]
     },
     {
       "id": "S-023",
@@ -570,7 +642,11 @@
         "https://pbs.twimg.com/amplify_video_thumb/2137686683030323201/img/PhmtdDSEv7dgeJSd.jpg"
       ],
       "verification_status": "Unverified - Plausible",
-      "verification_notes": "Reposted by a UAP aggregator account without original witness identity, exact timestamp, or flight-radar verification. Charleston sits beneath Joint Base Charleston (C-17s) and Charleston International Airport approaches, where aircraft landing lights or drone formations can mimic a three-point triangle."
+      "verification_notes": "Reposted by a UAP aggregator account without original witness identity, exact timestamp, or flight-radar verification. Charleston sits beneath Joint Base Charleston (C-17s) and Charleston International Airport approaches, where aircraft landing lights or drone formations can mimic a three-point triangle.",
+      "tags": [
+        "Triangle",
+        "Lights Formation"
+      ]
     },
     {
       "id": "S-024",
@@ -604,7 +680,10 @@
       ],
       "media": [],
       "verification_status": "Likely Misidentified",
-      "verification_notes": "Multiple Costa Rican news outlets (Teletica, CR Hoy, Repretel) consulted local astrophysicists who identified the green flash as a natural bolide/meteor burning up in the atmosphere (magnesium/nickel emission produces green light)."
+      "verification_notes": "Multiple Costa Rican news outlets (Teletica, CR Hoy, Repretel) consulted local astrophysicists who identified the green flash as a natural bolide/meteor burning up in the atmosphere (magnesium/nickel emission produces green light).",
+      "tags": [
+        "Fireball"
+      ]
     },
     {
       "id": "S-025",
@@ -628,7 +707,10 @@
         "https://assets.thedarkives.org/page-images/news/observer/missouri-hunters-encounter-joins-window-and-truck-scale-bigfoot-claims-cover.jpg"
       ],
       "verification_status": "Unverified - Plausible",
-      "verification_notes": "Single-source podcast testimony without audio recordings, physical tracks, or independent witnesses. Owls, coyotes, bobcats, or other hunters commonly answer turkey calls in Missouri woodlands."
+      "verification_notes": "Single-source podcast testimony without audio recordings, physical tracks, or independent witnesses. Owls, coyotes, bobcats, or other hunters commonly answer turkey calls in Missouri woodlands.",
+      "tags": [
+        "Bigfoot"
+      ]
     },
     {
       "id": "S-026",
@@ -652,7 +734,11 @@
         "https://assets.thedarkives.org/page-images/news/observer/toxteth-ambulance-staff-described-footsteps-and-a-visitor-who-could-not-be-found-cover.jpg"
       ],
       "verification_status": "Unverified - Plausible",
-      "verification_notes": "Retrospective workplace accounts compiled by a local paranormal author; no recordings or contemporary logs. Night-shift fatigue and acoustic carryover in an ambulance station near a historic hospital site are plausible prosaic factors."
+      "verification_notes": "Retrospective workplace accounts compiled by a local paranormal author; no recordings or contemporary logs. Night-shift fatigue and acoustic carryover in an ambulance station near a historic hospital site are plausible prosaic factors.",
+      "tags": [
+        "Ghost / Apparition",
+        "Unexplained Sounds"
+      ]
     },
     {
       "id": "S-027",
@@ -676,7 +762,10 @@
         "https://assets.thedarkives.org/page-images/news/observer/eglinton-castle-a-family-memory-revives-the-legend-of-a-ghost-on-the-croquet-cover.jpg"
       ],
       "verification_status": "Unverified - Plausible",
-      "verification_notes": "Secondhand family memory and local haunting lore rather than a newly witnessed sighting; no physical or photographic evidence."
+      "verification_notes": "Secondhand family memory and local haunting lore rather than a newly witnessed sighting; no physical or photographic evidence.",
+      "tags": [
+        "Ghost / Apparition"
+      ]
     },
     {
       "id": "S-028",
@@ -702,7 +791,10 @@
       ],
       "media": [],
       "verification_status": "Unverified - Plausible",
-      "verification_notes": "Single anonymous database report with no photo or video (UFOIndex image is AI art). Strobing lights shifting into geometric formations is consistent with a drone light show or a group of hobby drones; no matching event was found for Dec 29 in Pottstown (a pagoda light show is planned for New Year's Eve in nearby Reading, a different night). No corroborating witnesses found."
+      "verification_notes": "Single anonymous database report with no photo or video (UFOIndex image is AI art). Strobing lights shifting into geometric formations is consistent with a drone light show or a group of hobby drones; no matching event was found for Dec 29 in Pottstown (a pagoda light show is planned for New Year's Eve in nearby Reading, a different night). No corroborating witnesses found.",
+      "tags": [
+        "Lights Formation"
+      ]
     },
     {
       "id": "S-029",
@@ -726,7 +818,10 @@
         "https://x.com/maniaUFO/status/2138173837556482121"
       ],
       "verification_status": "Unverified - Plausible",
-      "verification_notes": "Single anonymous witness relayed by an aggregator account, with no location or exact date. A red light becoming white and appearing to split is consistent with an aircraft turning (nav/landing lights) or two drones separating, though the witness rejects the aircraft explanation. No local press or second witness found."
+      "verification_notes": "Single anonymous witness relayed by an aggregator account, with no location or exact date. A red light becoming white and appearing to split is consistent with an aircraft turning (nav/landing lights) or two drones separating, though the witness rejects the aircraft explanation. No local press or second witness found.",
+      "tags": [
+        "Orb"
+      ]
     },
     {
       "id": "S-030",
@@ -754,7 +849,10 @@
         "https://x.com/maniaUFO/status/2137812238081617943"
       ],
       "verification_status": "Likely Misidentified",
-      "verification_notes": "Pulsing discs on a low cloud base are the classic signature of skybeam or searchlight projectors, often used at Christmas and Boxing Day events. The beams themselves are often invisible below the cloud, which matches the witness's 'no light underneath'. No source projector was confirmed, and the moving white dot is unexplained (possibly an aircraft or drone). Two people filmed it."
+      "verification_notes": "Pulsing discs on a low cloud base are the classic signature of skybeam or searchlight projectors, often used at Christmas and Boxing Day events. The beams themselves are often invisible below the cloud, which matches the witness's 'no light underneath'. No source projector was confirmed, and the moving white dot is unexplained (possibly an aircraft or drone). Two people filmed it.",
+      "tags": [
+        "Disc"
+      ]
     },
     {
       "id": "S-031",
@@ -786,7 +884,11 @@
         "https://x.com/PoliticPrepper/status/2138128930552861168"
       ],
       "verification_status": "Unverified - Plausible",
-      "verification_notes": "Single witness with a photo and video, filed with NUFORC and covered by several outlets that all trace back to that one witness. A dark object that seems still near sunset could be a balloon (including black 'solar' or party balloons), a kite, or a distant aircraft flying toward the viewer. Its size and distance can't be measured from one camera. No other witnesses were found."
+      "verification_notes": "Single witness with a photo and video, filed with NUFORC and covered by several outlets that all trace back to that one witness. A dark object that seems still near sunset could be a balloon (including black 'solar' or party balloons), a kite, or a distant aircraft flying toward the viewer. Its size and distance can't be measured from one camera. No other witnesses were found.",
+      "tags": [
+        "Pyramid",
+        "Triangle"
+      ]
     },
     {
       "id": "S-032",
@@ -816,7 +918,10 @@
       ],
       "media": [],
       "verification_status": "Unverified - Plausible",
-      "verification_notes": "Video plus several local outlets, but all trace back to the same footage. Mangystau emergency services and police received no reports or calls. Local press raised a kite with streamers as an explanation, and a balloon cluster with trailing ribbons would also fit (AARO's finding for the Iraq 'jellyfish'). Not confirmed, so kept as plausible, with misidentification likely."
+      "verification_notes": "Video plus several local outlets, but all trace back to the same footage. Mangystau emergency services and police received no reports or calls. Local press raised a kite with streamers as an explanation, and a balloon cluster with trailing ribbons would also fit (AARO's finding for the Iraq 'jellyfish'). Not confirmed, so kept as plausible, with misidentification likely.",
+      "tags": [
+        "Jellyfish"
+      ]
     },
     {
       "id": "S-033",
@@ -845,7 +950,10 @@
         "https://x.com/science_ypsc/status/2137538268115894675"
       ],
       "verification_status": "Likely Misidentified",
-      "verification_notes": "Confirmed natural: simultaneous observations from Fuji and Hiratsuka triangulated it as a sporadic meteor entering at 18.7 km/s at a 26.7° angle over the sea off the Kii Peninsula. An independent science-center camera network also caught it. Filed under 'misidentified' only because it was reported as a mystery light; the event itself is well documented."
+      "verification_notes": "Confirmed natural: simultaneous observations from Fuji and Hiratsuka triangulated it as a sporadic meteor entering at 18.7 km/s at a 26.7° angle over the sea off the Kii Peninsula. An independent science-center camera network also caught it. Filed under 'misidentified' only because it was reported as a mystery light; the event itself is well documented.",
+      "tags": [
+        "Fireball"
+      ]
     },
     {
       "id": "S-034",
@@ -881,7 +989,10 @@
         "https://x.com/RedDeApoyoSIC/status/2137667994285146606"
       ],
       "verification_status": "Likely Misidentified",
-      "verification_notes": "This appears to be recirculated footage: El Tiempo and Minuto30 published interviews with the pilot about a Medellín video earlier (original filming date not confirmed this run). The angular dark shape against bright clouds is consistent with an insect or debris on the windshield, the explanation replies offered. No air-traffic or radar confirmation."
+      "verification_notes": "This appears to be recirculated footage: El Tiempo and Minuto30 published interviews with the pilot about a Medellín video earlier (original filming date not confirmed this run). The angular dark shape against bright clouds is consistent with an insect or debris on the windshield, the explanation replies offered. No air-traffic or radar confirmation.",
+      "tags": [
+        "Pyramid"
+      ]
     },
     {
       "id": "S-035",
@@ -905,7 +1016,10 @@
         "https://x.com/elalienistadoc/status/2138003285915435111"
       ],
       "verification_status": "Unverified - Plausible",
-      "verification_notes": "Anonymous, unlocated clip with no original uploader or witness statement, so it can't be cross-checked against flights, launches or press. The footage was not independently analyzed in this run. Recirculated or CGI clips are common on such accounts, so treat with caution."
+      "verification_notes": "Anonymous, unlocated clip with no original uploader or witness statement, so it can't be cross-checked against flights, launches or press. The footage was not independently analyzed in this run. Recirculated or CGI clips are common on such accounts, so treat with caution.",
+      "tags": [
+        "Unidentified Object"
+      ]
     },
     {
       "id": "S-036",
@@ -931,7 +1045,10 @@
       ],
       "media": [],
       "verification_status": "Likely Misidentified",
-      "verification_notes": "Sentinel-2 captures color bands a fraction of a second apart, so any fast-moving object (usually an aircraft) appears as offset red, green and blue copies, which is exactly the 'three colored marks' described. Being 'unidentified' by an independent platform means no specific flight was matched, not that the object was anomalous. Incident dates were not captured in this run."
+      "verification_notes": "Sentinel-2 captures color bands a fraction of a second apart, so any fast-moving object (usually an aircraft) appears as offset red, green and blue copies, which is exactly the 'three colored marks' described. Being 'unidentified' by an independent platform means no specific flight was matched, not that the object was anomalous. Incident dates were not captured in this run.",
+      "tags": [
+        "Unidentified Object"
+      ]
     },
     {
       "id": "S-037",
@@ -959,7 +1076,10 @@
         "https://x.com/maniaUFO/status/2111498479772353011/video/1"
       ],
       "verification_status": "Unverified - Plausible",
-      "verification_notes": "Recycled clip: the embedded video comes from an earlier post (status 2111498479772353011, months before December), so this is not a new event. The location is a guess, there's no named witness, and nothing in the frame is measurable. A person in dark clothing or a bear is the ordinary reading. Kept as unverified, flagged as recycled."
+      "verification_notes": "Recycled clip: the embedded video comes from an earlier post (status 2111498479772353011, months before December), so this is not a new event. The location is a guess, there's no named witness, and nothing in the frame is measurable. A person in dark clothing or a bear is the ordinary reading. Kept as unverified, flagged as recycled.",
+      "tags": [
+        "Bigfoot"
+      ]
     },
     {
       "id": "S-038",
@@ -985,7 +1105,11 @@
       ],
       "media": [],
       "verification_status": "Unverified - Plausible",
-      "verification_notes": "Sounds-only account recalled decades later by one witness; no creature seen and no recordings. Raccoons, squirrels or owls on roofs, falling acorns or limbs, and human trespassers are ordinary explanations that weren't ruled out. Published Dec 29 via Sasquatch Chronicles and The Paranormal Observer."
+      "verification_notes": "Sounds-only account recalled decades later by one witness; no creature seen and no recordings. Raccoons, squirrels or owls on roofs, falling acorns or limbs, and human trespassers are ordinary explanations that weren't ruled out. Published Dec 29 via Sasquatch Chronicles and The Paranormal Observer.",
+      "tags": [
+        "Unexplained Sounds",
+        "Rock Throwing"
+      ]
     },
     {
       "id": "S-039",
@@ -1011,7 +1135,11 @@
       ],
       "media": [],
       "verification_status": "Unverified - Plausible",
-      "verification_notes": "A celebrity's recollection from years ago, shared at press events for his MMFF horror film 'Haunted Carnival', so it has promotional context. No independent witness besides his sister's secondhand account. Mistaken identity (another resident or visitor) is the ordinary explanation."
+      "verification_notes": "A celebrity's recollection from years ago, shared at press events for his MMFF horror film 'Haunted Carnival', so it has promotional context. No independent witness besides his sister's secondhand account. Mistaken identity (another resident or visitor) is the ordinary explanation.",
+      "tags": [
+        "Ghost / Apparition",
+        "Unexplained Sounds"
+      ]
     },
     {
       "id": "S-040",
@@ -1039,7 +1167,10 @@
         "https://x.com/ParanormalLink_/status/2137939758882111586"
       ],
       "verification_status": "Likely Misidentified",
-      "verification_notes": "Even the poster says the Leeds footage may be a Christmas light show, and seasonal skybeams are a common source of moving lights on clouds. No local press or second witness for Leeds was found, and the 'UFO crash' claims have no source."
+      "verification_notes": "Even the poster says the Leeds footage may be a Christmas light show, and seasonal skybeams are a common source of moving lights on clouds. No local press or second witness for Leeds was found, and the 'UFO crash' claims have no source.",
+      "tags": [
+        "Lights"
+      ]
     }
   ]
 }

@@ -17,7 +17,14 @@
     Fireball: true
   };
 
+  var selectedTags = new Set();
+
   var els = {
+    tagFilter: document.getElementById("tag-filter"),
+    tagToggle: document.getElementById("tag-toggle"),
+    tagPanel: document.getElementById("tag-panel"),
+    tagDone: document.getElementById("tag-done"),
+    tagOptions: document.getElementById("tag-options"),
     map: document.getElementById("map"),
     meta: document.getElementById("archive-meta"),
     count: document.getElementById("shown-count"),
@@ -178,6 +185,55 @@
     });
   }
 
+  function normalizeTags(value) {
+    var list = Array.isArray(value) ? value : (typeof value === "string" ? value.split(";") : []);
+    var result = [];
+    list.forEach(function (tag) {
+      if (typeof tag !== "string") return;
+      tag = tag.trim();
+      if (tag && result.indexOf(tag) === -1) result.push(tag);
+    });
+    return result;
+  }
+
+  function renderTagFilters() {
+    var counts = new Map();
+    records.forEach(function (record) {
+      record.tags.forEach(function (tag) {
+        counts.set(tag, (counts.get(tag) || 0) + 1);
+      });
+    });
+    var tags = Array.from(counts.keys()).sort(function (a, b) {
+      return (counts.get(b) - counts.get(a)) || a.localeCompare(b);
+    });
+    els.tagFilter.hidden = tags.length === 0;
+    var html = '<button type="button" class="tag-chip" data-tag-all aria-pressed="true">All (' + records.length + ")</button>";
+    tags.forEach(function (tag) {
+      html += '<button type="button" class="tag-chip" data-filter-tag="' + escapeHtml(tag) +
+        '" aria-pressed="false">' + escapeHtml(tag) + " (" + counts.get(tag) + ")</button>";
+    });
+    els.tagOptions.innerHTML = html;
+    syncTagFilters();
+  }
+
+  function syncTagFilters() {
+    els.tagOptions.querySelectorAll(".tag-chip").forEach(function (button) {
+      var on = button.hasAttribute("data-tag-all")
+        ? selectedTags.size === 0
+        : selectedTags.has(button.getAttribute("data-filter-tag"));
+      button.classList.toggle("is-on", on);
+      button.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    var chosen = Array.from(selectedTags);
+    els.tagToggle.textContent = "Tags: " + (!chosen.length ? "All" : chosen.length === 1 ? chosen[0] : chosen.length + " selected") + " ▾";
+    els.tagToggle.classList.toggle("is-on", chosen.length > 0);
+  }
+
+  function setTagPanel(open) {
+    els.tagPanel.hidden = !open;
+    els.tagToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+
   function currentFilters() {
     return {
       from: els.from.value || "",
@@ -188,6 +244,7 @@
 
   function matchesFilters(record, filters) {
     if (!filters.categories[record.displayCategory]) return false;
+    if (selectedTags.size && !(record.tags || []).some(function (tag) { return selectedTags.has(tag); })) return false;
     var point = record.datePoint;
     if (!point) return !filters.from && !filters.to;
     if (filters.from && point.point < filters.from) return false;
@@ -293,6 +350,12 @@
     els.detailId.textContent = record.id;
     els.detailBody.innerHTML =
       "<h2 id=\"detail-title\">" + escapeHtml(record.title) + "</h2>" +
+      ((record.tags || []).length
+        ? '<div class="detail-tags" role="group" aria-label="Sighting tags">' + record.tags.map(function (tag) {
+            return '<button type="button" class="tag-chip" data-detail-tag="' + escapeHtml(tag) +
+              '" aria-label="Show sightings tagged ' + escapeHtml(tag) + '">' + escapeHtml(tag) + "</button>";
+          }).join("") + "</div>"
+        : "") +
       renderMedia(record.media) +
       '<dl class="meta-grid">' +
         "<div><dt>Location</dt><dd>" + escapeHtml(record.location || "Not recorded") + "</dd></div>" +
@@ -404,7 +467,7 @@
   }
 
   function bindUi() {
-    document.querySelectorAll(".chip").forEach(function (button) {
+    document.querySelectorAll("[data-category]").forEach(function (button) {
       button.addEventListener("click", function () {
         var category = button.getAttribute("data-category");
         selectedCategories[category] = !selectedCategories[category];
@@ -414,18 +477,53 @@
       });
     });
 
+    els.tagOptions.addEventListener("click", function (event) {
+      var button = event.target.closest(".tag-chip");
+      if (!button) return;
+      if (button.hasAttribute("data-tag-all")) {
+        selectedTags.clear();
+      } else {
+        var tag = button.getAttribute("data-filter-tag");
+        if (selectedTags.has(tag)) selectedTags.delete(tag);
+        else selectedTags.add(tag);
+      }
+      syncTagFilters();
+      applyFilters(true);
+    });
+    els.detailBody.addEventListener("click", function (event) {
+      var button = event.target.closest("[data-detail-tag]");
+      if (!button) return;
+      var tag = button.getAttribute("data-detail-tag");
+      selectedTags.clear();
+      selectedTags.add(tag);
+      closeDetail();
+      syncTagFilters();
+      applyFilters(true);
+    });
+
+    els.tagToggle.addEventListener("click", function () {
+      setTagPanel(els.tagPanel.hidden);
+    });
+    els.tagDone.addEventListener("click", function () {
+      setTagPanel(false);
+      els.tagToggle.focus();
+    });
+
     els.from.addEventListener("change", function () { applyFilters(true); });
     els.to.addEventListener("change", function () { applyFilters(true); });
     els.reset.addEventListener("click", function () {
       CATEGORIES.forEach(function (category) {
         selectedCategories[category] = true;
       });
-      document.querySelectorAll(".chip").forEach(function (button) {
+      document.querySelectorAll("[data-category]").forEach(function (button) {
         button.classList.add("is-on");
         button.setAttribute("aria-pressed", "true");
       });
       els.from.value = "";
       els.to.value = "";
+      selectedTags.clear();
+      syncTagFilters();
+      setTagPanel(false);
       applyFilters(true);
     });
     els.close.addEventListener("click", closeDetail);
@@ -441,6 +539,7 @@
     document.addEventListener("keydown", function (event) {
       if (event.key === "Escape") {
         hideChooser();
+        setTagPanel(false);
         closeDetail();
       }
     });
@@ -473,6 +572,7 @@
         title: sighting.title || "Untitled sighting",
         category: sighting.category || "",
         displayCategory: displayCategory(sighting),
+        tags: normalizeTags(sighting.tags),
         date: sighting.date || "",
         report_date: sighting.report_date || "",
         dateUnknown: isUnknownDate(sighting.date),
@@ -511,6 +611,7 @@
       var generated = payload && payload.generated ? " · updated " + payload.generated : "";
       els.meta.textContent = title + generated + " · " + records.length + " records";
       addMarkers();
+      renderTagFilters();
       map.invalidateSize();
       applyFilters(true);
       setTimeout(function () {

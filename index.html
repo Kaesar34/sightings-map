@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#0b0f14">
   <title>Sightings Archive Map</title>
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/app.css?v=tags">
 </head>
 <body>
   <div class="app">
@@ -35,12 +35,23 @@
           <span>To</span>
           <input id="date-to" type="date" inputmode="none">
         </label>
+        <div id="tag-filter" class="tag-filter" hidden>
+          <button type="button" id="tag-toggle" class="tag-toggle" aria-expanded="false" aria-controls="tag-panel">Tags: All ▾</button>
+        </div>
         <button type="button" id="reset-filters" class="reset-btn">Reset</button>
       </div>
     </section>
 
     <main class="stage">
       <div id="map" role="application" aria-label="Sightings map"></div>
+      <section id="tag-panel" class="tag-panel" hidden aria-label="Tag filter">
+        <div class="tag-panel-toolbar">
+          <p>Tags <span>Choose one or more. Shows sightings matching any selected tag.</span></p>
+          <button type="button" id="tag-done" class="close-btn">Done</button>
+        </div>
+        <div id="tag-options" class="tag-options" role="group" aria-label="Filter by tag"></div>
+      </section>
+
       <p id="empty-state" class="empty-state" hidden>No sightings match these filters.</p>
       <p id="load-error" class="load-error" hidden></p>
 
@@ -64,6 +75,6 @@
   </div>
 
   <script src="vendor/leaflet/leaflet.js"></script>
-  <script src="js/app.js"></script>
+  <script src="js/app.js?v=tags"></script>
 </body>
 </html>

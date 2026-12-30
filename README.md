@@ -67,3 +67,7 @@ The same folder can be uploaded to Netlify or any other static host. Keep these 
 - `vendor/leaflet/`
 
 Map tiles come from OpenStreetMap’s keyless public tile service at `tile.openstreetmap.de`. The page darkens those tiles in CSS so the map stays readable on a car screen.
+
+## Tags
+
+Each sighting can include a `tags` array of specific entity or phenomenon labels, for example `"tags": ["Orb", "Lights Formation"]`. The map builds its tag filter from the tags present in the data; counts show the total across the archive. Selecting multiple tags shows sightings matching any of them. Tag filters combine with category and date filters. Records without tags remain visible when no tag is selected.
