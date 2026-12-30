@@ -1,21 +1,21 @@
 {
   "title": "Sightings Aggregator — Dec 2026",
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "window": {
     "start": "2026-11-28",
-    "end": "2026-12-29"
+    "end": "2026-12-30"
   },
   "notes": "Dates are the reported event date (with report_date recorded when newly published/reported on a later date). Where only a month or year is known, the date is YYYY-MM or YYYY. Coordinates are map-ready points for the reported city or area; see coordinate_note.",
   "counts": {
-    "total": 27,
+    "total": 40,
     "by_category": {
-      "UFO/UAP": 15,
-      "Paranormal": 7,
-      "Cryptid": 5
+      "UFO/UAP": 25,
+      "Paranormal": 8,
+      "Cryptid": 7
     },
     "by_status": {
-      "Unverified - Plausible": 17,
-      "Likely Misidentified": 7,
+      "Unverified - Plausible": 25,
+      "Likely Misidentified": 12,
       "Likely Hoax / CGI": 2,
       "Credible - Multi-Source": 1
     }
@@ -677,6 +677,369 @@
       ],
       "verification_status": "Unverified - Plausible",
       "verification_notes": "Secondhand family memory and local haunting lore rather than a newly witnessed sighting; no physical or photographic evidence."
+    },
+    {
+      "id": "S-028",
+      "title": "Shifting lights form a square, then strobe into a circle over Pottstown",
+      "category": "UFO/UAP",
+      "date": "2026-12-29",
+      "report_date": "2026-12-29",
+      "location": "Pottstown, PA, USA",
+      "lat": 40.2454,
+      "lng": -75.6496,
+      "coordinate_note": "Pottstown borough center; exact viewing spot not given.",
+      "description": "UFOIndex report #2492 (about 7:45pm): a witness saw a group of lights moving around that formed a square shape, after which two strobe lights moved into a circle formation. Classified by UFOIndex as lights in the sky, orb/sphere.",
+      "correlation_notes": "Same state (Pennsylvania) as archived Paranormal S-010 (Old Stone Jail, Ebensburg, PA, Dec 21; ~170 mi west). UFOIndex also lists an earlier Pottstown cigar/cylinder lights report (#2467, Dec 5, 2026).",
+      "sources": [
+        {
+          "label": "UFOIndex report #2492: Orb / Sphere UFO sighting in Pottstown, Pennsylvania",
+          "url": "https://www.ufoindex.com/report?report=2492"
+        },
+        {
+          "label": "UFOIndex: UFO sightings in December 2026",
+          "url": "https://www.ufoindex.com/sightings/2026/12"
+        }
+      ],
+      "media": [],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Single anonymous database report with no photo or video (UFOIndex image is AI art). Strobing lights shifting into geometric formations is consistent with a drone light show or a group of hobby drones; no matching event was found for Dec 29 in Pottstown (a pagoda light show is planned for New Year's Eve in nearby Reading, a different night). No corroborating witnesses found."
+    },
+    {
+      "id": "S-029",
+      "title": "Red light turns white and splits into two orbs over Ireland",
+      "category": "UFO/UAP",
+      "date": "2026-12",
+      "report_date": "2026-12-30",
+      "location": "Ireland (exact town not given)",
+      "lat": 53.4129,
+      "lng": -8.2439,
+      "coordinate_note": "Ireland country centroid; the witness did not name a town.",
+      "description": "An eyewitness clip (2 min 15 s) shared by @maniaUFO on Dec 30: the witness saw a red light about 1 km away that seemed too low, slow and large to be an aircraft. About two minutes later it had turned into a roundish white light, which then appeared to split into two orbs, one emerging from the other. The witness said it was 'today', so the date is likely Dec 29–30 but is not confirmed.",
+      "correlation_notes": "Joins the UK & Ireland cluster: same week as the Milton Keynes cloud lights (S-030) and Leeds lights (S-040), and the archived UK paranormal reports S-011, S-026 and S-027.",
+      "sources": [
+        {
+          "label": "@maniaUFO on X: Strange UFO sighting in Ireland",
+          "url": "https://x.com/maniaUFO/status/2138173837556482121"
+        }
+      ],
+      "media": [
+        "https://x.com/maniaUFO/status/2138173837556482121"
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Single anonymous witness relayed by an aggregator account, with no location or exact date. A red light becoming white and appearing to split is consistent with an aircraft turning (nav/landing lights) or two drones separating, though the witness rejects the aircraft explanation. No local press or second witness found."
+    },
+    {
+      "id": "S-030",
+      "title": "Pulsing disc-shaped lights in low clouds over Great Linford, Milton Keynes",
+      "category": "UFO/UAP",
+      "date": "2026-12-26",
+      "report_date": "2026-12-29",
+      "location": "Great Linford, Milton Keynes, Buckinghamshire, England, UK",
+      "lat": 52.0686,
+      "lng": -0.7637,
+      "coordinate_note": "Great Linford village, northern Milton Keynes.",
+      "description": "At 6:13pm on Boxing Day, a witness's wife and son's partner filmed glowing disc-shaped lights silently pulsing in the low cloud over Great Linford, plus a small moving white dot. The witness said there was no visible light source underneath. Clip (25 s) shared on X on Dec 29.",
+      "correlation_notes": "The Paranormal Observer's Great Linford page lists no recorded haunted sites in the village itself. The nearest are The Auctioneers pub in Northampton (~13 mi, apparitions), RAF Weston-on-the-Green near Bicester (~24 mi) and Minsden Chapel, Hitchin (~24 mi). Joins the UK & Ireland cluster with S-029, S-040, S-011, S-026 and S-027.",
+      "sources": [
+        {
+          "label": "@maniaUFO on X: Glowing UFO orbs over Milton Keynes",
+          "url": "https://x.com/maniaUFO/status/2137812238081617943"
+        },
+        {
+          "label": "The Paranormal Observer: Paranormal phenomena reported near Great Linford",
+          "url": "https://thedarkives.org/uk/england/buckinghamshire/great-linford"
+        }
+      ],
+      "media": [
+        "https://x.com/maniaUFO/status/2137812238081617943"
+      ],
+      "verification_status": "Likely Misidentified",
+      "verification_notes": "Pulsing discs on a low cloud base are the classic signature of skybeam or searchlight projectors, often used at Christmas and Boxing Day events. The beams themselves are often invisible below the cloud, which matches the witness's 'no light underneath'. No source projector was confirmed, and the moving white dot is unexplained (possibly an aircraft or drone). Two people filmed it."
+    },
+    {
+      "id": "S-031",
+      "title": "Black pyramid-shaped object hovers motionless over Pimpri-Chinchwad",
+      "category": "UFO/UAP",
+      "date": "2026-12-02",
+      "report_date": "2026-12-29",
+      "location": "Pimpri-Chinchwad, Maharashtra, India",
+      "lat": 18.6298,
+      "lng": 73.7997,
+      "coordinate_note": "Pimpri-Chinchwad city center (Pune metro area).",
+      "description": "At about 5:40pm on Dec 2, a Pimpri-Chinchwad resident on an apartment terrace photographed and filmed a dark, angular, pyramid- or triangle-shaped object. It appeared to stay still at about the height of domestic airliners, then vanished after briefly passing behind clouds. It was filed with NUFORC (#203052), first covered Dec 14, and picked up by Coast to Coast AM on Dec 29.",
+      "correlation_notes": "Same shape as the Antioquia cockpit 'black pyramid' (S-034) that recirculated the same week. No archived paranormal or cryptid entries in India.",
+      "sources": [
+        {
+          "label": "Coast to Coast AM: Puzzling UFO spotted over Indian city (Dec 29)",
+          "url": "https://news.iheart.com/featured/coast-to-coast-am/content/2026-12-29-watch-puzzling-ufo-spotted-over-indian-city/"
+        },
+        {
+          "label": "The Paranormal Observer: Witness reports black pyramid-shaped object over Pimpri-Chinchwad",
+          "url": "https://thedarkives.org/news/story/witness-reports-black-pyramid-shaped-object-hovering-over-pimpri-chinchwad"
+        },
+        {
+          "label": "UFO Sightings Daily (NUFORC 203052)",
+          "url": "https://www.ufosightingsdaily.com/2026/12/black-pyramid-ufo-hovers-motionless.html"
+        }
+      ],
+      "media": [
+        "https://x.com/PoliticPrepper/status/2138128930552861168"
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Single witness with a photo and video, filed with NUFORC and covered by several outlets that all trace back to that one witness. A dark object that seems still near sunset could be a balloon (including black 'solar' or party balloons), a kite, or a distant aircraft flying toward the viewer. Its size and distance can't be measured from one camera. No other witnesses were found."
+    },
+    {
+      "id": "S-032",
+      "title": "'Jellyfish' object with trailing strands hovers over the Caspian off Aktau",
+      "category": "UFO/UAP",
+      "date": "2026-12-20",
+      "report_date": "2026-12-29",
+      "location": "Rocky Trail seafront, Aktau, Mangystau Region, Kazakhstan",
+      "lat": 43.6532,
+      "lng": 51.1975,
+      "coordinate_note": "Aktau seafront on the Caspian Sea.",
+      "description": "Residents filmed a small dark object with several long, thin trailing strands hovering above the Caspian Sea near Aktau's Rocky Trail for about five minutes before it disappeared. It was covered by Kazakh local media (Lada.kz, Liter.kz), and Scott C. Waring publicized it on Dec 29, comparing it to an Alaska 'jellyfish' UFO.",
+      "correlation_notes": "Part of a global 'jellyfish UFO' pattern: AARO attributed the Iraq jellyfish footage to balloons (The Paranormal Observer, Dec 29). No archived reports nearby.",
+      "sources": [
+        {
+          "label": "The Paranormal Observer: 'Jellyfish' UFO reported over Caspian Sea near Aktau",
+          "url": "https://thedarkives.org/news/story/jellyfish-ufo-reported-over-caspian-sea-near-aktau"
+        },
+        {
+          "label": "Lada.kz: UFO or kite? Object with 'tentacles' seen over the sea in Aktau",
+          "url": "https://www.lada.kz/aktau_news/society/162223-nlo-ili-vozdushnyi-zmei-neobychnyi-obekt-s-shchupaltsami-zametili-nad-morem-v-aktau.html"
+        },
+        {
+          "label": "Liter.kz: Mysterious 'flying jellyfish' filmed in Aktau",
+          "url": "https://liter.kz/zagadochnuiu-letaiushchuiu-meduzu-sniali-na-video-v-aktau-1797759340/"
+        }
+      ],
+      "media": [],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Video plus several local outlets, but all trace back to the same footage. Mangystau emergency services and police received no reports or calls. Local press raised a kite with streamers as an explanation, and a balloon cluster with trailing ribbons would also fit (AARO's finding for the Iraq 'jellyfish'). Not confirmed, so kept as plausible, with misidentification likely."
+    },
+    {
+      "id": "S-033",
+      "title": "Bright slow fireball over Tokai region triangulated off the Kii Peninsula",
+      "category": "UFO/UAP",
+      "date": "2026-12-28",
+      "report_date": "2026-12-28",
+      "location": "Tokai region / off the Kii Peninsula, Japan",
+      "lat": 33.4,
+      "lng": 135.9,
+      "coordinate_note": "Approximate end of the computed ground track, over the sea off the Kii Peninsula.",
+      "description": "At 18:23:10 JST on Dec 28, a bright fireball glowed for more than 4.7 seconds from 76.6 km down to below 37.2 km altitude. It was captured by cameras at Fuji and Hiratsuka and by two cameras at the Yamanashi Prefectural Science Center (looking southwest from Kofu). Many sighting reports came in, centered on the Tokai region.",
+      "correlation_notes": "No archived reports in Japan. Joins the late-December fireball wave alongside S-018 (Western Washington, Dec 27) and S-024 (Costa Rica, Dec 24).",
+      "sources": [
+        {
+          "label": "@dfuji1 (Daichi Fujii) on X: computed fireball ground trajectory",
+          "url": "https://x.com/dfuji1/status/2137493094383984698"
+        },
+        {
+          "label": "@science_ypsc (Yamanashi Prefectural Science Center) on X: fireball footage",
+          "url": "https://x.com/science_ypsc/status/2137538268115894675"
+        }
+      ],
+      "media": [
+        "https://x.com/dfuji1/status/2137493094383984698",
+        "https://x.com/science_ypsc/status/2137538268115894675"
+      ],
+      "verification_status": "Likely Misidentified",
+      "verification_notes": "Confirmed natural: simultaneous observations from Fuji and Hiratsuka triangulated it as a sporadic meteor entering at 18.7 km/s at a 26.7° angle over the sea off the Kii Peninsula. An independent science-center camera network also caught it. Filed under 'misidentified' only because it was reported as a mystery light; the event itself is well documented."
+    },
+    {
+      "id": "S-034",
+      "title": "Airline cockpit video of black 'pyramid' over clouds in Antioquia recirculates",
+      "category": "UFO/UAP",
+      "date": "unknown",
+      "report_date": "2026-12-28",
+      "location": "Over Medellín / Antioquia, Colombia",
+      "lat": 6.2442,
+      "lng": -75.5812,
+      "coordinate_note": "Medellín city center; filmed from an aircraft cruising above clouds.",
+      "description": "A 21-second video credited to airline captain César Murillo Pérez, filmed from the cockpit of an Airbus A320, shows a black pyramid-shaped figure that appears to sit above the clouds over Antioquia. It went viral on Spanish-language X on Dec 28–29.",
+      "correlation_notes": "Same shape and the same week's coverage as the Pimpri-Chinchwad black pyramid (S-031). No archived reports in Colombia.",
+      "sources": [
+        {
+          "label": "@RedDeApoyoSIC on X: Misterio en el cielo de Antioquia",
+          "url": "https://x.com/RedDeApoyoSIC/status/2137667994285146606"
+        },
+        {
+          "label": "El Tiempo: Pilot who filmed the supposed UFO over Medellín speaks",
+          "url": "https://www.eltiempo.com/amp/colombia/medellin/habla-piloto-que-grabo-un-supuesto-ovni-en-medellin-458420"
+        },
+        {
+          "label": "Minuto30: Was it a UFO? The pilot speaks about the Medellín video",
+          "url": "https://www.minuto30.com/si-era-un-ovni-por-fin-hablo-el-piloto-que-grabo-video-de-un-supuesto-ovni-mientras-sobrevolaba-medellin/962133/"
+        },
+        {
+          "label": "Reply on X: 'it's a fly stuck to the windshield'",
+          "url": "https://x.com/israelhurtadoa/status/2137757583079551150"
+        }
+      ],
+      "media": [
+        "https://x.com/RedDeApoyoSIC/status/2137667994285146606"
+      ],
+      "verification_status": "Likely Misidentified",
+      "verification_notes": "This appears to be recirculated footage: El Tiempo and Minuto30 published interviews with the pilot about a Medellín video earlier (original filming date not confirmed this run). The angular dark shape against bright clouds is consistent with an insect or debris on the windshield, the explanation replies offered. No air-traffic or radar confirmation."
+    },
+    {
+      "id": "S-035",
+      "title": "Anonymous OVNI video 'captured in Brazil' on Dec 28 goes viral",
+      "category": "UFO/UAP",
+      "date": "2026-12-28",
+      "report_date": "2026-12-29",
+      "location": "Brazil (exact location not given)",
+      "lat": -14.235,
+      "lng": -51.9253,
+      "coordinate_note": "Brazil country centroid; the post gives no city.",
+      "description": "A 48-second clip posted by @elalienistadoc on Dec 29 is captioned as a UFO sighting captured in Brazil on Dec 28, 2026. It drew about 900+ likes. The post gives no location, witness name or description.",
+      "correlation_notes": "Same window as Portal Vigília's report on 'unidentified' Sentinel-2 satellite detections over São Paulo and Tocantins (S-036).",
+      "sources": [
+        {
+          "label": "@elalienistadoc on X: Avistamiento OVNI captado en Brazil (28 Dic 2026)",
+          "url": "https://x.com/elalienistadoc/status/2138003285915435111"
+        }
+      ],
+      "media": [
+        "https://x.com/elalienistadoc/status/2138003285915435111"
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Anonymous, unlocated clip with no original uploader or witness statement, so it can't be cross-checked against flights, launches or press. The footage was not independently analyzed in this run. Recirculated or CGI clips are common on such accounts, so treat with caution."
+    },
+    {
+      "id": "S-036",
+      "title": "Sentinel-2 satellite frames over São Paulo and Tocantins labelled 'unidentified'",
+      "category": "UFO/UAP",
+      "date": "unknown",
+      "report_date": "2026-12-28",
+      "location": "Interior São Paulo state and Tocantins, Brazil",
+      "lat": -22.2,
+      "lng": -48.8,
+      "coordinate_note": "Approximate São Paulo interior point; a second detection was over Tocantins (exact coordinates not captured).",
+      "description": "Portal Vigília reported that the independent platform UFO OPTIX classified two ESA Sentinel-2 satellite detections, one over Tocantins and one over interior São Paulo state, as unidentified. In each image, three colored marks are a single moving object, not three lights.",
+      "correlation_notes": "Same window as the anonymous Brazil OVNI clip (S-035).",
+      "sources": [
+        {
+          "label": "Portal Vigília: Platform classifies satellite records as unidentified over SP and TO",
+          "url": "https://vigilia.com.br/satelite-sentinel-2-objetos-nao-identificados-sao-paulo-tocantins/"
+        },
+        {
+          "label": "Diário do Pará: Satellite detects unidentified flying objects over Brazil",
+          "url": "https://diariodopara.com.br/noticias/satelite-europeu-registra-objetos-misteriosos-sobre-o-brasil/"
+        }
+      ],
+      "media": [],
+      "verification_status": "Likely Misidentified",
+      "verification_notes": "Sentinel-2 captures color bands a fraction of a second apart, so any fast-moving object (usually an aircraft) appears as offset red, green and blue copies, which is exactly the 'three colored marks' described. Being 'unidentified' by an independent platform means no specific flight was matched, not that the object was anomalous. Incident dates were not captured in this run."
+    },
+    {
+      "id": "S-037",
+      "title": "Large silhouette steps out of forest in viral Sasquatch clip near Mission, BC",
+      "category": "Cryptid",
+      "date": "unknown",
+      "report_date": "2026-12-29",
+      "location": "Near Mission, British Columbia, Canada (unconfirmed)",
+      "lat": 49.133,
+      "lng": -122.3112,
+      "coordinate_note": "Mission, BC; the filming location is only suspected.",
+      "description": "A clip reposted by @maniaUFO on Dec 29 shows a large dark silhouette coming out of dense forest into a clearing, pausing, then going back into the woods. The poster says the exact location is unverified, but many suspect a hiking path near Mission, British Columbia.",
+      "correlation_notes": "Fraser Valley, BC is a long-standing Sasquatch report area. The Paranormal Observer ran a BC resident's Sasquatch claims dating back to 1998 the same week (not archived). No archived reports nearby.",
+      "sources": [
+        {
+          "label": "@maniaUFO on X: Eerie Sasquatch sighting caught on camera",
+          "url": "https://x.com/maniaUFO/status/2137807384043049407"
+        },
+        {
+          "label": "Original upload of the same video (earlier post)",
+          "url": "https://x.com/maniaUFO/status/2111498479772353011"
+        }
+      ],
+      "media": [
+        "https://x.com/maniaUFO/status/2111498479772353011/video/1"
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Recycled clip: the embedded video comes from an earlier post (status 2111498479772353011, months before December), so this is not a new event. The location is a guess, there's no named witness, and nothing in the frame is measurable. A person in dark clothing or a bear is the ordinary reading. Kept as unverified, flagged as recycled."
+    },
+    {
+      "id": "S-038",
+      "title": "Years of knocks, growls and 'running across the roof' on rural Commerce, GA property",
+      "category": "Cryptid",
+      "date": "1987",
+      "report_date": "2026-12-29",
+      "location": "Near Commerce, Jackson County, GA, USA",
+      "lat": 34.204,
+      "lng": -83.4571,
+      "coordinate_note": "Commerce, GA; the family property (100+ acres) is nearby but not pinpointed.",
+      "description": "A witness described disturbances that began after moving onto family land near Commerce in early 1987, and continued at a second house built in 1988. They included frequent knocking, nearby growls, stones apparently thrown at the witness, a sense of being followed in the woods, and sounds their then-wife took for someone running across the roof. The witness says they never saw a creature. They separately claim a 2019 footprint find in Black Mountain, North Carolina.",
+      "correlation_notes": "Southeast cluster: about 130 mi from archived Cryptid S-014 (Peachtree Rock rock-throwing, SC), which describes the same thrown-rock behavior, and in the same region as UFO S-023 (Charleston, SC).",
+      "sources": [
+        {
+          "label": "The Paranormal Observer: Georgia witness recalls roof-running sounds and years of unexplained knocks",
+          "url": "https://thedarkives.org/news/story/georgia-witness-recalls-roof-running-sounds-and-years-of-unexplained-knocks"
+        },
+        {
+          "label": "Sasquatch Chronicles: Someone or something was running back and forth across the roof",
+          "url": "https://sasquatchchronicles.com/someone-or-something-was-running-back-and-forth-across-the-roof/"
+        }
+      ],
+      "media": [],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Sounds-only account recalled decades later by one witness; no creature seen and no recordings. Raccoons, squirrels or owls on roofs, falling acorns or limbs, and human trespassers are ordinary explanations that weren't ruled out. Published Dec 29 via Sasquatch Chronicles and The Paranormal Observer."
+    },
+    {
+      "id": "S-039",
+      "title": "John Arcilla recalls a man on a dormitory azotea who was never there",
+      "category": "Paranormal",
+      "date": "unknown",
+      "report_date": "2026-12-30",
+      "location": "Sister's dormitory, Philippines (city not stated; pinned at Manila)",
+      "lat": 14.5995,
+      "lng": 120.9842,
+      "coordinate_note": "Manila; the dormitory location was not disclosed.",
+      "description": "Actor John Arcilla said that years ago, leaving his sister's dormitory in the rain, he looked back at the azotea (roof terrace) and saw a man glaring toward them. His sister said it was the owner's son. Three days later she called to say the owner's son had not been there that day. He also recounted his mother hearing groaning in a kitchen corner where someone had reportedly been killed.",
+      "correlation_notes": "No archived reports in the Philippines.",
+      "sources": [
+        {
+          "label": "Philstar: John Arcilla recalls first brush with the supernatural (Dec 30)",
+          "url": "https://www.philstar.com/entertainment/2026/12/30/2579997/john-arcilla-recalls-first-brush-supernatural"
+        },
+        {
+          "label": "Manila Bulletin: John Arcilla admits fear of ghosts after eerie personal encounter",
+          "url": "https://mb.com.ph/2026/11/11/john-arcilla-admits-fear-of-ghosts-after-eerie-personal-encounter"
+        }
+      ],
+      "media": [],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "A celebrity's recollection from years ago, shared at press events for his MMFF horror film 'Haunted Carnival', so it has promotional context. No independent witness besides his sister's secondhand account. Mistaken identity (another resident or visitor) is the ordinary explanation."
+    },
+    {
+      "id": "S-040",
+      "title": "Mysterious lights over Leeds tied to Christmas light show",
+      "category": "UFO/UAP",
+      "date": "2026-12",
+      "report_date": "2026-12-29",
+      "location": "Leeds, West Yorkshire, England, UK",
+      "lat": 53.8008,
+      "lng": -1.5491,
+      "coordinate_note": "Leeds city center; exact viewing location not given.",
+      "description": "@ParanormalLink_ shared footage on Dec 29 of mysterious lights over Leeds as part of a roundup with Foley, Alabama UFO lights, an unexplained boom near Dothan, Alabama, and unverified 'possible UFO crash' claims. The post itself says a Christmas light show may explain the Leeds footage.",
+      "correlation_notes": "UK & Ireland cluster with S-029 (Ireland) and S-030 (Milton Keynes). Its roundup also connects to the Alabama cluster: archived S-019 (Foley), and a loud mystery boom across southeast Alabama on Dec 26 that WTVY reported (NASA: possibly a sonic boom; meteor also suggested; neither confirmed).",
+      "sources": [
+        {
+          "label": "@ParanormalLink_ on X: Leeds lights, Foley UFO, Dothan boom",
+          "url": "https://x.com/ParanormalLink_/status/2137939758882111586"
+        },
+        {
+          "label": "WTVY: Mystery boom sparks theories across Dothan area (Dec 26)",
+          "url": "https://www.wtvy.com/2026/12/26/mystery-boom-sparks-theories-across-dothan-area/"
+        }
+      ],
+      "media": [
+        "https://x.com/ParanormalLink_/status/2137939758882111586"
+      ],
+      "verification_status": "Likely Misidentified",
+      "verification_notes": "Even the poster says the Leeds footage may be a Christmas light show, and seasonal skybeams are a common source of moving lights on clouds. No local press or second witness for Leeds was found, and the 'UFO crash' claims have no source."
     }
   ]
 }

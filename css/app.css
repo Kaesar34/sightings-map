@@ -501,10 +501,18 @@ a:focus-visible {
   font-size: 0.9rem;
 }
 
-.coord-note {
+.coord-note,
+.date-note {
   margin: 0 0 14px;
   color: var(--muted);
   font-size: 0.92rem;
+}
+
+.date-note {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 2px solid var(--line);
+  background: #0d141c;
 }
 
 /* Narrow screens: bottom sheet */

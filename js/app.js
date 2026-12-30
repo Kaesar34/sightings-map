@@ -85,29 +85,32 @@
     return category;
   }
 
-  function pad2(n) {
-    return String(n).padStart(2, "0");
+  function isUnknownDate(dateStr) {
+    var s = String(dateStr || "").trim().toLowerCase();
+    return !s || s === "unknown" || s === "n/a" || s === "na" || s === "none";
   }
 
-  function incidentSpan(dateStr) {
+  function incidentPoint(dateStr) {
     var s = String(dateStr || "").trim();
-    if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return { start: s, end: s, raw: s };
+    if (isUnknownDate(s)) return null;
+    if (/^\d{4}-\d{2}-\d{2}$/.test(s)) {
+      return { point: s, precision: "day", raw: s };
+    }
     if (/^\d{4}-\d{2}$/.test(s)) {
-      var parts = s.split("-");
-      var year = Number(parts[0]);
-      var month = Number(parts[1]);
-      var last = new Date(Date.UTC(year, month, 0)).getUTCDate();
-      return { start: s + "-01", end: s + "-" + pad2(last), raw: s };
+      var month = Number(s.split("-")[1]);
+      if (month >= 1 && month <= 12) {
+        return { point: s + "-01", precision: "month", raw: s };
+      }
     }
     if (/^\d{4}$/.test(s)) {
-      return { start: s + "-01-01", end: s + "-12-31", raw: s };
+      return { point: s + "-01-01", precision: "year", raw: s };
     }
     return null;
   }
 
   function formatDate(dateStr) {
     var s = String(dateStr || "").trim();
-    if (!s) return "Not recorded";
+    if (isUnknownDate(s)) return "Unknown";
     if (/^\d{4}-\d{2}-\d{2}$/.test(s)) {
       var d = new Date(s + "T00:00:00Z");
       if (!isNaN(d.getTime())) {
@@ -185,10 +188,10 @@
 
   function matchesFilters(record, filters) {
     if (!filters.categories[record.displayCategory]) return false;
-    var span = record.span;
-    if (!span) return !filters.from && !filters.to;
-    if (filters.from && span.end < filters.from) return false;
-    if (filters.to && span.start > filters.to) return false;
+    var point = record.datePoint;
+    if (!point) return !filters.from && !filters.to;
+    if (filters.from && point.point < filters.from) return false;
+    if (filters.to && point.point > filters.to) return false;
     return true;
   }
 
@@ -297,6 +300,12 @@
         "<div><dt>Incident date</dt><dd>" + escapeHtml(formatDate(record.date)) + "</dd></div>" +
         "<div><dt>Report date</dt><dd>" + escapeHtml(record.report_date ? formatDate(record.report_date) : "Not recorded") + "</dd></div>" +
       "</dl>" +
+      (record.dateUnknown
+        ? '<p class="date-note">Incident date is unknown. This pin stays on the map until a date range is set.</p>'
+        : "") +
+      (record.datePoint && record.datePoint.precision !== "day"
+        ? '<p class="date-note">Only a partial incident date is recorded. The date filter treats it as ' + escapeHtml(record.datePoint.point) + ", the start of that period.</p>"
+        : "") +
       (record.coordinate_note
         ? '<p class="coord-note">' + escapeHtml(record.coordinate_note) + "</p>"
         : "") +
@@ -466,7 +475,8 @@
         displayCategory: displayCategory(sighting),
         date: sighting.date || "",
         report_date: sighting.report_date || "",
-        span: incidentSpan(sighting.date),
+        dateUnknown: isUnknownDate(sighting.date),
+        datePoint: incidentPoint(sighting.date),
         location: sighting.location || "",
         lat: lat,
         lng: lng,
