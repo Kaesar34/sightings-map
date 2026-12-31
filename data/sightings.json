@@ -1,23 +1,23 @@
 {
   "title": "Sightings Aggregator — Dec 2026",
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "window": {
     "start": "2026-11-28",
-    "end": "2026-12-30"
+    "end": "2026-12-31"
   },
   "notes": "Dates are the reported event date (with report_date recorded when newly published/reported on a later date). Where only a month or year is known, the date is YYYY-MM or YYYY. Coordinates are map-ready points for the reported city or area; see coordinate_note.",
   "counts": {
-    "total": 40,
+    "total": 51,
     "by_category": {
-      "UFO/UAP": 25,
-      "Paranormal": 8,
+      "UFO/UAP": 35,
+      "Paranormal": 9,
       "Cryptid": 7
     },
     "by_status": {
-      "Unverified - Plausible": 25,
-      "Likely Misidentified": 12,
+      "Unverified - Plausible": 31,
+      "Likely Misidentified": 15,
       "Likely Hoax / CGI": 2,
-      "Credible - Multi-Source": 1
+      "Credible - Multi-Source": 3
     }
   },
   "sightings": [
@@ -1170,6 +1170,344 @@
       "verification_notes": "Even the poster says the Leeds footage may be a Christmas light show, and seasonal skybeams are a common source of moving lights on clouds. No local press or second witness for Leeds was found, and the 'UFO crash' claims have no source.",
       "tags": [
         "Lights"
+      ]
+    },
+    {
+      "id": "S-041",
+      "title": "Orange fireball, flash and house-shaking boom over Khapa and Saoner, Nagpur",
+      "category": "UFO/UAP",
+      "date": "2026-12-30",
+      "report_date": "2026-12-31",
+      "location": "Khapa / Saoner / Kalmeshwar, Nagpur district, Maharashtra, India",
+      "lat": 21.4236,
+      "lng": 78.9817,
+      "coordinate_note": "Khapa town; reports span Khapa, Saoner, Kalmeshwar, Mohpa, Patansawangi and Parshivni.",
+      "description": "Around 9:00–9:30pm IST on Wednesday Dec 30, residents of Khapa, Saoner and nearby villages saw a large bright orange object streak across the sky and head downward, followed seconds later by a loud bang and vibrations that shook houses. Khapa resident Maksud Sheikh described the orange object descending; Rupendra Naik in Saoner reported vibrations at about 9:30pm. Local CCTV reportedly caught a bright flash. Police were called about a possible explosion in the Mohpa police station area, but a check at AMA Company in Mohpa found no blast, and explosives firms in the Kondhali area reported nothing. Nagpur Rural SSP Dr Harssh A Poddar ordered a daylight search on Dec 31. Witnesses on X (e.g. @vedant_bhure) posted fireball footage from Nagpur.",
+      "correlation_notes": "Second Maharashtra entry after S-031 (black pyramid over Pimpri-Chinchwad, ~600 km west). Joins the late-December fireball wave (S-024 Costa Rica, S-018 Western Washington, S-033 Tokai/Kii, S-017 Chiang Mai). No ghost or paranormal reports were found in the Khapa/Saoner area in this window.",
+      "sources": [
+        {
+          "label": "The Live Nagpur: Mysterious meteor-like object lights up sky, alarms residents in Khapa, Saoner",
+          "url": "https://thelivenagpur.com/2026/12/31/mysterious-meteor-like-object-lights-up-sky-alarms-residents-in-khapa-saoner/"
+        },
+        {
+          "label": "Maharashtra Times: Nagpur meteor sighting explained (fireball and sonic boom)",
+          "url": "https://maharashtratimes.com/gadget-news/science-technology/nagpur-meteor-sighting-explained-why-bright-orange-fireball-shook-houses-in-khapa-and-saoner/articleshow/137191482.cms"
+        },
+        {
+          "label": "Lokmat: Meteorite impact or explosion? Houses in Khapa, Patansawangi, Parshivni shaken",
+          "url": "https://www.lokmat.com/nagpur/was-it-a-meteorite-impact-or-an-explosion-what-fell-from-the-sky-villagers-claim-that-houses-in-khapa-patansawangi-parshivni-areas-were-shaken-a941/"
+        },
+        {
+          "label": "TV9 Marathi: Orange ball and explosion shakes Khapa villages",
+          "url": "https://www.tv9marathi.com/maharashtra/nagpur/nagpur-meteorite-fall-orange-ball-and-explosion-shakes-khapa-villages-1840596.html"
+        },
+        {
+          "label": "Zee 24 Taas: Bright flash of light in the sky, suspected meteorite",
+          "url": "https://www.zee24taas.com/maharashtra/nagpur/article-nagpur-news-today-seen-bright-flash-of-light-in-the-sky-suspected-meteorite-object-mysterious-noise-1222524"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@vedant_bhure on X: bright fireball/meteor over Nagpur",
+          "url": "https://x.com/vedant_bhure/status/2138488476261568906"
+        },
+        {
+          "type": "photo",
+          "label": "The Live Nagpur article image",
+          "url": "https://thelivenagpur.com/wp-content/uploads/2026/12/IMG_fe061b71-e813-4bc4-90a2-14839fbecce7.webp"
+        }
+      ],
+      "verification_status": "Credible - Multi-Source",
+      "verification_notes": "Five regional outlets, police statements, CCTV and X witness video agree on the time, the bright orange light and the boom that followed. Police found no explosion on the ground. The light-then-boom pattern fits a bright bolide breaking up with a sonic boom (Maharashtra Times cites NASA and IMO explanations), so this is a credible fireball event. Most likely a natural meteor; whether any meteorites reached the ground is unconfirmed pending the police search.",
+      "tags": [
+        "Fireball",
+        "Flash and Boom"
+      ]
+    },
+    {
+      "id": "S-042",
+      "title": "Glowing red streak with white core seen only in photos over Mount Airy",
+      "category": "UFO/UAP",
+      "date": "2026-12-28",
+      "report_date": "2026-12-30",
+      "location": "Mount Airy, North Carolina, USA",
+      "lat": 36.447,
+      "lng": -80.3671,
+      "coordinate_note": "Coordinates the witness gave (36.44703 N, 80.36710 W).",
+      "description": "Witnesses who posted on Reddit took two night photos at 7:37pm on Dec 28, one second apart. The photos show an elongated object glowing red along its length, with a bright white core and a flaring white tail, and a smaller white light nearby in the wide shot. The witnesses say they never saw or heard anything at the time. It only showed up when they looked at the photos later. UFO Sightings Daily (Scott C. Waring) called it a cloaked craft.",
+      "correlation_notes": "Joins the Southeast cluster with S-023 (Charleston triangle video) and the SC/GA paranormal and Bigfoot reports (S-014, S-038). No paranormal reports were found for Mount Airy in this window.",
+      "sources": [
+        {
+          "label": "UFO Sightings Daily: Glowing red UFO streaks across the night sky over Mount Airy, NC",
+          "url": "https://www.ufosightingsdaily.com/2026/12/glowing-red-ufo-streaks-across-night.html"
+        },
+        {
+          "label": "The Paranormal Observer: Red light in Mount Airy night photographs prompts UFO claim",
+          "url": "https://thedarkives.org/news/ufo-uap"
+        }
+      ],
+      "media": [],
+      "verification_status": "Likely Misidentified",
+      "verification_notes": "Only one source chain (Reddit to Waring, then The Paranormal Observer), and the object was invisible to the naked eye. Something that appears in a single long-exposure frame and was never seen is a classic sign of a camera artifact: lens flare, a light moving during the exposure, or an aircraft or vehicle light trail.",
+      "tags": [
+        "Lights"
+      ]
+    },
+    {
+      "id": "S-043",
+      "title": "Bright elongated object with surrounding lights crosses morning sky over Cerro Azul",
+      "category": "UFO/UAP",
+      "date": "2026-12-23",
+      "report_date": "2026-12-30",
+      "location": "Cerro Azul, Veracruz, Mexico",
+      "lat": 21.192,
+      "lng": -97.74,
+      "coordinate_note": "Cerro Azul town center.",
+      "description": "A witness filmed a bright white, elongated object moving quickly across a clear blue morning sky at about 7:20am on Dec 23. Several lights appeared to be around it. Scott C. Waring publicised the clip on Dec 30 and called it a solid craft. He also pointed to a second white mark in a wider frame.",
+      "correlation_notes": "Huasteca Veracruzana cluster: about 20 km south of the Dec 28 Chinampa de Gorostiza light (S-044). Both were reported on Dec 30. A shadow-figure video from an unspecified location in Mexico went viral the same day (S-048).",
+      "sources": [
+        {
+          "label": "The Paranormal Observer: Bright object reported crossing morning sky over Cerro Azul, Mexico",
+          "url": "https://thedarkives.org/news/story/bright-object-reported-crossing-morning-sky-over-cerro-azul-mexico"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "label": "Paranormal Observer cover image",
+          "url": "https://assets.thedarkives.org/page-images/news/observer/bright-object-reported-crossing-morning-sky-over-cerro-azul-mexico-cover.jpg"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "One witness clip relayed through Waring. The Paranormal Observer notes that brightness and apparent shape can't establish what it was. In daylight, a sunlit aircraft or its contrail, or a balloon, is a plausible prosaic candidate, but no flight match was found.",
+      "tags": [
+        "Unidentified Object",
+        "Lights"
+      ]
+    },
+    {
+      "id": "S-044",
+      "title": "Fast-moving bright light filmed over Rancho El Porvenir, Chinampa de Gorostiza",
+      "category": "UFO/UAP",
+      "date": "2026-12-28",
+      "report_date": "2026-12-30",
+      "location": "Rancho El Porvenir, Chinampa de Gorostiza, Veracruz, Mexico",
+      "lat": 21.3667,
+      "lng": -97.7333,
+      "coordinate_note": "Chinampa de Gorostiza municipal seat; ranch location not given.",
+      "description": "On the night of Dec 28, a witness at Rancho El Porvenir filmed a bright light moving across the sky at high speed. Other people reportedly saw it too. The clip went viral on social media, and local TV Azteca Veracruz reported it on Dec 30 without identifying the object.",
+      "correlation_notes": "About 20 km north of the Cerro Azul daylight object (S-043), five days later. Two UFO reports from the same corner of northern Veracruz in one week.",
+      "sources": [
+        {
+          "label": "Azteca Veracruz: VIDEO, OVNI captured in Chinampa de Gorostiza",
+          "url": "https://www.aztecaveracruz.com/tendencia/video-captan-ovni-en-chinampa-de-gorostiza-veracruz-habitantes-quedan-impactados/"
+        }
+      ],
+      "media": [],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Reported by local TV and reportedly seen by several people, but no independent witness posts were located. A fast-moving bright light at night could be a meteor, a satellite flare or an aircraft. No fireball log entry was found to check against.",
+      "tags": [
+        "Lights"
+      ]
+    },
+    {
+      "id": "S-045",
+      "title": "Five silent white lights circle in cloud above a Seoul hotel",
+      "category": "UFO/UAP",
+      "date": "2026-12-02",
+      "report_date": "2026-12-29",
+      "location": "Seoul, South Korea",
+      "lat": 37.5665,
+      "lng": 126.978,
+      "coordinate_note": "Seoul city center; the hotel (a Travelodge) is not otherwise located.",
+      "description": "A married couple on the 21st (top) floor of a Travelodge hotel in Seoul say five white lights moved together in a circle within the clouds overhead for about 40 seconds at around 8:15pm on Dec 2, then vanished. They heard no sound and saw no wings or navigation lights. The wife recorded the lights. Scott C. Waring publicised the footage on Dec 29 after it was submitted to a UFO reporting platform.",
+      "correlation_notes": "Second Korean entry after S-005 (Daegu flying-wing clip).",
+      "sources": [
+        {
+          "label": "The Paranormal Observer: Couple report five silent white lights circling above Seoul hotel",
+          "url": "https://thedarkives.org/news/story/couple-report-five-silent-white-lights-circling-above-seoul-hotel"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "label": "Paranormal Observer cover image",
+          "url": "https://assets.thedarkives.org/page-images/news/observer/couple-report-five-silent-white-lights-circling-above-seoul-hotel-cover.jpg"
+        }
+      ],
+      "verification_status": "Likely Misidentified",
+      "verification_notes": "Silent white lights circling together inside a cloud layer over a dense city are the signature of advertising searchlights or skybeams projected onto the clouds. Only one source chain. Not rated a hoax, since the footage itself isn't disputed.",
+      "tags": [
+        "Lights Formation",
+        "Orb"
+      ]
+    },
+    {
+      "id": "S-046",
+      "title": "PSNI FOI: white disc, 'mother ship' and green-red flash among seven 2026 UFO calls",
+      "category": "UFO/UAP",
+      "date": "2026",
+      "report_date": "2026-12-31",
+      "location": "Belfast and Crumlin, Co. Antrim, Northern Ireland, UK",
+      "lat": 54.5973,
+      "lng": -5.9301,
+      "coordinate_note": "Belfast city center; four of the seven calls came from Crumlin (~20 km west).",
+      "description": "A freedom of information response shows the Police Service of Northern Ireland logged seven UFO or alien-related reports in 2026: three from Belfast and four from Crumlin. That is more than double the three a year in 2024 and 2025. One Belfast caller reported 'a white disc in the sky, it went over the house, then a big mother ship in Scotland'. Another saw a 'green and red light, then a flash' and wanted police to know in case of similar reports. A third believed he had seen a UFO. Three Crumlin calls had 'no clear message identified', and the fourth was about aliens stealing a woman's inventions. The Northern Ireland UFO Society says most incidents have conventional explanations, but nothing can be ruled out.",
+      "correlation_notes": "UK & Ireland cluster: S-029 (splitting orb over Ireland), S-030 (Milton Keynes), S-040 (Leeds), and paranormal S-027 (Eglinton Castle, Scotland). The Belfast caller's 'mother ship in Scotland' also points toward the Scottish entry.",
+      "sources": [
+        {
+          "label": "The Irish Times: PSNI received seven UFO reports this year",
+          "url": "https://www.irishtimes.com/ireland/2026/12/31/flashing-lights-flying-discs-and-a-mother-ship-psni-received-seven-ufo-reports-this-year/"
+        },
+        {
+          "label": "ITV News: 'Green and red light, then a flash' – PSNI logs seven UFO reports across year",
+          "url": "https://www.itv.com/news/2027-12-31/green-and-red-light-then-a-flash-psni-logs-seven-ufo-reports-across-year"
+        }
+      ],
+      "media": [],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Official police records (FOI), covered by both The Irish Times and ITV, confirm the calls were made. They don't confirm any object. A green-and-red light followed by a flash matches aircraft navigation lights or a meteor. Exact dates weren't released.",
+      "tags": [
+        "Disc",
+        "Lights"
+      ]
+    },
+    {
+      "id": "S-047",
+      "title": "Romanian civil alert over unidentified aerial targets heading east in Galați County",
+      "category": "UFO/UAP",
+      "date": "2026-12-29",
+      "report_date": "2026-12-30",
+      "location": "Galați County, Romania",
+      "lat": 45.4353,
+      "lng": 28.008,
+      "coordinate_note": "Galați city; targets were reported moving toward the eastern part of the county.",
+      "description": "On Dec 29, Romanian emergency authorities sent a civilian warning (RO-Alert) in Galați County after unidentified aerial targets were seen moving toward the east of the county. Romania's defence ministry separately reported ten air-policing missions and 13 civilian warnings from Dec 26 to 29, amid rising drone-related threats near its borders.",
+      "correlation_notes": "First Romanian entry. Galați borders Ukraine and Moldova on the Danube, where cross-border drone incursions from the war are common.",
+      "sources": [
+        {
+          "label": "New Space Economy: UFO/UAP News, December 30, 2026 (Romania Galați alert)",
+          "url": "https://newspaceeconomy.ca/2026/12/30/ufo-uap-news-december-30-2026/"
+        }
+      ],
+      "media": [],
+      "verification_status": "Likely Misidentified",
+      "verification_notes": "Officially logged, but in this setting 'unidentified aerial targets' almost certainly means military drones (such as Shahed-type) straying from attacks on Ukrainian Danube ports, not anomalous craft. The defence ministry frames it as drone-related threats.",
+      "tags": [
+        "Unidentified Object"
+      ]
+    },
+    {
+      "id": "S-048",
+      "title": "Shadowy humanoid figure filmed lurking under a bridge in Mexico",
+      "category": "Paranormal",
+      "date": "2026-12",
+      "report_date": "2026-12-30",
+      "location": "Mexico (exact location not reported)",
+      "lat": 23.6345,
+      "lng": -102.5528,
+      "coordinate_note": "Country centroid; the video gives no place.",
+      "description": "A video circulating on Mexican social media appears to show the shadow of a mysterious humanoid figure lurking under a bridge. According to local media cited by Coast to Coast AM, it surfaced online earlier in December with few details about when or where it was filmed. It has gone viral and set off a wide range of theories.",
+      "correlation_notes": "Mexico had two new UFO reports from northern Veracruz the same week (S-043, S-044), but there's no location to show any geographic overlap.",
+      "sources": [
+        {
+          "label": "Coast to Coast AM: Watch: Eerie shadow figure filmed in Mexico",
+          "url": "https://news.iheart.com/featured/coast-to-coast-am/content/2026-12-30-watch-eerie-shadow-figure-filmed-in-mexico/"
+        }
+      ],
+      "media": [],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Second-hand (Coast to Coast citing local media), with no date, place or original uploader. A person, or a shadow cast under a bridge, is the obvious prosaic candidate. Can't be rated further without the original clip.",
+      "tags": [
+        "Shadow Figure"
+      ]
+    },
+    {
+      "id": "S-049",
+      "title": "Air France Flight 3532 crew's vanishing dark-red object, matched to a military radar trace (1994), revisited",
+      "category": "UFO/UAP",
+      "date": "1994-01-28",
+      "report_date": "2026-12-30",
+      "location": "Near Coulommiers, Seine-et-Marne, France",
+      "lat": 48.815,
+      "lng": 3.0836,
+      "coordinate_note": "Coulommiers; the sighting was from cruise altitude over the Paris region.",
+      "description": "At about 2:14pm on 28 Jan 1994, the crew of Air France Flight 3532 (Nice to London) saw an enormous dark red object over the Paris region that changed shape, seemed to turn transparent, and disappeared. Captain Jean-Charles Duboc described it. France's CNES unit SEPRA, led by Jean-Jacques Velasco, investigated and got a military radar trace from the same period. Velasco considered the case exceptional. The Paranormal Observer published a fresh review on Dec 30, 2026.",
+      "correlation_notes": "Joins the pilot-witness thread with S-003 (Southwest 247 at Midway) and S-034 (Antioquia A320 cockpit 'pyramid'). No paranormal overlap found near Coulommiers.",
+      "sources": [
+        {
+          "label": "The Paranormal Observer: Air France Flight 3532: what the pilots saw, and what the radar could establish",
+          "url": "https://thedarkives.org/news/story/air-france-flight-3532-what-the-pilots-saw-and-what-the-radar-could-establish"
+        }
+      ],
+      "media": [],
+      "verification_status": "Credible - Multi-Source",
+      "verification_notes": "Several crew witnesses, a government investigation (SEPRA, now GEIPAN), and an independent military radar trace from the same time. The article stresses that how the radar trace relates to what the crew saw is still debated, and a weather balloon has been suggested. It remains unresolved in France's official UAP history.",
+      "tags": [
+        "Unidentified Object"
+      ]
+    },
+    {
+      "id": "S-050",
+      "title": "'Massive UFO' video shared as filmed over Arlington National Cemetery",
+      "category": "UFO/UAP",
+      "date": "2026-12",
+      "report_date": "2026-12-31",
+      "location": "Arlington National Cemetery, Arlington, Virginia, USA",
+      "lat": 38.8783,
+      "lng": -77.0687,
+      "coordinate_note": "Arlington National Cemetery; filming spot and date not given.",
+      "description": "Aggregator account @UAPWixy posted a clip on Dec 31 described as 'a massive UFO filmed over the Arlington National Cemetery'. The post gives no witness, date or other details.",
+      "correlation_notes": "Not the same Arlington as S-001 (Arlington, MA). Sits under the Reagan National Airport approach and the restricted Washington airspace (P-56), where aircraft and helicopters are constant.",
+      "sources": [
+        {
+          "label": "@UAPWixy on X: massive UFO filmed over Arlington National Cemetery",
+          "url": "https://x.com/UAPWixy/status/2138523295947587850"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@UAPWixy clip",
+          "url": "https://x.com/UAPWixy/status/2138523295947587850"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "One aggregator repost with no original source, date or witness, and possibly an older clip being recirculated. Heavy aircraft traffic on the Reagan National approach is the main prosaic candidate. No local press or second witness found.",
+      "tags": [
+        "Unidentified Object"
+      ]
+    },
+    {
+      "id": "S-051",
+      "title": "Orb filmed over the Netherlands the night before New Year's Eve",
+      "category": "UFO/UAP",
+      "date": "2026-12-30",
+      "report_date": "2026-12-30",
+      "location": "Netherlands (exact town not given)",
+      "lat": 52.1326,
+      "lng": 5.2913,
+      "coordinate_note": "Country centroid; the post gives no town.",
+      "description": "X user @BMoret90611 posted 'amazing UAP/orb footage' on Dec 30 at about 11:54pm local time (22:54 UTC), saying it was filmed in the Netherlands ten minutes earlier.",
+      "correlation_notes": "Western Europe neighbour to the UK & Ireland cluster (S-029, S-030, S-040, S-046).",
+      "sources": [
+        {
+          "label": "@BMoret90611 on X: UAP/orb footage in the Netherlands",
+          "url": "https://x.com/BMoret90611/status/2138410930669256748"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@BMoret90611 clip",
+          "url": "https://x.com/BMoret90611/status/2138410930669256748"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "A single witness post with low engagement and no location. Fireworks are legal in the Netherlands around New Year, and sky lanterns and fireworks around Dec 30–31 often look like glowing orbs. Not confirmed either way.",
+      "tags": [
+        "Orb"
       ]
     }
   ]
