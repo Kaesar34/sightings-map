@@ -1,23 +1,23 @@
 {
   "title": "Sightings Aggregator — Dec 2026",
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "window": {
     "start": "2026-11-28",
-    "end": "2026-12-31"
+    "end": "2027-01-01"
   },
   "notes": "Dates are the reported event date (with report_date recorded when newly published/reported on a later date). Where only a month or year is known, the date is YYYY-MM or YYYY. Coordinates are map-ready points for the reported city or area; see coordinate_note.",
   "counts": {
-    "total": 51,
+    "total": 62,
     "by_category": {
-      "UFO/UAP": 35,
+      "UFO/UAP": 45,
       "Paranormal": 9,
-      "Cryptid": 7
+      "Cryptid": 8
     },
     "by_status": {
-      "Unverified - Plausible": 31,
-      "Likely Misidentified": 15,
+      "Unverified - Plausible": 38,
+      "Likely Misidentified": 16,
       "Likely Hoax / CGI": 2,
-      "Credible - Multi-Source": 3
+      "Credible - Multi-Source": 6
     }
   },
   "sightings": [
@@ -1508,6 +1508,412 @@
       "verification_notes": "A single witness post with low engagement and no location. Fireworks are legal in the Netherlands around New Year, and sky lanterns and fireworks around Dec 30–31 often look like glowing orbs. Not confirmed either way.",
       "tags": [
         "Orb"
+      ]
+    },
+    {
+      "id": "S-052",
+      "title": "Green New Year's Day fireball seen across Tokyo, Kanagawa and Aichi",
+      "category": "UFO/UAP",
+      "date": "2027-01-01",
+      "report_date": "2027-01-01",
+      "location": "Kanto and Tokai regions, Japan (Tokyo, Kawasaki, Hachioji, Kanagawa, Aichi/Nagoya)",
+      "lat": 35.6812,
+      "lng": 139.7671,
+      "coordinate_note": "Tokyo central point; witnesses spread from Tokyo/Kanagawa to Aichi, and the exact track isn't published yet.",
+      "description": "At about 18:27 JST on Jan 1, 2027 (09:27 UTC), dozens of people across the Kanto and Tokai regions posted on X about a large fireball. Many called it greenish or blue, some said it moved slowly and appeared to burst. An astronomy blogger in Hachioji timed it at 18:27:11 low in the southeast. A Kawasaki (Tama-ku) observer filmed it moving slowly across the southern sky. Dashcam footage was also mentioned, and Yahoo! Realtime collected posts under 'green large fireball over Tokyo'.",
+      "correlation_notes": "Third Japanese sky-flash case this month, after the Osaka purple flash and boom (S-006) and the Dec 28 Tokai/Kii Peninsula fireball (S-033). Part of the late-December/New Year fireball wave (S-041 Nagpur, S-053 Guatemala, S-054 Piedmont). No ghost reports were found in the same area for the same night.",
+      "sources": [
+        {
+          "label": "@HDV_blog on X: exploding fireball timed 18:27:11 from Hachioji",
+          "url": "https://x.com/HDV_blog/status/2138954574182649954"
+        },
+        {
+          "label": "@nagaonosora on X: slow fireball filmed from Kawasaki Tama-ku (via @rkaji repost)",
+          "url": "https://x.com/rkaji/status/2138940690604372306"
+        },
+        {
+          "label": "@tamasan201310 on X: greenish fireball about 18:30, others saw it in Aichi and Kanagawa",
+          "url": "https://x.com/tamasan201310/status/2138974849544360238"
+        },
+        {
+          "label": "@ochai_sheep on X: fireball seen from a car in Tokyo",
+          "url": "https://x.com/ochai_sheep/status/2138975614967406965"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@hosihosinosora clip, 18:27 fireball",
+          "url": "https://x.com/hosihosinosora/status/2138979507755241613"
+        },
+        {
+          "type": "video",
+          "label": "@nagaonosora Kawasaki clip",
+          "url": "https://twitter.com/nagaonosora/status/2138939562772615415/video/1"
+        },
+        {
+          "type": "photo",
+          "label": "@UWc71 post",
+          "url": "https://x.com/UWc71/status/2138975313749319802"
+        }
+      ],
+      "verification_status": "Credible - Multi-Source",
+      "verification_notes": "Many independent witnesses across at least three prefectures give the same time (18:27 JST), plus at least two videos and an amateur astronomer's timestamp. The color, speed and breakup point to a natural bolide (sporadic meteor or an early Quadrantid; the peak is Jan 4), not a craft. The event is real; it's archived as a fireball.",
+      "tags": [
+        "Fireball"
+      ]
+    },
+    {
+      "id": "S-053",
+      "title": "Luminous streak appears to dive into erupting Volcán de Fuego",
+      "category": "UFO/UAP",
+      "date": "2026-12-30",
+      "report_date": "2026-12-30",
+      "location": "Volcán de Fuego, Guatemala (Sacatepéquez / Chimaltenango / Escuintla)",
+      "lat": 14.4747,
+      "lng": -90.8806,
+      "coordinate_note": "Volcán de Fuego summit.",
+      "description": "Around 03:06 local time on Dec 30, the Afar TV live camera watching Volcán de Fuego recorded a bright trail crossing the sky toward the summit during an eruption. Online it was called a meteorite falling into the crater or a 'UFO entering the volcano'. INSIVUMEH says the 2D camera view creates an illusion that the object drops into the crater. It hasn't confirmed what the object was or any impact, and it warns people away from the plateau because of ballistic fragments. The clip went viral worldwide on Dec 31 and Jan 1.",
+      "correlation_notes": "Joins the late-December fireball wave (S-041 Nagpur, S-052 Japan, S-054 Piedmont). It's the nearest new UFO-tagged report to the Veracruz cluster (S-043, S-044), about 1,000 km away. No paranormal reports were found near Fuego.",
+      "sources": [
+        {
+          "label": "La Hora: Captan erupción y caída de un meteorito cerca del volcán de Fuego",
+          "url": "https://lahora.gt/nacionales/hloarca/2026/12/30/captan-erupcion-y-caida-de-un-meteorito-cerca-del-volcan-de-fuego-este-30-de-diciembre/"
+        },
+        {
+          "label": "Hemisferio Diario: Un destello cruza el cielo sobre el volcán de Fuego (INSIVUMEH)",
+          "url": "https://hemisferiodiario.com/nota/un-destello-cruza-el-cielo-sobre-el-volcan-de-fuego-la-ciencia-descarta-por-ahor-67097.html"
+        },
+        {
+          "label": "Chapin TV: Video capta erupción y caída de un meteorito",
+          "url": "https://www.chapintv.com/noticia/video-capta-erupcion-y-caida-de-un-meteorito-en-el-volcan-de-fuego/"
+        },
+        {
+          "label": "Publinews: Objeto luminoso sorprende durante erupción",
+          "url": "https://www.publinews.gt/tendencias/2026/12/30/video-extrano-objeto-luminoso-sorprende-durante-erupcion-del-volcan-de-fuego/"
+        },
+        {
+          "label": "UFO Sightings Daily: Bright UFO streaks down into erupting crater",
+          "url": "https://www.ufosightingsdaily.com/2026/12/bright-ufo-streaks-down-into-erupting.html"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "label": "La Hora still (Afar TV)",
+          "url": "https://lahora.gt/wp-content/uploads/sites/5/2026/12/volcan-de-fuego-y-meteorito.jpeg"
+        },
+        {
+          "type": "video",
+          "label": "@Breaking2003 repost of the footage",
+          "url": "https://x.com/Breaking2003/status/2138944721246732367"
+        }
+      ],
+      "verification_status": "Credible - Multi-Source",
+      "verification_notes": "One camera recording, but it comes from a fixed live volcano cam and is covered by several Guatemalan outlets and INSIVUMEH. The streak itself is real. The most likely cause is a meteor passing far behind the volcano, lined up by perspective, not an object entering the crater. INSIVUMEH hasn't confirmed what it was.",
+      "tags": [
+        "Fireball"
+      ]
+    },
+    {
+      "id": "S-054",
+      "title": "Meteorite-dropping fireball over Piedmont caught on surveillance camera",
+      "category": "UFO/UAP",
+      "date": "2026-12-22",
+      "report_date": "2026-12-31",
+      "location": "Piedmont, Italy (Novara to north of Vercelli; filmed from Monasterolo, Cafasse, Turin)",
+      "lat": 45.4,
+      "lng": 8.4,
+      "coordinate_note": "Between Novara and Vercelli, near the end of the INAF PRISMA track.",
+      "description": "A surveillance camera at Monasterolo (Cafasse, Turin) recorded a bright flash in the sky on the night of Dec 21–22, 2026. INAF's PRISMA fireball network says the fireball first crossed the Novara area and ended north of Vercelli, where fragments may have reached the ground. RaiNews reports researchers and enthusiasts searching for meteorites. It was published Dec 31.",
+      "correlation_notes": "Same night as an 'OVNI' video dated Dec 21, 2026 from 'Laca, Italy' (S-055), which may be the same fireball. Part of the late-December fireball wave (S-041, S-052, S-053).",
+      "sources": [
+        {
+          "label": "RaiNews: Bagliore nella notte, la scia del meteorite sopra il Piemonte",
+          "url": "https://www.rainews.it/video/2026/12/bagliore-nella-notte-e-la-scia-meteorite-che-solca-il-cielo-sopra-piemonte-video-f4d01261-722e-4c70-b591-ea46406276a3.html"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "RaiNews surveillance footage",
+          "url": "https://www.rainews.it/video/2026/12/bagliore-nella-notte-e-la-scia-meteorite-che-solca-il-cielo-sopra-piemonte-video-f4d01261-722e-4c70-b591-ea46406276a3.html"
+        }
+      ],
+      "verification_status": "Credible - Multi-Source",
+      "verification_notes": "Camera footage plus INAF PRISMA network triangulation reported by national broadcaster RAI. It's a confirmed natural meteorite-dropping fireball, archived as a fireball event.",
+      "tags": [
+        "Fireball"
+      ]
+    },
+    {
+      "id": "S-055",
+      "title": "'UFO' video from 'Laca, Italy' dated Dec 21",
+      "category": "UFO/UAP",
+      "date": "2026-12-21",
+      "report_date": "2027-01-01",
+      "location": "'Laca', Italy (place not identified)",
+      "lat": 42.5,
+      "lng": 12.5,
+      "coordinate_note": "Italy centroid; 'Laca' doesn't match a known town and the post gives no other detail.",
+      "description": "Spanish-language X account @LlaveAlMisterio posted a 31-second video on Jan 1, 2027, titled 'Avistamiento OVNI, captado en Laca, Italia (21 de Diciembre de 2026)'. The post gives no other details about what is seen.",
+      "correlation_notes": "Same date as the INAF-tracked Piedmont meteorite fireball (S-054, night of Dec 21–22). It could show the same event.",
+      "sources": [
+        {
+          "label": "@LlaveAlMisterio on X",
+          "url": "https://x.com/LlaveAlMisterio/status/2138963060568285395"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@LlaveAlMisterio 31s clip",
+          "url": "https://x.com/LlaveAlMisterio/status/2138963060568285395/video/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "It's a repost by a compilation account with no original witness or exact place. The date matches the Piedmont fireball, a likely explanation that isn't confirmed.",
+      "tags": [
+        "Unidentified Object"
+      ]
+    },
+    {
+      "id": "S-056",
+      "title": "Object filmed between Lavendon and Harrold, Bedfordshire",
+      "category": "UFO/UAP",
+      "date": "2026-12-27",
+      "report_date": "2027-01-01",
+      "location": "Between Lavendon (Bucks) and Harrold (Beds), England, UK",
+      "lat": 52.185,
+      "lng": -0.635,
+      "coordinate_note": "Midpoint between Lavendon and Harrold.",
+      "description": "A 62-second video first posted by @elalienistadoc, then shared by @TheDeep_State6 on Jan 1, 2027, is described as a UFO sighting between Lavendon and Harrold on Dec 27, 2026. The posts don't describe the object further.",
+      "correlation_notes": "About 10 miles northeast of the Milton Keynes cloud-disc report in the UK & Ireland cluster (S-029, S-030, S-040, S-046). The Paranormal Observer lists no haunting in Lavendon itself. The nearest recorded apparitions are at The Auctioneers pub in Northampton, about 11 miles away.",
+      "sources": [
+        {
+          "label": "@TheDeep_State6 on X (repost)",
+          "url": "https://x.com/TheDeep_State6/status/2138956403813281807"
+        },
+        {
+          "label": "The Paranormal Observer: Lavendon area paranormal record",
+          "url": "https://thedarkives.org/uk/england/buckinghamshire/lavendon"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@elalienistadoc original video (62s)",
+          "url": "https://x.com/elalienistadoc/status/2138941651523338603/video/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Reposted footage only, with no witness statement or press coverage. The area is rural and sits under East Midlands/Luton/Cranfield traffic, so aircraft or drones are possible. Not confirmed either way.",
+      "tags": [
+        "Unidentified Object"
+      ]
+    },
+    {
+      "id": "S-057",
+      "title": "Lights filmed over San Justo, La Matanza in the first hours of 2027",
+      "category": "UFO/UAP",
+      "date": "2027-01-01",
+      "report_date": "2027-01-01",
+      "location": "San Justo, La Matanza, Buenos Aires Province, Argentina",
+      "lat": -34.6833,
+      "lng": -58.5583,
+      "coordinate_note": "San Justo town center.",
+      "description": "Less than two hours into Jan 1, 2027, a San Justo resident filmed mysterious lights in the sky and insisted 'that wasn't a balloon'. Local outlet @NacionalMatanza shared the video.",
+      "sources": [
+        {
+          "label": "@NacionalMatanza on X (original video)",
+          "url": "https://x.com/NacionalMatanza/status/2138855736725656014"
+        },
+        {
+          "label": "@TheDeep_State6 on X (repost)",
+          "url": "https://x.com/TheDeep_State6/status/2138957121030922275"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@NacionalMatanza video",
+          "url": "https://x.com/NacionalMatanza/status/2138855736725656014/video/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Filmed right after midnight on New Year's, when sky lanterns (globos de papel), flares and fireworks fill the sky over Greater Buenos Aires. The witness rejects the balloon explanation, but no second source exists.",
+      "tags": [
+        "Lights"
+      ]
+    },
+    {
+      "id": "S-058",
+      "title": "Strange lights over Matanzas and Camagüey, Cuba on New Year's",
+      "category": "UFO/UAP",
+      "date": "2027-01-01",
+      "report_date": "2027-01-01",
+      "location": "Matanzas and Camagüey provinces, Cuba",
+      "lat": 23.0411,
+      "lng": -81.5775,
+      "coordinate_note": "Matanzas city; the reports cover Matanzas and Camagüey (about 400 km apart).",
+      "description": "A Cuban news account posted a 23-second video of strange lights seen over Matanzas and Camagüey as the New Year began. Posts asked whether they were drones or aircraft, given the current climate in Cuba.",
+      "sources": [
+        {
+          "label": "@Cubanoticiir3e on X (original video)",
+          "url": "https://x.com/Cubanoticiir3e/status/2138933022284189997"
+        },
+        {
+          "label": "@TheDeep_State6 on X (repost)",
+          "url": "https://x.com/TheDeep_State6/status/2138957876068512146"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@Cubanoticiir3e clip",
+          "url": "https://x.com/Cubanoticiir3e/status/2138933022284189997/video/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Lights reported in two provinces far apart, with one video and no official comment. Aircraft, drones, flares or New Year's fireworks are plausible. Not confirmed.",
+      "tags": [
+        "Lights"
+      ]
+    },
+    {
+      "id": "S-059",
+      "title": "Luminous sky formation over San Antonio, Chile explained as sunlit contrail",
+      "category": "UFO/UAP",
+      "date": "2026-12-30",
+      "report_date": "2026-12-30",
+      "location": "San Antonio, Valparaíso Region, Chile",
+      "lat": -33.5933,
+      "lng": -71.6217,
+      "coordinate_note": "San Antonio city center.",
+      "description": "A video circulating on social media showed a strange luminous formation in the sky over San Antonio at dusk. Astronomer Jaime Giannelloni (Fundación Parque de la Ciencia, Santo Domingo) reviewed it and said it was most likely an airplane contrail lit by the last rays of the sun.",
+      "correlation_notes": "Matches the sunlit-contrail explanation for the Chiang Mai 'fireball' (S-017). Chile's other archived report, the Calama triangle (S-004), is about 1,300 km north.",
+      "sources": [
+        {
+          "label": "Meganoticias: Astrónomo explica extraño fenómeno en el cielo de San Antonio",
+          "url": "https://www.meganoticias.cl/nacional/539824-astronomo-explica-extrana-formacion-luminosa-cielo-estela-avion-30-12-2026.html"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "label": "Meganoticias still",
+          "url": "https://images2-mega.cdn.mdstrm.com/meganoticias/2026/12/30/san-antonio_539824_2_6b351f77b8ec2.jpg?d=1200x675"
+        }
+      ],
+      "verification_status": "Likely Misidentified",
+      "verification_notes": "An astronomer interviewed by local press identifies it as a twilight-lit condensation trail, which fits the time of day and the shape described.",
+      "tags": [
+        "Lights"
+      ]
+    },
+    {
+      "id": "S-060",
+      "title": "Metallic spheres filmed over Titusville and Port St. John on Florida's Space Coast",
+      "category": "UFO/UAP",
+      "date": "2026-11-16",
+      "report_date": "2026-12-31",
+      "location": "Titusville (Astrotech Space Operations) and Port St. John, Brevard County, FL, USA",
+      "lat": 28.5383,
+      "lng": -80.8092,
+      "coordinate_note": "Astrotech Space Operations, Titusville; the second clip is from Grissom Pkwy, Port St. John, about 8 km south.",
+      "description": "A video credited to Ray Quintero was filmed Nov 16, 2026 at 2:55pm at a construction site beside Astrotech Space Operations (Lockheed Martin) in Titusville. It shows a shiny, reflective sphere hanging in the daylight sky with no visible wings or rotors. A second metallic sphere was filmed Dec 18 over Grissom Parkway in Port St. John. Both clips were compiled by @TVoloski on Dec 31 after Ashton Forbes discussed them on a livestream.",
+      "sources": [
+        {
+          "label": "@TVoloski on X: Florida metallic orb footage",
+          "url": "https://x.com/TVoloski/status/2138451947938021420"
+        },
+        {
+          "label": "@AshtonForbes on X (quoted post)",
+          "url": "https://twitter.com/AshtonForbes/status/2138414111868538993"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@TVoloski video",
+          "url": "https://x.com/TVoloski/status/2138451947938021420/video/1"
+        },
+        {
+          "type": "photo",
+          "label": "@TVoloski photo 2",
+          "url": "https://x.com/TVoloski/status/2138451947938021420/photo/2"
+        },
+        {
+          "type": "photo",
+          "label": "@TVoloski photo 3",
+          "url": "https://x.com/TVoloski/status/2138451947938021420/photo/3"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Two separate clips from the same county, but they're compiled by a commentator, the poster's MH370 link is speculation, and there's no independent check. Mylar party balloons often look like still metallic spheres in daylight. Not confirmed.",
+      "tags": [
+        "Orb"
+      ]
+    },
+    {
+      "id": "S-061",
+      "title": "'Flare' or unknown light filmed in Catalonia on New Year's morning",
+      "category": "UFO/UAP",
+      "date": "2027-01-01",
+      "report_date": "2027-01-01",
+      "location": "Catalonia, Spain (town not given)",
+      "lat": 41.5912,
+      "lng": 1.5209,
+      "coordinate_note": "Catalonia centroid; no town given.",
+      "description": "X user @HugoDiCamus posted a video on Jan 1, 2027, asking 'WTF is that?' and tagged it #flare #ovni #spain #Catalunya. No more detail was given.",
+      "sources": [
+        {
+          "label": "@HugoDiCamus on X",
+          "url": "https://x.com/HugoDiCamus/status/2138918192802398398"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@HugoDiCamus clip",
+          "url": "https://x.com/HugoDiCamus/status/2138918192802398398/video/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "A single low-engagement post. The poster's own #flare tag and the timing (New Year's) suggest a flare, firework or lens artifact. Not confirmed.",
+      "tags": [
+        "Lights"
+      ]
+    },
+    {
+      "id": "S-062",
+      "title": "Bigfoot sighting claimed in Tennessee on New Year's Eve",
+      "category": "Cryptid",
+      "date": "2026-12-31",
+      "report_date": "2026-12-31",
+      "location": "Tennessee, USA (exact location not given)",
+      "lat": 35.8601,
+      "lng": -86.3505,
+      "coordinate_note": "Tennessee state centroid; no location given.",
+      "description": "X user @Joe_SalemAuthor replied in a thread on Dec 31, 2026, 'We just had a bigfoot sighting in Tennessee', with an attached photo. No further description or location was given.",
+      "correlation_notes": "Same Southeast region as the SC/GA rock-throwing Bigfoot reports (S-014, S-038) and the Mount Airy, NC red light (S-042).",
+      "sources": [
+        {
+          "label": "@Joe_SalemAuthor on X",
+          "url": "https://x.com/Joe_SalemAuthor/status/2138698635269566828"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "label": "@Joe_SalemAuthor photo",
+          "url": "https://x.com/Joe_SalemAuthor/status/2138698635269566828/photo/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "A single reply with one photo from an account that appears to belong to an author. There's no witness account, place or BFRO or press confirmation. It could be promotional or a joke. Kept as data.",
+      "tags": [
+        "Bigfoot"
       ]
     }
   ]
