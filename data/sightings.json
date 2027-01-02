@@ -1,22 +1,22 @@
 {
   "title": "Sightings Aggregator — Dec 2026",
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "window": {
     "start": "2026-11-28",
-    "end": "2027-01-01"
+    "end": "2027-01-02"
   },
   "notes": "Dates are the reported event date (with report_date recorded when newly published/reported on a later date). Where only a month or year is known, the date is YYYY-MM or YYYY. Coordinates are map-ready points for the reported city or area; see coordinate_note.",
   "counts": {
-    "total": 62,
+    "total": 103,
     "by_category": {
-      "UFO/UAP": 45,
-      "Paranormal": 9,
-      "Cryptid": 8
+      "UFO/UAP": 73,
+      "Paranormal": 14,
+      "Cryptid": 16
     },
     "by_status": {
-      "Unverified - Plausible": 38,
-      "Likely Misidentified": 16,
-      "Likely Hoax / CGI": 2,
+      "Unverified - Plausible": 71,
+      "Likely Misidentified": 23,
+      "Likely Hoax / CGI": 3,
       "Credible - Multi-Source": 6
     }
   },
@@ -1914,6 +1914,1301 @@
       "verification_notes": "A single reply with one photo from an account that appears to belong to an author. There's no witness account, place or BFRO or press confirmation. It could be promotional or a joke. Kept as data.",
       "tags": [
         "Bigfoot"
+      ]
+    },
+    {
+      "id": "S-063",
+      "title": "Wyoming rancher films three predawn lights and reports blue orb in corral",
+      "category": "UFO/UAP",
+      "date": "2026-12-28",
+      "report_date": "2027-01-02",
+      "location": "Ten Sleep, Washakie County, WY, USA",
+      "lat": 44.0342,
+      "lng": -107.448,
+      "coordinate_note": "Approximate Ten Sleep town location; the rancher's property was not precisely located.",
+      "description": "Rancher R.C. Carter told Cowboy State Daily that shortly before 4am on a Monday he filmed three balls of light rising in the east. They wandered around one another until one flared and all three faded. He then said he saw through binoculars a large blue orb sitting in an unlit corral about half a mile away. He says similar lights occur almost nightly. The article gives only 'Monday'; the preceding Monday before publication was Dec 28, 2026.",
+      "correlation_notes": "Wyoming: the Irma Hotel haunting account in Cody (S-092) is about 139 km northwest. The incidents occurred at different times and neither report links them.",
+      "sources": [
+        {
+          "label": "Cowboy State Daily: Wyoming rancher sees nightly lights and blue orb",
+          "url": "https://cowboystatedaily.com/2027/01/01/wyoming-rancher-films-strange-orbs-as-ufo-insider-predicts-crazy-ride-in-2027/"
+        },
+        {
+          "label": "Disclosure Times sightings list",
+          "url": "https://www.disclosuretimes.com/sightings/"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "label": "Brightened frame of Carter's video and ranch image (Cowboy State Daily)",
+          "url": "https://cowboystatedaily.imgix.net/carter_ranch_lights_inset_v2_1_1_27.jpg?w=1200&q=75&auto=format%2Ccompress"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Local newspaper interviewed the named witness and published a still from his video. No independent witness is reported. The paper notes predawn Starlink satellites can brighten, flare and fade, which could explain the sky lights; the blue corral orb was not recorded. No confirmed explanation.",
+      "tags": [
+        "Orb",
+        "Lights"
+      ]
+    },
+    {
+      "id": "S-064",
+      "title": "Wilsonville family reports apparently transparent silver object outside bedroom",
+      "category": "UFO/UAP",
+      "date": "2026-08-25",
+      "report_date": "2027-01-02",
+      "location": "Wilsonville, Clackamas County, OR, USA",
+      "lat": 45.3099,
+      "lng": -122.7682,
+      "coordinate_note": "Approximate location: Wilsonville, Clackamas County, OR, USA; OpenStreetMap geocoding of the stated place.",
+      "description": "A mother reported a shape-changing object overhead around 8pm on Aug 25, 2026. At 9:14pm, lights flashed in her daughter's bedroom, and the family said they saw a large silver, seemingly transparent object hovering outside for nearly a minute. The daughter reportedly photographed it. The mother and daughter reported brief nausea, balance problems or headaches that had resolved by the next day.",
+      "correlation_notes": "Nearby archived or new reports: S-078 (UFO/UAP, Orbs filmed above a Tacoma driveway on an August evening; about 218 km away; incident 2026-08-09); S-018 (UFO/UAP, Bright dusk fireball meteor streaks across Western Washington; about 259 km away; incident 2026-12-27). These reports have different dates or unknown dates; proximity alone does not establish a connection.",
+      "sources": [
+        {
+          "label": "The Paranormal Observer: Oregon family report ‘see-through’ UFO and brief illness after lights at bedroom window",
+          "url": "https://thedarkives.org/news/story/oregon-family-report-see-through-ufo-and-brief-illness-after-lights-at-bedroom"
+        }
+      ],
+      "media": [],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Three family members described the event to NUFORC investigator Keith Bickford the same day. He checked with nearby farmers using agricultural drones, local police and flight tracking without identifying a cause. All witnesses are from one household, and no independent sighting or link between the object and the symptoms was established.",
+      "tags": [
+        "Unidentified Object",
+        "Lights"
+      ]
+    },
+    {
+      "id": "S-065",
+      "title": "Four unlit objects hover in formation over Vejalpur at dusk",
+      "category": "UFO/UAP",
+      "date": "2026-12-17",
+      "report_date": "2027-01-01",
+      "location": "Vejalpur, Ahmedabad, Gujarat, India",
+      "lat": 23.0069,
+      "lng": 72.5208,
+      "coordinate_note": "Approximate location: Vejalpur, Ahmedabad, Gujarat, India; OpenStreetMap geocoding of the stated place.",
+      "description": "Around 6pm on Dec 17, 2026, a witness photographed and filmed what he described as four very high objects in formation with no visible lights. UFO Sightings Daily described the zoomed-in object as dark and spinning-top-shaped and said the objects changed direction abruptly.",
+      "correlation_notes": "No other archived sighting within 350 km. One other Indian UFO report from Pimpri-Chinchwad (S-031) also involved a distinctive unlit object.",
+      "sources": [
+        {
+          "label": "UFO Sightings Daily: Four UFOs over Vejalpur",
+          "url": "https://www.ufosightingsdaily.com/2027/01/four-ufos-hover-in-formation-over.html"
+        },
+        {
+          "label": "Original witness filing: Vejalpur",
+          "url": "https://ufosighting.report/sighting/13439/four-spinning-top-shaped-objects-hovered-in-formation-with-a"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "label": "Original witness photo",
+          "url": "https://media.ufosighting.report/display/2026/12/cc9eafead2554419826652ecf5532ae5.jpg"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Original iPhone files are timestamped Dec 17, 2026, supporting the timing, but there is only one witness. The reporting site calculated no bright satellites overhead. Reddit commenters suggested formation-flying drones, and one disputed the claim of abrupt movement. Heavy digital zoom makes the object's shape uncertain.",
+      "tags": [
+        "Orb",
+        "Unidentified Object"
+      ]
+    },
+    {
+      "id": "S-066",
+      "title": "Repeated white spheres tracked for an hour over Chocolay Township",
+      "category": "UFO/UAP",
+      "date": "2026-12-20",
+      "report_date": "2027-01-01",
+      "location": "Chocolay Township, Marquette County, MI, USA",
+      "lat": 46.4633,
+      "lng": -87.2407,
+      "coordinate_note": "Approximate location: Chocolay Township, Marquette County, MI, USA; OpenStreetMap geocoding of the stated place.",
+      "description": "Travelers driving west from Munising toward Marquette at about 8:45pm on Dec 20, 2026 watched five or more non-blinking white lights repeatedly appear and move in straight lines within a small patch of sky. They pulled over for five minutes and observed for about an hour.",
+      "correlation_notes": "Michigan/Great Lakes: Lake Charlevoix dancing lights (S-016) and Elkhart Lake orange orbs (S-020) were both reported a week later, on Dec 27. No paranormal report found nearby.",
+      "sources": [
+        {
+          "label": "UFO Sightings Daily: Five white spheres over Chocolay Township",
+          "url": "https://www.ufosightingsdaily.com/2027/01/five-white-sphere-ufos-appear-and-move.html"
+        },
+        {
+          "label": "Original witness filing: Chocolay Township",
+          "url": "https://ufosighting.report/sighting/13454/5-smooth-white-spheres-appeared-and-moved-randomly-in-straig"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "label": "Original witness photo",
+          "url": "https://media.ufosighting.report/display/2026/12/dd85c8f22b2e4e31b90f03d880282f05.jpg"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "The original phone files support the date and a group traveling together observed the lights. A Reddit commenter proposed satellite flares in straight lines, appearing and fading in one area; the reporting site listed several satellites or rocket bodies overhead around that time. Satellite flares are plausible but no specific satellite was matched.",
+      "tags": [
+        "Orb",
+        "Lights"
+      ]
+    },
+    {
+      "id": "S-067",
+      "title": "Claimed glowing disc inside a cloud near Taiwan Taoyuan Airport",
+      "category": "UFO/UAP",
+      "date": "2026-12-31",
+      "report_date": "2027-01-02",
+      "location": "Taiwan Taoyuan International Airport, Taoyuan, Taiwan",
+      "lat": 25.0793,
+      "lng": 121.2346,
+      "coordinate_note": "Approximate location: Taiwan Taoyuan International Airport, Taoyuan, Taiwan; OpenStreetMap geocoding of the stated place.",
+      "description": "Scott C. Waring wrote that while leaving the airport to find a ride home on Dec 31, 2026, he, his wife and his son saw a glowing disc he interpreted as hidden inside a cloud. He said the sun shone behind it and that a small bright point appeared to leave the disc.",
+      "correlation_notes": "No other archived sighting within about 300 km, and no correlated paranormal report was found in this area.",
+      "sources": [
+        {
+          "label": "UFO Sightings Daily: Glowing disk near Taiwan Taoyuan Airport",
+          "url": "https://www.ufosightingsdaily.com/2027/01/glowing-disk-ufo-cloaked-in-cloud.html"
+        },
+        {
+          "label": "The Paranormal Observer: Scott C. Waring claims glowing disc near Taiwan airport",
+          "url": "https://thedarkives.org/news/story/scott-c-waring-claims-glowing-disc-was-hidden-in-cloud-near-taiwan-airport"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "UFO Sightings Daily video",
+          "url": "https://youtube.com/shorts/P5a1ta6Nxoc"
+        }
+      ],
+      "verification_status": "Likely Misidentified",
+      "verification_notes": "The filmer's own description says the sun was shining behind the cloud and creating a bright opening, consistent with sunlight through or around clouds. The other witnesses are his family, and the alien interpretation rests only on his account. The small bright point could be an aircraft near the airport.",
+      "tags": [
+        "Disc"
+      ]
+    },
+    {
+      "id": "S-068",
+      "title": "Google Earth feature on Antarctic ice claimed as 40-meter landed UFO",
+      "category": "UFO/UAP",
+      "date": "unknown",
+      "report_date": "2027-01-01",
+      "location": "Antarctica, at the Google Earth location given by the poster",
+      "lat": -71.0915,
+      "lng": -69.0165,
+      "coordinate_note": "Converted from the coordinates stated by Scott C. Waring: 71°05'29.57\"S, 69°00'59.37\"W.",
+      "description": "On Jan 1, 2027, Scott C. Waring posted a Google Earth image showing a white elongated feature beside a dark opening, which he estimated at 40 meters long. He claimed it was a landed UFO and that the opening led to an underground base. The date of the underlying imagery was not given.",
+      "correlation_notes": "No other archived sighting within about 300 km, and no correlated paranormal report was found in this area.",
+      "sources": [
+        {
+          "label": "UFO Sightings Daily: 40-meter elongated UFO in Antarctica",
+          "url": "https://www.ufosightingsdaily.com/2027/01/40-meter-elongated-ufo-found-landed-on.html"
+        },
+        {
+          "label": "@UFO_Sightings_X on X",
+          "url": "https://x.com/UFO_Sightings_X/status/2139123064650805749"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "UFO Sightings Daily video",
+          "url": "https://www.youtube.com/shorts/KksBvlDKc30"
+        },
+        {
+          "type": "photo",
+          "label": "@UFO_Sightings_X photo",
+          "url": "https://x.com/UFO_Sightings_X/status/2139123064650805749/photo/1"
+        }
+      ],
+      "verification_status": "Likely Misidentified",
+      "verification_notes": "No eyewitness or other evidence supports a craft. The claim is based on one person's interpretation of an undated satellite image, and the underground-base assertion is speculation. Ice, snow, exposed rock or shadows are ordinary alternatives; the image itself was not independently examined. All circulated copies trace to the same poster.",
+      "tags": [
+        "Cylinder"
+      ]
+    },
+    {
+      "id": "S-069",
+      "title": "New Year's Eve fireball crosses Valencia and ends over Almansa",
+      "category": "UFO/UAP",
+      "date": "2026-12-31",
+      "report_date": "2027-01-01",
+      "location": "La Costera, Valencia to Almansa, Albacete, Spain",
+      "lat": 38.8682,
+      "lng": -1.0979,
+      "coordinate_note": "Approximate location: Almansa, where the luminous trajectory ended.",
+      "description": "At 21:33:13 local time on Dec 31, 2026, a bright fireball crossed La Costera in Valencia and its luminous path ended over Almansa. Geologist Nahúm Méndez Chazarra filmed it from Daya Vieja, Alicante. Spain's SPMN meteor research network published images the next day.",
+      "correlation_notes": "Another New Year period report from Spain was the unmarked light filmed in Catalonia on Jan 1 (S-061). The Spanish meteor network identified this earlier fireball. No paranormal report found nearby.",
+      "sources": [
+        {
+          "label": "El Digital de Albacete: New Year's Eve fireball over Albacete",
+          "url": "https://www.eldigitaldealbacete.com/2027/01/01/video-una-bola-de-fuego-se-apaga-sobre-albacete-en-plena-nochevieja/"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "label": "New Year's Eve fireball image published by El Digital de Albacete",
+          "url": "https://www.eldigitaldealbacete.com/wp-content/uploads/2027/01/Bolido_Almansa_Nochevieja_2026.jpg"
+        }
+      ],
+      "verification_status": "Likely Misidentified",
+      "verification_notes": "Spain's SPMN meteor network recorded the event as SPMN311226M and identified it as a Northern Delta Cancrid meteor; a separate eyewitness video also exists. It occurred about two and a half hours before midnight, so it was distinct from midnight fireworks. No fragments were reported.",
+      "tags": [
+        "Fireball"
+      ]
+    },
+    {
+      "id": "S-070",
+      "title": "Daylight superbolide over Brazil's São Paulo and Rio coast estimated at 80 tons of TNT",
+      "category": "UFO/UAP",
+      "date": "2026-12-22",
+      "report_date": "2027-01-01",
+      "location": "Coast of São Paulo and Rio de Janeiro, Brazil, and adjacent Atlantic Ocean",
+      "lat": -23.3977,
+      "lng": -45.082,
+      "coordinate_note": "Approximate coastal observation point at Ubatuba; the meteor disintegrated over the Atlantic Ocean.",
+      "description": "On the morning of Dec 22, 2026, residents and cameras along the coasts of São Paulo and Rio de Janeiro recorded a daytime superbolide, including at Angra dos Reis, Paraty, Ubatuba, Caraguatatuba and Ilhabela. Analyses published Dec 31 and Jan 1 estimated its energy at about 80 tons of TNT (range 30–110).",
+      "correlation_notes": "Brazil: other Brazilian reports include an unspecified-location OVNI video (S-035), satellite frames over São Paulo and Tocantins (S-036), and new undated or recent clips from Minas Gerais (S-085) and Vila Velha (S-086). None matches this satellite-recorded meteor.",
+      "sources": [
+        {
+          "label": "G1: Satellite analysis of Dec 22 meteor",
+          "url": "https://g1.globo.com/ciencia/noticia/2026/12/31/meteoro-visto-no-rj-e-em-sp-no-dia-22.ghtml"
+        },
+        {
+          "label": "Olhar Digital: Energy estimate for São Paulo and Rio meteor",
+          "url": "https://olhardigital.com.br/2027/01/01/ciencia-e-espaco/meteoro-que-cruzou-ceu-de-sp-e-rj-liberou-energia-equivalente-a-80-toneladas-de-tnt/"
+        }
+      ],
+      "media": [],
+      "verification_status": "Likely Misidentified",
+      "verification_notes": "Two research teams, Brazil's Exoss and the SETI Institute's Neo-Bolide, analyzed GOES-19 satellite data and reached similar results. The flash lasted 1.96 seconds and peaked at 08:03:12 Brasília time. The object disintegrated at altitude over the ocean; no surface impact was recorded.",
+      "tags": [
+        "Fireball"
+      ]
+    },
+    {
+      "id": "S-071",
+      "title": "Bright fireball filmed in Portugal in video shared on New Year's Day",
+      "category": "UFO/UAP",
+      "date": "unknown",
+      "report_date": "2027-01-01",
+      "location": "Portugal (exact town not given)",
+      "lat": 39.6622,
+      "lng": -8.1354,
+      "coordinate_note": "Approximate country-level point; no town given.",
+      "description": "X user @A9v0u shared a video on Jan 1, 2027 saying a bright meteor was seen in Portugal, shining brightly before burning up in the atmosphere. The post does not state when or where in Portugal it was filmed.",
+      "correlation_notes": "Portugal is only a country-level location. Other newly added Iberian fireball: the identified New Year's Eve meteor over Spain (S-069). No connection established.",
+      "sources": [
+        {
+          "label": "@A9v0u on X",
+          "url": "https://x.com/A9v0u/status/2139028046438941138"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@A9v0u video",
+          "url": "https://x.com/A9v0u/status/2139028046438941138/video/1"
+        }
+      ],
+      "verification_status": "Likely Misidentified",
+      "verification_notes": "A single undated repost whose poster identifies the object as a meteor. No matching local report was found for this specific clip. Previously reported Iberian lights, including a Dec 2026 rocket re-entry, cannot be matched to it without a date.",
+      "tags": [
+        "Fireball"
+      ]
+    },
+    {
+      "id": "S-072",
+      "title": "Cross-shaped object hovers near forested mountains in Valle del Cauca",
+      "category": "UFO/UAP",
+      "date": "2027-01-01",
+      "report_date": "2027-01-01",
+      "location": "Valle del Cauca, Colombia (municipality not given)",
+      "lat": 3.6984,
+      "lng": -76.5502,
+      "coordinate_note": "Approximate Valle del Cauca department point; municipality not given.",
+      "description": "On Jan 1, 2027, an unidentified young couple reportedly filmed a cross-shaped object suspended near forested mountains in Valle del Cauca. The earlier uploader said the large object later moved away. Several accounts reshared the same video.",
+      "correlation_notes": "No other archived sighting within about 300 km, and no correlated paranormal report was found in this area.",
+      "sources": [
+        {
+          "label": "@AlexandrHelbert on X",
+          "url": "https://x.com/AlexandrHelbert/status/2139176481985085879"
+        },
+        {
+          "label": "@maniaUFO on X",
+          "url": "https://x.com/maniaUFO/status/2139260110371197273"
+        },
+        {
+          "label": "@DigitalJumper on X: suggests a kite",
+          "url": "https://x.com/DigitalJumper/status/2139230765950849403"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@AlexandrHelbert video",
+          "url": "https://x.com/AlexandrHelbert/status/2139176481985085879/video/1"
+        },
+        {
+          "type": "video",
+          "label": "@maniaUFO video",
+          "url": "https://x.com/maniaUFO/status/2139260110371197273/video/1"
+        }
+      ],
+      "verification_status": "Likely Misidentified",
+      "verification_notes": "All posts trace to one video from unidentified witnesses. An X user replied in the original thread, 'Se llama cometa', meaning 'it's a kite' in Colombian usage. The object's cross shape and hovering near the mountains are consistent with a kite, although the reply does not prove it.",
+      "tags": [
+        "Unidentified Object"
+      ]
+    },
+    {
+      "id": "S-073",
+      "title": "Two red lights travel together and then separate over Usulután",
+      "category": "UFO/UAP",
+      "date": "2027-01-01",
+      "report_date": "2027-01-01",
+      "location": "Usulután Department, El Salvador",
+      "lat": 13.4325,
+      "lng": -88.5398,
+      "coordinate_note": "Approximate location: Usulután city; the video author referred to the wider department.",
+      "description": "In the early hours of Jan 1, 2027, a video reportedly from Usulután showed two red lights moving side by side. After a few seconds one appeared to separate, and the lights took different directions before one left the frame.",
+      "correlation_notes": "Nearby archived or new reports: S-053 (UFO/UAP, Luminous streak appears to dive into erupting Volcán de Fuego; about 278 km away; incident 2026-12-30). These reports have different dates or unknown dates; proximity alone does not establish a connection.",
+      "sources": [
+        {
+          "label": "El Blog: Two alleged UFOs over Usulután",
+          "url": "https://elblog.com/captan-dos-ovnis-en-los-cielos-de-usulutan-en-la-madrugada-de-este-1-de-enero/"
+        },
+        {
+          "label": "@croniosv on X",
+          "url": "https://x.com/croniosv/status/2139049395761066491"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@croniosv video",
+          "url": "https://x.com/croniosv/status/2139049395761066491/video/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Local coverage and X posts refer to the same single viral video; no independent witness was identified. New Year fireworks, flares, drones or aircraft lights are possible, but none was confirmed.",
+      "tags": [
+        "Lights"
+      ]
+    },
+    {
+      "id": "S-074",
+      "title": "Resident films unidentified object over Tampa Bay on Dec 30",
+      "category": "UFO/UAP",
+      "date": "2026-12-30",
+      "report_date": "2026-12-31",
+      "location": "Tampa Bay area, FL, USA",
+      "lat": 27.9495,
+      "lng": -82.4577,
+      "coordinate_note": "Approximate Tampa city point; only the Tampa Bay area was named.",
+      "description": "@hollaattonytone posted a video said to have been filmed in the Tampa Bay area on the night of Dec 30, 2026. The poster called it the second UFO seen in their life, about a month after the first, and added that it could be a drone.",
+      "correlation_notes": "Nearby archived or new reports: S-102 (Cryptid, Two sisters' 1978 Skunk Ape encounter at the Alafia River retold; about 52 km away; incident 1978-01-01); S-060 (UFO/UAP, Metallic spheres filmed over Titusville and Port St. John on Florida's Space Coast; about 174 km away; incident 2026-11-16). These reports have different dates or unknown dates; proximity alone does not establish a connection.",
+      "sources": [
+        {
+          "label": "@hollaattonytone on X",
+          "url": "https://x.com/hollaattonytone/status/2138712391785287723"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@hollaattonytone video",
+          "url": "https://x.com/hollaattonytone/status/2138712391785287723/video/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Single eyewitness video. The witness acknowledged a drone as a possible explanation. No independent local report matching the date was found.",
+      "tags": [
+        "Unidentified Object"
+      ]
+    },
+    {
+      "id": "S-075",
+      "title": "Video claims glowing lights formed a triangle over Lake Simcoe",
+      "category": "UFO/UAP",
+      "date": "unknown",
+      "report_date": "2027-01-01",
+      "location": "Lake Simcoe, Ontario, Canada",
+      "lat": 44.398,
+      "lng": -79.3441,
+      "coordinate_note": "Approximate location: Lake Simcoe, Ontario, Canada; OpenStreetMap geocoding of the stated place.",
+      "description": "@TheDeep_State6 posted a video on Jan 1, 2027 claiming that glowing lights rose over Lake Simcoe and formed a triangle 'earlier this week', lasting about 15 minutes. The post was geotagged to Pine Bluff, Arkansas, which differs from the claimed sighting location.",
+      "correlation_notes": "Nearby archived or new reports: S-076 (UFO/UAP, Ontario couple watches lights repeatedly form a large triangle over Lake Huron; about 151 km away; incident 2026-12-26). These reports have different dates or unknown dates; proximity alone does not establish a connection.",
+      "sources": [
+        {
+          "label": "@TheDeep_State6 on X",
+          "url": "https://x.com/TheDeep_State6/status/2139121778941366777"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@TheDeep_State6 video",
+          "url": "https://x.com/MendelPearl26/status/2139121653602714065/video/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Aggregator post with a mismatched geotag and hidden invisible characters inserted into the text. No original witness or local corroboration was found. The location and authenticity are uncertain, but there is no direct proof of fabrication.",
+      "tags": [
+        "Triangle",
+        "Lights Formation"
+      ]
+    },
+    {
+      "id": "S-076",
+      "title": "Ontario couple watches lights repeatedly form a large triangle over Lake Huron",
+      "category": "UFO/UAP",
+      "date": "2026-12-26",
+      "report_date": "2026-12-31",
+      "location": "Bruce County, Ontario, Canada (over land and Lake Huron)",
+      "lat": 44.6522,
+      "lng": -81.2093,
+      "coordinate_note": "Approximate Bruce County point; MUFON did not name a town.",
+      "description": "MUFON reported that a driver and his wife in Bruce County saw lights for 30 minutes beginning around 8:30pm EST on Dec 26, 2026. The lights repeatedly formed a large triangle and then split apart over land and Lake Huron.",
+      "correlation_notes": "Nearby archived or new reports: S-075 (UFO/UAP, Video claims glowing lights formed a triangle over Lake Simcoe; about 151 km away; incident unknown). These reports have different dates or unknown dates; proximity alone does not establish a connection.",
+      "sources": [
+        {
+          "label": "@mufon on X",
+          "url": "https://x.com/mufon/status/2138809807977222504"
+        },
+        {
+          "label": "@mufon on X",
+          "url": "https://x.com/mufon/status/2138809707091677588"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@mufon video",
+          "url": "https://x.com/mufon/status/2138809707091677588/video/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Two witnesses in the same car, reported through MUFON's case-file account; MUFON also posted a video alongside the report. No separate independent witness or identification was found. Aircraft lights and drones can appear to form or break patterns, but no specific cause was identified.",
+      "tags": [
+        "Triangle",
+        "Lights Formation"
+      ]
+    },
+    {
+      "id": "S-077",
+      "title": "1956 Itazuke Air Base radar and visual encounter revisited",
+      "category": "UFO/UAP",
+      "date": "1956-12-17",
+      "report_date": "2027-01-01",
+      "location": "Near Itazuke Air Base, Fukuoka, Japan",
+      "lat": 33.6251,
+      "lng": 130.618,
+      "coordinate_note": "Approximate Fukuoka Prefecture point; the post places the encounter near Itazuke Air Base.",
+      "description": "A Jan 1, 2027 historical post recounts a Dec 17, 1956 encounter at 3:20pm Japan time. An F-86D pilot near Itazuke reportedly detected an airborne contact and saw a tan object with a flat bottom and round top, which he said pulled away at 1,500–1,800 knots.",
+      "correlation_notes": "No other archived sighting within about 300 km, and no correlated paranormal report was found in this area.",
+      "sources": [
+        {
+          "label": "@thinkaboutittru on X",
+          "url": "https://x.com/thinkaboutittru/status/2139031394449838212"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "label": "@thinkaboutittru photo",
+          "url": "https://x.com/thinkaboutittru/status/2139031394449838212/photo/1"
+        }
+      ],
+      "verification_status": "Likely Misidentified",
+      "verification_notes": "According to the same post, the Project Blue Book card records that the wingman saw nothing visually or on radar and ground radar detected nothing. Blue Book rated the radar contact a spurious return and the visual sighting a balloon.",
+      "tags": [
+        "Unidentified Object"
+      ]
+    },
+    {
+      "id": "S-078",
+      "title": "Orbs filmed above a Tacoma driveway on an August evening",
+      "category": "UFO/UAP",
+      "date": "2026-08-09",
+      "report_date": "2027-01-02",
+      "location": "Tacoma, WA, USA",
+      "lat": 47.2558,
+      "lng": -122.4419,
+      "coordinate_note": "Approximate location: Tacoma, WA, USA; OpenStreetMap geocoding of the stated place.",
+      "description": "@Truth_SeekersTV shared a newly received video from a witness named Jackson, who said he saw orbs above his Tacoma home on the evening of Aug 9, 2026. Jackson said he initially thought they might be fireworks or lanterns and checked with a nearby station and flight records.",
+      "correlation_notes": "Nearby archived or new reports: S-018 (UFO/UAP, Bright dusk fireball meteor streaks across Western Washington; about 42 km away; incident 2026-12-27); S-037 (Cryptid, Large silhouette steps out of forest in viral Sasquatch clip near Mission, BC; about 209 km away; incident unknown); S-064 (UFO/UAP, Wilsonville family reports apparently transparent silver object outside bedroom; about 218 km away; incident 2026-08-25). These reports have different dates or unknown dates; proximity alone does not establish a connection.",
+      "sources": [
+        {
+          "label": "@Truth_SeekersTV on X",
+          "url": "https://x.com/Truth_SeekersTV/status/2139338977198968901"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@Truth_SeekersTV video",
+          "url": "https://x.com/Truth_SeekersTV/status/2139338977198968901/video/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Single witness video relayed months later. The witness's checks with an unnamed station and flight logs were not independently verified. Lanterns, fireworks, aircraft and drones remain possible.",
+      "tags": [
+        "Orb"
+      ]
+    },
+    {
+      "id": "S-079",
+      "title": "Bright point of light filmed near the Moon over La Madrid",
+      "category": "UFO/UAP",
+      "date": "2026-12",
+      "report_date": "2026-12-31",
+      "location": "La Madrid, Tucumán Province, Argentina",
+      "lat": -27.6451,
+      "lng": -65.2469,
+      "coordinate_note": "Approximate location of La Madrid (Lamadrid), Graneros, Tucumán.",
+      "description": "A video shared by local journalist Carlos Rosznercki on Dec 28, 2026, and reposted Dec 31, shows a bright point of light apparently near the Moon over La Madrid. The recording date was not stated. Similar lights were reportedly filmed near La Cocha.",
+      "correlation_notes": "No other archived sighting within about 300 km, and no correlated paranormal report was found in this area.",
+      "sources": [
+        {
+          "label": "@Truth_SeekersTV on X",
+          "url": "https://x.com/Truth_SeekersTV/status/2138760861619802234"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "label": "@Truth_SeekersTV photo",
+          "url": "https://x.com/Truth_SeekersTV/status/2138760861619802234/photo/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "The repost cites local reporting but gives no time or distance. It lists a satellite, balloon or optical effect as suggested explanations; proximity to the Moon in the image does not establish actual proximity. No confirmed identification.",
+      "tags": [
+        "Lights"
+      ]
+    },
+    {
+      "id": "S-080",
+      "title": "Resident shares compilation of recurring orb sightings over Rotterdam",
+      "category": "UFO/UAP",
+      "date": "2026-10",
+      "report_date": "2027-01-01",
+      "location": "Rotterdam area, Netherlands",
+      "lat": 51.9244,
+      "lng": 4.4778,
+      "coordinate_note": "Approximate location: Rotterdam area, Netherlands; OpenStreetMap geocoding of the stated place.",
+      "description": "@latencybudget posted a video on Jan 1, 2027 saying they had repeatedly filmed objects or orbs over the same Rotterdam-area sky since Oct 29, 2026. The post links to the poster's DutchSkyFiles YouTube channel for a full compilation.",
+      "correlation_notes": "Rotterdam is in the Netherlands, where another orb was filmed on Dec 30 (S-051, located only at country level). They cannot be matched to the same incident.",
+      "sources": [
+        {
+          "label": "@latencybudget on X",
+          "url": "https://x.com/latencybudget/status/2139068491345080776"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "label": "@latencybudget photo",
+          "url": "https://x.com/latencybudget/status/2139068491345080776/photo/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "A compilation from one observer, with no dates or descriptions for individual recordings. No independent corroboration was found for this compilation.",
+      "tags": [
+        "Orb"
+      ]
+    },
+    {
+      "id": "S-081",
+      "title": "Resident films alleged craft near home in Tepic before New Year",
+      "category": "UFO/UAP",
+      "date": "2026-12-31",
+      "report_date": "2027-01-01",
+      "location": "Tepic, Nayarit, Mexico",
+      "lat": 21.5119,
+      "lng": -104.8916,
+      "coordinate_note": "Approximate location: Tepic, Nayarit, Mexico; OpenStreetMap geocoding of the stated place.",
+      "description": "A video attributed to Jawdiel Horta on Facebook was reportedly recorded in Tepic at 11:41pm on Dec 31, 2026. The witness said he looked up while arriving home and recorded what he called a craft about 200 meters away.",
+      "correlation_notes": "No other archived sighting within about 300 km, and no correlated paranormal report was found in this area.",
+      "sources": [
+        {
+          "label": "@mario1973p on X",
+          "url": "https://x.com/mario1973p/status/2139119694833402328"
+        },
+        {
+          "label": "@TheDeep_State6 on X",
+          "url": "https://x.com/TheDeep_State6/status/2139206756219658474"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@mario1973p video",
+          "url": "https://x.com/mario1973p/status/2139119694833402328/video/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Single witness video; both X posts share the same Facebook recording. It was filmed shortly before midnight on New Year's Eve, when fireworks, flares and sky lanterns are common, but the source gives no specific identification.",
+      "tags": [
+        "Unidentified Object"
+      ]
+    },
+    {
+      "id": "S-082",
+      "title": "TikTok UFO video attributed to Pachuca on New Year's Day",
+      "category": "UFO/UAP",
+      "date": "2027-01-01",
+      "report_date": "2027-01-01",
+      "location": "Pachuca, Hidalgo, Mexico",
+      "lat": 20.1165,
+      "lng": -98.7414,
+      "coordinate_note": "Approximate location: Pachuca, Hidalgo, Mexico; OpenStreetMap geocoding of the stated place.",
+      "description": "@TheDeep_State6 shared a video attributed to TikTok user angeleskinesis, saying it captured a mysterious UFO in Pachuca, Hidalgo, on Jan 1, 2027. No description of the object was provided.",
+      "correlation_notes": "Nearby archived or new reports: S-043 (UFO/UAP, Bright elongated object with surrounding lights crosses morning sky over Cerro Azul; about 159 km away; incident 2026-12-23); S-044 (UFO/UAP, Fast-moving bright light filmed over Rancho El Porvenir, Chinampa de Gorostiza; about 174 km away; incident 2026-12-28). These reports have different dates or unknown dates; proximity alone does not establish a connection.",
+      "sources": [
+        {
+          "label": "@TheDeep_State6 on X",
+          "url": "https://x.com/TheDeep_State6/status/2139199436173484073"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@TheDeep_State6 video",
+          "url": "https://x.com/mario1973p/status/2139130042525347892/video/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Aggregator repost with no description. The original TikTok was not independently checked and no local corroboration was found.",
+      "tags": [
+        "Unidentified Object"
+      ]
+    },
+    {
+      "id": "S-083",
+      "title": "UFO video said to show Dec 21 sighting by several witnesses in Humaitá",
+      "category": "UFO/UAP",
+      "date": "2026-12-21",
+      "report_date": "2027-01-01",
+      "location": "Humaitá, Ñeembucú, Paraguay",
+      "lat": -27.0693,
+      "lng": -58.5075,
+      "coordinate_note": "Approximate location: Humaitá, Ñeembucú, Paraguay; OpenStreetMap geocoding of the stated place.",
+      "description": "@LlaveAlMisterio shared a video on Jan 1, 2027 describing a UFO sighting captured by several witnesses in Humaitá, Ñeembucú, Paraguay, on Dec 21, 2026. No further description was given.",
+      "correlation_notes": "No other archived sighting within about 300 km, and no correlated paranormal report was found in this area.",
+      "sources": [
+        {
+          "label": "@LlaveAlMisterio on X",
+          "url": "https://x.com/LlaveAlMisterio/status/2139119947485950246"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@LlaveAlMisterio video",
+          "url": "https://x.com/LlaveAlMisterio/status/2139119947485950246/video/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "The poster claims several witnesses, but only one post and one video were found, with no names or local press report. Not enough to rate as multi-source.",
+      "tags": [
+        "Unidentified Object"
+      ]
+    },
+    {
+      "id": "S-084",
+      "title": "Two videos posted as UFO sightings over Quito around New Year",
+      "category": "UFO/UAP",
+      "date": "unknown",
+      "report_date": "2026-12-31",
+      "location": "Quito, Pichincha, Ecuador",
+      "lat": -0.2202,
+      "lng": -78.5123,
+      "coordinate_note": "Approximate location: Quito, Pichincha, Ecuador; OpenStreetMap geocoding of the stated place.",
+      "description": "@UfologoC posted two Quito videos, on Dec 31, 2026 (ET) and Jan 1, 2027 (ET). The first describes a UFO in visual transition; the second describes a drone or UFO with lateral extensions moving upward. The poster did not give recording dates for these two clips.",
+      "correlation_notes": "No other archived sighting within about 300 km, and no correlated paranormal report was found in this area.",
+      "sources": [
+        {
+          "label": "@UfologoC on X",
+          "url": "https://x.com/UfologoC/status/2138823517449654488"
+        },
+        {
+          "label": "@UfologoC on X",
+          "url": "https://x.com/UfologoC/status/2139221501786095992"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@UfologoC video",
+          "url": "https://x.com/UfologoC/status/2138823517449654488/video/1"
+        },
+        {
+          "type": "video",
+          "label": "@UfologoC video",
+          "url": "https://x.com/UfologoC/status/2139221501786095992/video/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "One uploader with brief captions and no recording dates. The second caption itself uses the term 'DROVNI', leaving a drone as an explicit possibility.",
+      "tags": [
+        "Unidentified Object"
+      ]
+    },
+    {
+      "id": "S-085",
+      "title": "UFO sighting reported in Minas Gerais on Dec 30",
+      "category": "UFO/UAP",
+      "date": "2026-12-30",
+      "report_date": "2026-12-31",
+      "location": "Minas Gerais, Brazil (exact town not given)",
+      "lat": -18.5265,
+      "lng": -44.1589,
+      "coordinate_note": "Approximate Minas Gerais state point; no town given.",
+      "description": "@KayrusFenix shared media on Dec 31, 2026 describing a UFO sighting in the sky over Minas Gerais on Dec 30, 2026. No town or description of the object was provided.",
+      "correlation_notes": "Location is too imprecise for a meaningful local correlation; no specific nearby paranormal report was confirmed.",
+      "sources": [
+        {
+          "label": "@KayrusFenix on X",
+          "url": "https://x.com/KayrusFenix/status/2138634357245882778"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@KayrusFenix video",
+          "url": "https://x.com/KayrusFenix/status/2138634357245882778/video/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Single social media report without a town, time or description. No corroborating report was found.",
+      "tags": [
+        "Unidentified Object"
+      ]
+    },
+    {
+      "id": "S-086",
+      "title": "Undated UFO video attributed to Praia da Costa, Vila Velha",
+      "category": "UFO/UAP",
+      "date": "unknown",
+      "report_date": "2026-12-31",
+      "location": "Praia da Costa, Vila Velha, Espírito Santo, Brazil",
+      "lat": -20.335,
+      "lng": -40.2824,
+      "coordinate_note": "Approximate location: Praia da Costa, Vila Velha, Espírito Santo, Brazil; OpenStreetMap geocoding of the stated place.",
+      "description": "@wildesteal posted media on Dec 31, 2026 (ET) captioned as a UFO sighting at Praia da Costa in Vila Velha. The post gives no date or description.",
+      "correlation_notes": "No other archived sighting within about 300 km, and no correlated paranormal report was found in this area.",
+      "sources": [
+        {
+          "label": "@wildesteal on X",
+          "url": "https://x.com/wildesteal/status/2138779933837033963"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "label": "@wildesteal photo",
+          "url": "https://x.com/wildesteal/status/2138779933837033963/photo/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Single undated post. A local newspaper separately reported an orange light over Alvorada, Vila Velha, on Dec 29, which a planetarium coordinator suggested was a high-altitude aircraft contrail in sunset light. There is no evidence the two recordings show the same event.",
+      "tags": [
+        "Unidentified Object"
+      ]
+    },
+    {
+      "id": "S-087",
+      "title": "Three rotating orbs filmed during a Doha thunderstorm",
+      "category": "UFO/UAP",
+      "date": "2026-03-25",
+      "report_date": "2027-01-02",
+      "location": "Doha, Qatar",
+      "lat": 25.3109,
+      "lng": 51.5082,
+      "coordinate_note": "Approximate location: Doha, Qatar; OpenStreetMap geocoding of the stated place.",
+      "description": "A retrospective post revisited a mobile-phone recording by Reddit user u/IronBaboon in Doha at 19:00 AST on Mar 25, 2026. The witness said three orbs were rotating and more widely separated before recording began, and later shared an enhanced version.",
+      "correlation_notes": "No other archived sighting within about 300 km, and no correlated paranormal report was found in this area.",
+      "sources": [
+        {
+          "label": "@PortlXperiencer on X",
+          "url": "https://x.com/PortlXperiencer/status/2139285433611628682"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@PortlXperiencer video",
+          "url": "https://x.com/PortlXperiencer/status/2139285433611628682/video/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "One witness recorded the orbs; the original and enhanced videos are the same recording. The Qatar Meteorology Department documented thunderstorms in Doha that evening, which corroborates the weather but not the objects' nature. The post says the original footage was published in March 2026; it is newly circulated relative to this archive.",
+      "tags": [
+        "Orb"
+      ]
+    },
+    {
+      "id": "S-088",
+      "title": "Passengers reportedly film glowing oval objects during flight over Da Nang",
+      "category": "UFO/UAP",
+      "date": "unknown",
+      "report_date": "2026-12-31",
+      "location": "Over Da Nang, Vietnam",
+      "lat": 16.0685,
+      "lng": 108.224,
+      "coordinate_note": "Approximate Da Nang city point; the flight's actual position was not given.",
+      "description": "TV Azteca Guerrero reported on Dec 31, 2026 that passengers on a commercial flight near Da Nang shared videos of several oval objects emitting intense light. The airline and date of the flight were not identified.",
+      "correlation_notes": "No other archived sighting within about 300 km, and no correlated paranormal report was found in this area.",
+      "sources": [
+        {
+          "label": "TV Azteca Guerrero: Oval objects filmed from a flight over Vietnam",
+          "url": "https://www.aztecaguerrero.com/noticias/panico-por-ovnis-filman-desde-la-cabina-objetos-imposibles-que-disparan-luz-sobre-vietnam/"
+        },
+        {
+          "label": "@Azteca_Gro on X",
+          "url": "https://x.com/Azteca_Gro/status/2138749540450566308"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@Azteca_Gro video",
+          "url": "https://x.com/Azteca_Gro/status/2138749540450566308/video/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "The article says neither Vietnamese aviation authorities nor the airline had validated the video. No flight number, date or named witness is given. Optical effects and reflections in aircraft windows remain possible.",
+      "tags": [
+        "Lights",
+        "Unidentified Object"
+      ]
+    },
+    {
+      "id": "S-089",
+      "title": "Nicko McBrain recalls four diamond-shaped lights splitting over Hatfield",
+      "category": "UFO/UAP",
+      "date": "unknown",
+      "report_date": "2027-01-01",
+      "location": "Hatfield, Hertfordshire, England, UK",
+      "lat": 51.7635,
+      "lng": -0.2259,
+      "coordinate_note": "Approximate location: Hatfield, Hertfordshire, England, UK; OpenStreetMap geocoding of the stated place.",
+      "description": "Iron Maiden drummer Nicko McBrain's autobiography recalls that in the late 1960s he and the bassist of his early band Peyton Bond saw four lights crossing a starry sky in a diamond formation outside their Hatfield rehearsal room. McBrain says two lights then moved sideways and the other two upward.",
+      "correlation_notes": "Nearby archived or new reports: S-030 (UFO/UAP, Pulsing disc-shaped lights in low clouds over Great Linford, Milton Keynes; about 50 km away; incident 2026-12-26); S-056 (UFO/UAP, Object filmed between Lavendon and Harrold, Bedfordshire; about 55 km away; incident 2026-12-27); S-094 (Paranormal, Driver recalls female apparition along the Lichfield road in Rushall; about 151 km away; incident unknown). These reports have different dates or unknown dates; proximity alone does not establish a connection.",
+      "sources": [
+        {
+          "label": "The Paranormal Observer: Nicko McBrain recalls four lights splitting apart over Hatfield in teenage UFO sighting",
+          "url": "https://thedarkives.org/news/story/nicko-mcbrain-recalls-four-lights-splitting-apart-over-hatfield-in-teenage-ufo"
+        }
+      ],
+      "media": [],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "A recollection decades after the event, as recounted in an autobiography. McBrain names a second witness, but only his own account is presented. Aircraft in formation are a possible conventional explanation; no recording or contemporary report is cited.",
+      "tags": [
+        "Lights Formation"
+      ]
+    },
+    {
+      "id": "S-090",
+      "title": "Slow triangular structure with flashes reported over Santiago",
+      "category": "UFO/UAP",
+      "date": "unknown",
+      "report_date": "2027-01-02",
+      "location": "Santiago, Chile",
+      "lat": -33.4377,
+      "lng": -70.6511,
+      "coordinate_note": "Approximate location: Santiago, Chile; OpenStreetMap geocoding of the stated place.",
+      "description": "@KrisskolK posted on Jan 2, 2027 (01:42 ET) a video said to have been recorded from a rooftop in Santiago, Chile. The post describes a slowly moving triangular structure with small flashes in the dark. No recording date was given.",
+      "correlation_notes": "Nearby archived or new reports: S-059 (UFO/UAP, Luminous sky formation over San Antonio, Chile explained as sunlit contrail; about 92 km away; incident 2026-12-30). These reports have different dates or unknown dates; proximity alone does not establish a connection.",
+      "sources": [
+        {
+          "label": "@KrisskolK on X",
+          "url": "https://x.com/KrisskolK/status/2139250916964319454"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@KrisskolK video",
+          "url": "https://x.com/KrisskolK/status/2139250916964319454/video/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Single repost without a date or named witness. Aircraft or drones with flashing lights are plausible alternatives, but no specific match was found.",
+      "tags": [
+        "Triangle"
+      ]
+    },
+    {
+      "id": "S-091",
+      "title": "Childlike figure filmed at Mexican school window sparks ghost claims",
+      "category": "Paranormal",
+      "date": "unknown",
+      "report_date": "2026-12-31",
+      "location": "Mexico (school and city not specified)",
+      "lat": 23.6585,
+      "lng": -102.0077,
+      "coordinate_note": "Approximate Mexico country point; the school and city were not named.",
+      "description": "A rider passing a Mexican school near midnight filmed a small, childlike figure at a window and remarked that it looked like a child. Some Mexican social media users interpreted the figure as a ghost.",
+      "correlation_notes": "Another shadowy humanoid video came from Mexico (S-048), but neither post names a specific city, so geographic overlap cannot be determined. New Mexican UFO videos were attributed to Tepic (S-081) and Pachuca (S-082).",
+      "sources": [
+        {
+          "label": "The Paranormal Observer: Childlike figure filmed at Mexican school window",
+          "url": "https://thedarkives.org/news/story/childlike-figure-filmed-at-mexican-school-window-sparks-ghost-claims"
+        }
+      ],
+      "media": [],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Single recording. The Paranormal Observer lists a person inside the building, a cleaner, a reflection or another optical effect as alternatives. None was established.",
+      "tags": [
+        "Ghost / Apparition"
+      ]
+    },
+    {
+      "id": "S-092",
+      "title": "Irma Hotel owner recounts apparition and levitating drinks in Cody",
+      "category": "Paranormal",
+      "date": "unknown",
+      "report_date": "2026-12-31",
+      "location": "Irma Hotel, Sheridan Avenue, Cody, WY, USA",
+      "lat": 44.5263,
+      "lng": -109.0564,
+      "coordinate_note": "Approximate Cody town point; the hotel is in Cody.",
+      "description": "Irma Hotel proprietor Mike Darby recounted years of alleged hauntings, including housekeeping staff reportedly seeing the lower half of a man in blue trousers carrying a sabre pass through a wall about 15 years ago. Other claims involve electrical devices switching on, displaced clothing and drinks rising unaided; Darby said Room 35 generates the most reports.",
+      "correlation_notes": "Wyoming: about 139 km southeast is Ten Sleep, where a rancher reported recurring lights and a blue corral orb (S-063). The hotel stories span many years; no temporal overlap is established.",
+      "sources": [
+        {
+          "label": "The Paranormal Observer: Irma Hotel owner recounts apparition and levitating-drink claims",
+          "url": "https://thedarkives.org/news/story/irma-hotel-owner-recounts-apparition-and-levitating-drink-claims"
+        }
+      ],
+      "media": [],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Long-running anecdotes relayed mostly secondhand by the hotel owner, with no recording or independent verification cited.",
+      "tags": [
+        "Ghost / Apparition",
+        "Poltergeist"
+      ]
+    },
+    {
+      "id": "S-093",
+      "title": "Employees describe apparitions and moving objects at Four Peaks Brewing in Tempe",
+      "category": "Paranormal",
+      "date": "unknown",
+      "report_date": "2027-01-01",
+      "location": "Four Peaks Brewing Company, 8th Street Pub, Tempe, AZ, USA",
+      "lat": 33.3863,
+      "lng": -111.9264,
+      "coordinate_note": "Approximate Tempe point; the brewery pub is on 8th Street.",
+      "description": "Employees at the former creamery now housing Four Peaks Brewing Company's 8th Street Pub have described figures in back rooms, unexplained noises and moving objects. Rogue Investigations and other paranormal researchers conducted an overnight investigation in July 2025.",
+      "correlation_notes": "No other archived sighting within about 300 km, and no correlated paranormal report was found in this area.",
+      "sources": [
+        {
+          "label": "The Paranormal Observer: Four Peaks Brewing’s ghost stories: what lies behind the Tempe haunting claims?",
+          "url": "https://thedarkives.org/news/story/four-peaks-brewings-ghost-stories-what-lies-behind-the-tempe-haunting-claims"
+        }
+      ],
+      "media": [],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Multiple anecdotal employee and investigator accounts, without dates tied to most incidents. The article notes equipment, pipes and other rooms could produce sounds and that no evidence establishes a supernatural cause.",
+      "tags": [
+        "Ghost / Apparition",
+        "Poltergeist",
+        "Unexplained Sounds"
+      ]
+    },
+    {
+      "id": "S-094",
+      "title": "Driver recalls female apparition along the Lichfield road in Rushall",
+      "category": "Paranormal",
+      "date": "unknown",
+      "report_date": "2027-01-02",
+      "location": "Harpur Close, Rushall, Walsall, England, UK",
+      "lat": 52.6083,
+      "lng": -1.9576,
+      "coordinate_note": "Approximate Rushall point.",
+      "description": "@HauntedMids recounted a witness's story about a female apparition said to haunt the area near Harpur Close. The witness said she was driving toward Lichfield one night when she saw the ghostly woman walking along the road.",
+      "correlation_notes": "West Midlands: about 18 km from Cannock Chase (S-011) and 55 km from the Shrewsbury big-cat footage (S-096). No shared incident date.",
+      "sources": [
+        {
+          "label": "@HauntedMids on X",
+          "url": "https://x.com/HauntedMids/status/2139326622625091730"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "label": "@HauntedMids photo",
+          "url": "https://x.com/HauntedMids/status/2139326622625091730/photo/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Secondhand recollection with no date, shared by a local haunted-history account. No independent confirmation found.",
+      "tags": [
+        "Ghost / Apparition"
+      ]
+    },
+    {
+      "id": "S-095",
+      "title": "Spirit-box session at St. Stanislaus Catholic Cemetery yields alleged replies",
+      "category": "Paranormal",
+      "date": "unknown",
+      "report_date": "2027-01-01",
+      "location": "St. Stanislaus Catholic Cemetery, Bandera, TX, USA",
+      "lat": 29.7643,
+      "lng": -99.2345,
+      "coordinate_note": "Approximate Bandera County point; cemetery itself was not geocoded.",
+      "description": "@RMachman posted a recording from a spirit-box session at St. Stanislaus Catholic Cemetery in Bandera, Texas. The poster interpreted several phrases as spirit replies, including a mention of a red truck, and noted that his father's red pickup was parked outside the back gate.",
+      "correlation_notes": "No other archived sighting within about 300 km, and no correlated paranormal report was found in this area.",
+      "sources": [
+        {
+          "label": "@RMachman on X",
+          "url": "https://x.com/RMachman/status/2139026813347135520"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@RMachman video",
+          "url": "https://x.com/RMachman/status/2139026813347135520/video/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Single session using a radio-scanning spirit box. Such devices can pick up fragments of ordinary broadcasts, which can be interpreted as responses. No independent paranormal evidence is presented.",
+      "tags": [
+        "Unexplained Sounds",
+        "Ghost / Apparition"
+      ]
+    },
+    {
+      "id": "S-096",
+      "title": "Walker films cat-like animal on farmland near Shrewsbury",
+      "category": "Cryptid",
+      "date": "2026-11-12",
+      "report_date": "2027-01-02",
+      "location": "Farmland near Shrewsbury, Shropshire, England, UK",
+      "lat": 52.7078,
+      "lng": -2.7541,
+      "coordinate_note": "Approximate Shrewsbury town point; the field was not named.",
+      "description": "An anonymous woman filmed a long-tailed, cat-like animal moving along the edge of a farmer's field near Shrewsbury on Nov 12 (year not stated; most likely 2026). The animal turned toward her. Some viewers suggested a puma.",
+      "correlation_notes": "West Midlands: about 55 km from the female apparition account in Rushall, Walsall (S-094) and 50 km from the Cannock Chase ghost-child footage (S-011). These are accounts from different dates.",
+      "sources": [
+        {
+          "label": "The Paranormal Observer: Walker’s Shrewsbury footage prompts puma claims — but size is the crucial test",
+          "url": "https://thedarkives.org/news/story/walkers-shrewsbury-footage-prompts-puma-claims-but-size-is-the-crucial-test"
+        },
+        {
+          "label": "The Sun: Mystery big cat in Shropshire",
+          "url": "https://www.thesun.co.uk/news/41593422/walker-spots-puma-uk/"
+        }
+      ],
+      "media": [],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Two outlets covered the same single witness recording, so they are not independent witnesses. The footage provides no reliable scale. A domestic cat photographed from a distance remains possible; a puma has not been established.",
+      "tags": [
+        "Big Cat"
+      ]
+    },
+    {
+      "id": "S-097",
+      "title": "Pete Small retells 2009 encounter with tall black-haired figure on Maine Route 137",
+      "category": "Cryptid",
+      "date": "2009-12-01",
+      "report_date": "2027-01-01",
+      "location": "Route 137 between Freedom and Albion, ME, USA",
+      "lat": 44.5308,
+      "lng": -69.2983,
+      "coordinate_note": "Approximate location at Freedom; the encounter was between Freedom and Albion.",
+      "description": "In an episode of My Bigfoot Sighting released Jan 2, 2027, Pete Small, president of the Maine Bigfoot Foundation, retold how he saw an upright black-haired figure about eight to eight and a half feet tall crossing Route 137 in daylight on Dec 1, 2009. He said its face looked unusually human.",
+      "correlation_notes": "Nearby archived or new reports: S-001 (UFO/UAP, Silent triangular object over Winchester and Arlington; about 275 km away; incident 2026-12-12); S-021 (UFO/UAP, Metallic green cigar-shaped objects weaving through trees in Winchester; about 282 km away; incident 2026-12-22). These reports have different dates or unknown dates; proximity alone does not establish a connection.",
+      "sources": [
+        {
+          "label": "The Paranormal Observer: Pete Small revisits claimed Bigfoot encounter on Maine’s Route 137",
+          "url": "https://thedarkives.org/news/story/pete-small-revisits-claimed-bigfoot-encounter-on-maines-route-137"
+        }
+      ],
+      "media": [],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Single witness recalling an event from 2009. No photograph, tracks or independent witness to this crossing are cited. A person or known wildlife cannot be excluded from the account alone.",
+      "tags": [
+        "Bigfoot"
+      ]
+    },
+    {
+      "id": "S-098",
+      "title": "Northern Louisiana hunter recalls Sasquatch and wolf-headed Dogman",
+      "category": "Cryptid",
+      "date": "2019",
+      "report_date": "2026-12-31",
+      "location": "Northern Louisiana, USA (exact hunting site not given)",
+      "lat": 30.8704,
+      "lng": -92.0071,
+      "coordinate_note": "Very approximate Louisiana state point; only northern Louisiana was specified.",
+      "description": "Retired mechanic Scott Pace of Gonzales said that while deer hunting from a box stand in northern Louisiana in 2019, his rifle began vibrating. Looking through the scope, he said he saw a Sasquatch beside a wolf-headed creature he called a Dogman, and that he was told to put the weapon down. The interview was released Dec 26, 2026 and covered again Dec 31 (ET).",
+      "correlation_notes": "The Mississippi hunter account (S-099) is in the neighboring state. Both locations are only state-level, and the incidents have different dates.",
+      "sources": [
+        {
+          "label": "The Paranormal Observer: Louisiana hunter Scott Pace recounts alleged Bigfoot and wolf-headed creature encounter",
+          "url": "https://thedarkives.org/news/story/louisiana-hunter-scott-pace-recounts-alleged-bigfoot-and-wolf-headed-creature"
+        }
+      ],
+      "media": [],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Single personal account from a documentary interview. Pace also describes later disturbances at home; no physical evidence or independent witness is cited.",
+      "tags": [
+        "Bigfoot",
+        "Dogman"
+      ]
+    },
+    {
+      "id": "S-099",
+      "title": "Mississippi hunter describes unseen pursuit in account with a future date",
+      "category": "Cryptid",
+      "date": "unknown",
+      "report_date": "2026-12-31",
+      "location": "Mississippi woodland, USA (exact location not given)",
+      "lat": 32.9715,
+      "lng": -89.7348,
+      "coordinate_note": "Approximate Mississippi state point.",
+      "description": "A deer hunter said unseen animals repeatedly rushed toward him as he left woodland while his headlamp failed. He heard movements and saw vegetation shaking, but did not clearly see an animal. The account attributes the event to Christmas Eve 2027, a date that had not yet occurred when the report was published.",
+      "correlation_notes": "Mississippi and neighboring Louisiana (S-098) both produced newly published cryptid accounts. Only state-level locations are known.",
+      "sources": [
+        {
+          "label": "The Paranormal Observer: Mississippi hunter describes unseen pursuit in woods, but account carries future date",
+          "url": "https://thedarkives.org/news/story/mississippi-hunter-describes-unseen-pursuit-in-woods-but-account-carries-future"
+        }
+      ],
+      "media": [],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Single account with an impossible future date, possibly a transcription error. No creature was seen; deer or other wildlife moving through brush could produce similar sounds.",
+      "tags": [
+        "Unexplained Sounds"
+      ]
+    },
+    {
+      "id": "S-100",
+      "title": "Viral video claims white human-faced 'skinwalker' herd in the Appalachians",
+      "category": "Cryptid",
+      "date": "unknown",
+      "report_date": "2026-12-31",
+      "location": "Appalachian Mountains, USA (state not given)",
+      "lat": 35.75,
+      "lng": -82.25,
+      "coordinate_note": "Approximate point in the Appalachian Mountains, North Carolina; no state or specific trail given.",
+      "description": "@GodRules_HQ posted a video claiming to show a herd of white, human-faced horse-like 'skinwalker' creatures on a foggy Appalachian trail. The post says one approaches the camera with blue human eyes and human-like lips.",
+      "correlation_notes": "The hoax-like video names only the Appalachian Mountains. The marker is a generic point and should not be used to infer proximity to specific sightings.",
+      "sources": [
+        {
+          "label": "@GodRules_HQ on X",
+          "url": "https://x.com/GodRules_HQ/status/2138653154656895297"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "label": "@GodRules_HQ video",
+          "url": "https://x.com/GodRules_HQ/status/2138653154656895297/video/1"
+        }
+      ],
+      "verification_status": "Likely Hoax / CGI",
+      "verification_notes": "The video thumbnail carries a TikTok watermark and shows a herd of identical-looking white horse-like creatures with human-like faces, with a reaction shot overlaid; the scene appears digitally generated. No original filmer, date or specific location is given, and no independent sighting was found. Retained with its media.",
+      "tags": [
+        "Skinwalker"
+      ]
+    },
+    {
+      "id": "S-101",
+      "title": "Loudonville man reports white-haired figure rising behind a fence",
+      "category": "Cryptid",
+      "date": "2026-12-02",
+      "report_date": "2027-01-01",
+      "location": "Loudonville, OH, USA",
+      "lat": 40.6356,
+      "lng": -82.2335,
+      "coordinate_note": "Approximate location: Loudonville, OH, USA; OpenStreetMap geocoding of the stated place.",
+      "description": "@bigfoot_society summarized BFRO Report 84856: on Dec 2, 2026, a man walking back from his car in Loudonville thought he saw a white egret on a six-foot dumpster fence. He then said dark hands gripped the fence and a broad-shouldered figure with a dark face and white hair rose up and looked at him. It was gone when he returned with his wife.",
+      "correlation_notes": "Nearby archived or new reports: S-010 (Paranormal, Moving pink ball and voices at Ebensburg's Old Stone Jail; about 297 km away; incident 2026-12-21). These reports have different dates or unknown dates; proximity alone does not establish a connection.",
+      "sources": [
+        {
+          "label": "@bigfoot_society on X",
+          "url": "https://x.com/bigfoot_society/status/2139142789170389064"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "label": "@bigfoot_society photo",
+          "url": "https://x.com/bigfoot_society/status/2139142789170389064/photo/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Single witness referring to a BFRO file; his wife arrived after the figure disappeared. Bears, other wildlife or a person in the area cannot be ruled out. The accompanying image is a map of reported locations.",
+      "tags": [
+        "Bigfoot"
+      ]
+    },
+    {
+      "id": "S-102",
+      "title": "Two sisters' 1978 Skunk Ape encounter at the Alafia River retold",
+      "category": "Cryptid",
+      "date": "1978-01-01",
+      "report_date": "2027-01-01",
+      "location": "South Prong of the Alafia River, State Road 37, near Brewster, FL, USA",
+      "lat": 27.7528,
+      "lng": -81.9795,
+      "coordinate_note": "Approximate Brewster point near the reported river crossing.",
+      "description": "@bigfoot_society retold BFRO Report 24032: around 8am on Jan 1, 1978, a woman and her sister were crossing the South Prong of the Alafia River when the woman saw a large dark-haired creature squatting by the water. She said it had a human-looking face; her sister reportedly glimpsed it as it disappeared into the woods.",
+      "correlation_notes": "Nearby archived or new reports: S-074 (UFO/UAP, Resident films unidentified object over Tampa Bay on Dec 30; about 52 km away; incident 2026-12-30); S-060 (UFO/UAP, Metallic spheres filmed over Titusville and Port St. John on Florida's Space Coast; about 144 km away; incident 2026-11-16). These reports have different dates or unknown dates; proximity alone does not establish a connection.",
+      "sources": [
+        {
+          "label": "@bigfoot_society on X",
+          "url": "https://x.com/bigfoot_society/status/2139134806315118648"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "label": "@bigfoot_society photo",
+          "url": "https://x.com/bigfoot_society/status/2139134806315118648/photo/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Historical BFRO account involving two sisters. No photograph or physical evidence is cited in the retelling; a bear or another animal at the water's edge cannot be ruled out.",
+      "tags": [
+        "Bigfoot"
+      ]
+    },
+    {
+      "id": "S-103",
+      "title": "Two 2025 cabin encounters with answering knocks and cracking trees near Gatlinburg",
+      "category": "Cryptid",
+      "date": "2025-07",
+      "report_date": "2027-01-01",
+      "location": "Near Gatlinburg, TN, USA",
+      "lat": 35.7143,
+      "lng": -83.5102,
+      "coordinate_note": "Approximate Gatlinburg town point; cabin locations were withheld.",
+      "description": "@bigfoot_society summarized two daytime cabin reports about 1.3 miles apart. On July 3, 2025, a couple noticed a foul smell and heard heavy footsteps and three knocks; the husband knocked back and heard three knocks again. On July 19, occupants of another cabin heard movement, thought they saw a dark head and shoulder in brush, and later heard cracking trees.",
+      "correlation_notes": "Nearby archived or new reports: S-038 (Cryptid, Years of knocks, growls and 'running across the roof' on rural Commerce, GA property; about 168 km away; incident 1987); S-042 (UFO/UAP, Glowing red streak with white core seen only in photos over Mount Airy; about 294 km away; incident 2026-12-28); S-014 (Cryptid, Rock thrown at lone hiker in Peachtree Rock Heritage Preserve; about 297 km away; incident 2026-11-29). These reports have different dates or unknown dates; proximity alone does not establish a connection.",
+      "sources": [
+        {
+          "label": "@bigfoot_society on X",
+          "url": "https://x.com/bigfoot_society/status/2139132878239784991"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "label": "@bigfoot_society photo",
+          "url": "https://x.com/bigfoot_society/status/2139132878239784991/photo/1"
+        }
+      ],
+      "verification_status": "Unverified - Plausible",
+      "verification_notes": "Two separate groups' accounts, recorded as BFRO reports 84864 and 78930. Neither clearly describes seeing a creature. Wildlife, other people and falling branches are possible causes. The accompanying image is a map.",
+      "tags": [
+        "Bigfoot",
+        "Unexplained Sounds"
       ]
     }
   ]
